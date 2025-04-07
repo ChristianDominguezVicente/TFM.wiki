@@ -1,6 +1,6 @@
 # Diseño de Narrativa
 
-##Datos técnicos
+## Datos técnicos
 
 * **Género**: Drama
 * **Duración en fragmentos**: 6 capítulos con desdoblamiento en el 5º (en 2) y el 6º (en 4). 
