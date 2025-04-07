@@ -22,7 +22,7 @@
 * **¿Se implementa para el TFM?**: Sí.
 * **Cómo se implementa**: Cinemática + diálogo estático entre Helen y Z con decisiones irrelevantes en el desarrollo.
 
-### Resumen
+### Resumen
 
 Helen, una chica que perdió hace tres años a su hermana Rachel debido a una sobredosis, todavía tiene pesadillas con el suceso. 
 
@@ -30,7 +30,7 @@ El ente espectral Z, que se llevaba alimentando de este sentimiento de desespera
 
 Cuando Z propone el pacto, le informa de que es a costa de parte de sus años restantes de vida. Creyendo que este es el único hándicap y ansiosa de comprender por qué su hermana se dio a la mala vida, acepta. 
 
-## 1 - Negación
+## 1 - Negación
 
 * **Título provisional**: Rachel no tenía problemas
 * **Función en la historia**: Impresión neutral (varias interpretaciones) del problema y su posible resolución.
