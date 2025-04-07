@@ -1,7 +1,7 @@
 <ul>
-  <li>[GDD](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD)
+  <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD"> GDD </a>
     <ul>
-      <li>[Diseño de Narrativa](https://github.com/ChristianDominguezVicente/TFM/wiki/Narrative_Design)</li>
+      <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Narrative_Design">Diseño de Narrativa</a></li>
       <li>Sub-page two</li>
     </ul>
 </li>
