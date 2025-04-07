@@ -1,10 +1,14 @@
-<ul>
- <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Home"> Home </a>
-  <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD"> GDD </a>
-    <ul>
-      <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Narrative_Design">Diseño de Narrativa</a></li>
-      <li>Sub-page two</li>
-    </ul>
-  </li>
- </li>
-</ul>
+<!-- Nivel0 -->
+<a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Home"> Home </a>
+
+<ul> <!-- Nivel1 -->
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD"> GDD </a> </li>
+
+<ul> <!-- GDD - Nivel2 -->
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Narrative_Design"> Diseño de Narrativa </a> </li>
+<li> Diseño de Jugabilidad </li>
+<li> Diseño de Niveles </li>
+</ul> <!-- GDD - Nivel2 -->
+
+
+</ul> <!-- Nivel1 -->
