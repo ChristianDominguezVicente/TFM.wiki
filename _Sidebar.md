@@ -1,7 +1,7 @@
 <ul>
-  <li>Top level page
+  <li>[GDD](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD)
     <ul>
-      <li>Sub-page</li>
+      <li>[Diseño de Narrativa](https://github.com/ChristianDominguezVicente/TFM/wiki/Narrative_Design)</li>
       <li>Sub-page two</li>
     </ul>
 </li>
