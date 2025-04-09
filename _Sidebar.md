@@ -10,5 +10,14 @@
 <li> Diseño de Niveles </li>
 </ul> <!-- GDD - Nivel2 -->
 
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
+
+<ul> <!-- TDD - Nivel2 -->
+</ul> <!-- TDD - Nivel2 -->
+
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Art_Bible"> Biblia de Arte </a> </li>
+
+<ul> <!-- Biblia de Arte - Nivel2 -->
+</ul> <!-- Biblia de Arte - Nivel2 -->
 
 </ul> <!-- Nivel1 -->
