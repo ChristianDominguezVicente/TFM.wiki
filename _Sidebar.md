@@ -14,6 +14,9 @@
 
 <ul> <!-- TDD - Nivel2 -->
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Player"> Player </a> </li>
+<ul>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/ThirdPersonController.cs"> ThirdPersonController.cs </a> </li>
+</ul>
 <li> Interfaces </li>
 <li> NPC Possessable </li>
 <li> Object Interactuable </li>
