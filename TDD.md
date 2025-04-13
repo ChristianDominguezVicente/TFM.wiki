@@ -6,5 +6,5 @@ El TDD (_Technical Design Document_) cuenta con las siguientes páginas:
 * [NPC Possessable](https://github.com/ChristianDominguezVicente/TFM/wiki/NPC-Possessable)
 * [Object Interactuable](https://github.com/ChristianDominguezVicente/TFM/wiki/Object-Interactuable)
 * [Game Manager](https://github.com/ChristianDominguezVicente/TFM/wiki/Game-Manager)
-* [Canvas]
+* [Canvas](https://github.com/ChristianDominguezVicente/TFM/wiki/Canvas)
 
