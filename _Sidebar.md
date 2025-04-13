@@ -19,7 +19,7 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/PlayerInput"> PlayerInput </a> </li>
 </ul>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Interfaces"> Interfaces </a> </li>
-<li> NPC Possessable </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/NPC-Possessable"> NPC Possessable </a> </li>
 <li> Object Interactuable </li>
 <li> Game Manager </li>
 <li> Canvas </li>
