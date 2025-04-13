@@ -7,6 +7,10 @@ Este script gestiona el sistema de posesión de los NPCs, permitiendo poseer sol
 Mientras está poseyendo a un NPC, el tiempo restante disminuye. Cuando se acaba el tiempo, se cancela la posesión automáticamente.
 Por otra parte, se va actualizando una barra visual en la UI, que muestra el tiempo restante de posesión.
 
+El script se encuentra en /Assets/Scripts.
+
 ## InputDetector
 Este script detecta si el jugador está usando teclado o mando, actualizando la UI en consecuencia.
 Escucha todos los eventos de entrada a través de **InputSystem.onEvent**.
+
+El script se encuentra en /Assets/Scripts.
