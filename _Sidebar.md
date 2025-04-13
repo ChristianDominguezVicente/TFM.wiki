@@ -18,7 +18,7 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/ThirdPersonController.cs"> ThirdPersonController.cs </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/PlayerInput"> PlayerInput </a> </li>
 </ul>
-<li> Interfaces </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Interfaces"> Interfaces </a> </li>
 <li> NPC Possessable </li>
 <li> Object Interactuable </li>
 <li> Game Manager </li>
