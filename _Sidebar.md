@@ -13,6 +13,12 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
 
 <ul> <!-- TDD - Nivel2 -->
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Player"> Player </a> </li>
+<li> Interfaces </li>
+<li> NPC Possessable </li>
+<li> Object Interactuable </li>
+<li> Game Manager </li>
+<li> Canvas </li>
 </ul> <!-- TDD - Nivel2 -->
 
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Art_Bible"> Biblia de Arte </a> </li>
