@@ -9,4 +9,4 @@ Se esta utilizando un prefab llamado player, el cual utiliza los siguientes comp
 * **[ThirdPersonController.cs](https://github.com/ChristianDominguezVicente/TFM/wiki/ThirdPersonController.cs)**: Script en el que está toda la funcionalidad del jugador, situado en /Assets/StarterAssets/ThirdPersonController/Scripts.
 * **BasicRigidBodyPush.cs**: Script que permite empujar objetos físicos al chocar con ellos, situado en /Assets/StarterAssets/ThirdPersonController/Scripts.
 * **StarterAssetsInputs.cs**: Script que recoge los inputs del jugador, situado en /Assets/StarterAssets/InputSystem.
-* **PlayerInput**: Utiliza el InputAction Asset llamado StarterAssets, situado en /Assets/StarterAssets/InputSystem.
+* **[PlayerInput](https://github.com/ChristianDominguezVicente/TFM/wiki/PlayerInput)**: Utiliza el InputAction Asset llamado StarterAssets, situado en /Assets/StarterAssets/InputSystem.
