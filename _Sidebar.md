@@ -22,7 +22,7 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/NPC-Possessable"> NPC Possessable </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Object-Interactuable"> Object Interactuable </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Game-Manager"> Game Manager </a> </li>
-<li> Canvas </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Canvas"> Canvas </a> </li>
 </ul> <!-- TDD - Nivel2 -->
 
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Art_Bible"> Biblia de Arte </a> </li>
