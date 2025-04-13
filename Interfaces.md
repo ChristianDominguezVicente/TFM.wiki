@@ -12,5 +12,5 @@ Interfaz para objetos con los que se puede interactuar. Hereda de **IInteractTar
 
 ### IPossessable
 Interfaz para objetos con los que se puede poseer. Hereda de **IInteractTarget**, lo que significa que también debe devolver su Transform. Cuenta con los siguientes métodos:
-* **~Possess**: lógica que se ejecuta al poseer un NPC.
+* **Possess**: lógica que se ejecuta al poseer un NPC.
 * **GetPossessText**: texto para mostrar en la UI cuando se puede poseer el objeto.
