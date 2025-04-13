@@ -1,3 +1,9 @@
 El TDD (_Technical Design Document_) cuenta con las siguientes páginas:
 
-* Todavía no hay ninguna entrada.
+* [Player]
+* [Interfaces]
+* [NPC Possessable]
+* [Object Interactuable]
+* [Game Manager]
+* [Canvas]
+
