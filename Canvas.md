@@ -9,3 +9,5 @@ Este script mostrará dinámicamente el texto de interacción en pantalla cuando
 En primer lugar, obtendrá el controlador actual del **PossessionManager**, llamando a la función **GetInteractuables** para ver si hay algún objeto interactuable cerca:
 * **Si hay uno**: muestra el texto con la función **Show()**.
 * **Si no**: oculta la UI con la función **Hide()**.
+
+El script se encuentra en /Assets/Scripts.
