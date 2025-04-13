@@ -14,7 +14,7 @@ Esta función detectará mediante **Physics.OverlapSphere** los objetos alrededo
 Por último, devolverá el objeto más cercano según la distancia al jugador.
 
 ## Spectral Vision
-Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el ** clic derecho/R2**, diferenciados por colores.
+Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el **clic derecho/R2**, diferenciados por colores.
 
 En primer lugar, al pulsarlo se producirá una transición visual suave hacia el efecto visual, y al soltarlo ocurrirá lo mismo, pero de forma inversa. Para que esto ocurra se ha creado un nuevo _**Universal Renderer Data**_, llamado _Custom_Renderer_. Esta situado en /Assets/Settings.
 
