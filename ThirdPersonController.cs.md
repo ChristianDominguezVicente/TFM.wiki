@@ -1,3 +1,28 @@
 # Third Person Controller
+A continuación, se detallan las funcionalidades que se han añadido las originales del _Starter Assets Pack_.
 
-## Descripción
+## Interact
+Esta funcionalidad se activará cuando el jugador presione **E/Δ**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
+Posteriormente, si el objeto implementa la interfaz:
+* **IInteractuable**: llamará a su método Interact().
+* **IPossessable**: llamará a su método Possess().
+
+### GetInteractuables
+Esta función detectará mediante **Physics.OverlapSphere** los objetos alrededor del jugador:
+* **Si el jugador ya posee un NPC**: buscará solo objetos implementen la interfaz IInteractuable.
+* **Si el jugador no está poseyendo un NPC**: buscará solo objetos implementen la interfaz IPossessable.
+Por último, devolverá el objeto más cercano según la distancia al jugador.
+
+## Spectral Vision
+Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el ** clic derecho/R2**, diferenciados por colores.
+
+En primer lugar, al pulsarlo se producirá una transición visual suave hacia el efecto visual, y al soltarlo ocurrirá lo mismo, pero de forma inversa. Para que esto ocurra se ha creado un nuevo _**Universal Renderer Data**_, llamado _Custom_Renderer_. Esta situado en /Assets/Settings.
+
+### Custom_Renderer
+Este Universal Renderer Data tiene las mismas configuraciones que el que viene por defecto, excepto por los siguientes _**Renderer Features**_, más concretamente tres _**Render Objects**_:
+* **IInteractuables**: Será activado en la **Spectral Vision**, siendo un Outline de color rojo, situado el material en la carpeta /Assets/Shaders.
+* **IPossessables**: Será activado en la **Spectral Vision**, siendo un Outline de color verde, situado el material en la carpeta /Assets/Shaders.
+* **Render Objects**: Carga las dos capas de estos objetos para que sean visibles.
+
+## Cancel
+Esta función cancelará la acción que este realizando el jugador. Ahora mismo solo esta implementado cuando el jugador esta poseyendo a alguien.
