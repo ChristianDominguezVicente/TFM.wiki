@@ -9,6 +9,6 @@ El TDD (_Technical Design Document_) cuenta con las siguientes páginas:
 * [Canvas](https://github.com/ChristianDominguezVicente/TFM/wiki/Canvas)
 
 ## Todo
-* Añadir **NPCs Possessable** y **Objetos Interactuables **con funcionalidades específicas.
+* Añadir **NPCs Possessable** y **Objetos Interactuables** con funcionalidades específicas.
 * Añadir Shaders mejores para la **Spectral Vision**, tanto en el filtro de cámara, como los outlines de los _gameObjects_.
 
