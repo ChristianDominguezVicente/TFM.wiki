@@ -30,10 +30,10 @@
 * Puzzle resuelto
 * HUD (por determinar)
 * Diálogo
-* > ¿Sonido de palabras apareciendo? ¿Voces?
-* > Pasar
-* > Abrir/cerrar history
-* > Skip
+> 1. ¿Sonido de palabras apareciendo? ¿Voces?
+> 1. Pasar
+> 1. Abrir/cerrar history
+> 1. Skip
 
 #### Diegéticos
 
