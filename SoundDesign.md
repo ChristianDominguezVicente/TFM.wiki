@@ -28,6 +28,12 @@
 * ¿Pop-up misión + Salir? (consultar)
 * Menú de pausa con sonidos diferentes al menú inicial (consultar cómo será el menú in-game)
 * Puzzle resuelto
+* HUD (por determinar)
+* Diálogo
+* > ¿Sonido de palabras apareciendo? ¿Voces?
+* > Pasar
+* > Abrir/cerrar history
+* > Skip
 
 #### Diegéticos
 
