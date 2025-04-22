@@ -9,7 +9,6 @@ Versión 1.0 (22/04)
 - HUD
 - Diálogos
 - Misiones
-- Final
 
 ## Menú inicial 
 **Aparece**: Al iniciar el juego. 
