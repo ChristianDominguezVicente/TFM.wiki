@@ -9,6 +9,8 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Narrative_Design"> Diseño de Narrativa </a> </li>
 <li> Diseño de Niveles </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/SoundDesign"> Diseño de Sonido </a> </li>
+<li> Diseño de UI </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/UI">Diseño de UI </a> </li>
 </ul> <!-- GDD - Nivel2 -->
 
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
