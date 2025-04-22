@@ -59,6 +59,8 @@ Versión 1.0 (22/04)
 
 **Elementos:**
 
+(alineados verticalmente a la izquierda)
+
 - *Game Settings* : Ajustes narrativos del juego. 
 - *Graphics:* Configuración de resolución, brillo, efectos visuales, etc.
 - *Audio:* Ajustes de volumen (bgm, sfx, voice, general).
@@ -72,7 +74,7 @@ Versión 1.0 (22/04)
 ## Sistema de Misiones 
 **Aparece:** Al pulsar \_\_ ratón/mando \_\_  
 
-**Elementos:** (PROVISIONAL)
+**Elementos:** (PROVISIONAL - POR DETERMINAR POSICIÓN)
 
 - Botón del capítulo. 
 - Título de la misión
@@ -83,10 +85,10 @@ Versión 1.0 (22/04)
 
 **Elementos:**
 
-- Barra narrativa del texto. 
-- Barra circular: Retrato circular del personaje.
-- Barra del nombre del personaje.
-- Botones:
+- Barra narrativa del texto. (abajo centro)
+- Barra circular: Retrato circular del personaje.(abajo izquierda) 
+- Barra del nombre del personaje.(abajo izquierda) 
+- Botones: (abajo derecha)
   - *Skip :* Omitir diálogo.
   - *History*: Submenú del historial de conversaciones.
   - *Next:* Avanza al siguiente diálogo.
@@ -101,6 +103,8 @@ Versión 1.0 (22/04)
 **Aparece**: Al pulsar \_\_ ratón/mando \_\_  
 
 **Elementos:** 
+
+(alineados verticalmente a la izquierda) 
 
 - *Save*: Guardar partida actual. 
 - *Load*: Cargar partida guardada.
