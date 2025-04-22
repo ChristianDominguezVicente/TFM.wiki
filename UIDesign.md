@@ -120,4 +120,4 @@ Versión 1.0 (22/04)
 
 # Flujo de pantallas 
 
-
+![Menú inicial](https://alumnosunir-my.sharepoint.com/personal/carlos_ortega808_comunidadunir_net/_layouts/15/onedrive.aspx?e=5%3A71fcc025bd1845c189c3836a0cce7afb&sharingv2=true&fromShare=true&at=9&CT=1742326714562&OR=OWA%2DNT%2DMail&CID=fddaa75f%2D24ef%2Da5d3%2D3043%2Da03668905d66&clickParams=eyJYLUFwcE5hbWUiOiJNaWNyb3NvZnQgT3V0bG9vayBXZWIgQXBwIiwiWC1BcHBWZXJzaW9uIjoiMjA&id=%2Fpersonal%2Fcarlos%5Fortega808%5Fcomunidadunir%5Fnet%2FDocuments%2FTFM%2FDise%C3%B1o%20de%20UI%2FFlujo%2FFlujoUI%2DMenuInicial%2Edrawio%2Epng&parent=%2Fpersonal%2Fcarlos%5Fortega808%5Fcomunidadunir%5Fnet%2FDocuments%2FTFM%2FDise%C3%B1o%20de%20UI%2FFlujo)
