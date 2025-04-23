@@ -5,7 +5,7 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD"> GDD </a> </li>
 
 <ul> <!-- GDD - Nivel2 -->
-<li> Diseño de Jugabilidad </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Gameplay-Design"> Diseño de Jugabilidad </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/NarrativeDesign"> Diseño de Narrativa </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/LevelDesign"> Diseño de Niveles </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/SoundDesign"> Diseño de Sonido </a> </li>
