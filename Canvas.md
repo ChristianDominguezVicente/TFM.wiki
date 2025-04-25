@@ -23,11 +23,11 @@ Este script gestiona el histórico de todos los diálogos que ha participado o v
 El script se encuentra en /Assets/Scripts.
 
 ## ChoicesUI
-Este script gestiona la UI correspondiente a las funcionalidades de las respuestas de una pregunta en específico.
-* **Show**: 
-* **MoveSelection**: 
-* **Hide**: 
-* **Clear**: 
-* **UpdatePanel**: 
+Este script gestiona la UI de selección de respuestas en el sistema de diálogo cuando se le hace una pregunta al jugador.
+* **Show**: Muestra el panel de respuestas, limpiando mediante Clear() las respuestas anteriores. Creará tantos botones como respuestas haya en esta pregunta. Actualiza el panel de respuestas mediante UpdatePanel(), cambiando el color al botón que este seleccionado al principio, siendo el primero debido a que es el índice 0.
+* **MoveSelection**: Cambia la opción seleccionada al pulsar el jugador arriba o abajo. Si sale del rango, generá un bucle, empezando por el índice contrario. Por último, llamará a UpdatePanel() para actualizar el panel.
+* **Hide**: Oculta el panel de opciones, limpiando las respuestas anteriores al llamar a Clear().
+* **Clear**: Elimina todas las respuestas anteriores del panel.
+* **UpdatePanel**: Actualiza el color de los botones dependiendo de si está seleccionado o no.
 
 El script se encuentra en /Assets/Scripts.
