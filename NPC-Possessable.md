@@ -32,6 +32,10 @@ Esta función avanza el diálogo al siguiente nodo del guion, pudiendo ser una f
 Esta función termina del diálogo actual, limpiando el estado interno y restablece todas las variables relacionadas.
 
 ## WritePhrase
+Esta corutina escribe letra por letra una frase en pantalla. Se añadirá la frase al histórico.
+* **Recorre cada carácter de la frase**: Dependiendo si esta activado el modo Skip o no, cambiará la velocidad de escritura.
+* **Actualiza el índice del diálogo si es una Frase**: Pasa a la siguiente frase de la conversación.
+
 ## CompletedPhrase
 ## ShowChoices
 ## SelectCurrentChoice
