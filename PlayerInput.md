@@ -9,5 +9,5 @@ A continuación, se detallarán los controles:
 * **SpectralVision**: clic derecho/R2
 * **Cancel**: Q/○
 * **History**: H/Select
-* **Auto**: R/◻
+* **Auto**: R/□
 * **Skip**: Z/R2
