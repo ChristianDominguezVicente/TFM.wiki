@@ -3,6 +3,7 @@ A continuación, se detallan las funcionalidades que se han añadido las origina
 
 ## Update
 En esta función, la cual se ejecuta en cada frame, se establecerá qué acciones puede hacer el jugador dependiendo del contexto.
+
 ### Si el jugador está hablando o en una cinemática
 Estarán disponibles las siguientes acciones:
 * **Interact**
@@ -10,6 +11,7 @@ Estarán disponibles las siguientes acciones:
 * **UI_Move**
 * **Auto**
 * **Skip**
+
 ### Si el jugador no está hablando ni en una cinemática
 Estarán disponibles las siguientes acciones:
 * **JumpAndGravity**
@@ -20,6 +22,23 @@ Estarán disponibles las siguientes acciones:
 * **Cancel**
 
 ## Interact
+En esta función se maneja la lógica de interacción del jugador, adaptandose según el contexto.
+
+### Cinemáticas
+Al estar en una cinemática, cuando el jugador presione **E/Δ** y el histórico no está activo existen dos opciones:
+* **Si es una Pregunta**: llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
+* **Si es una Frase** (sin modo auto o skip activado): llamará a su método Possess().
+
+### Si no esta en una Cinemática y hay que Responder a una pregunta
+Al no estar en una cinemática y se ha hecho una pregunta al jugador, cuando este presione **E/Δ** llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
+
+### Si no se puede interactuar
+Si esta activa cualquiera de las siguientes opciones no se podrá interactuar:
+* **Histórico** activado.
+* Modo **Auto** activado.
+* Modo **Skip** activado.
+
+### En otro caso
 Esta funcionalidad se activará cuando el jugador presione **E/Δ**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
 Posteriormente, si el objeto implementa la interfaz:
 * **IInteractuable**: llamará a su método Interact().
