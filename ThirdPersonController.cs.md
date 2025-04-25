@@ -65,7 +65,12 @@ Esta función gestiona la navegación en la interfaz. Esta funcionalidad funcion
 * **Desplazarse por el histórico de los diálogos**: desplazamiento vertical usando la entrada direccional.
 
 ## Auto
+En esta función se activa el modo de conversación automática o **Auto** cuando el jugador pulse **R/□**. Al estar activo, el texto pasará lentamente de manera autónoma.
+Tanto en Cinemáticos como fuera de ellas, si el jugador presiona **R/□** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Skip, activará o desactivará el modo Auto.
+
 ## Skip
+En esta función se activa el modo de salto de diálogo **Skip** cuando el jugador pulse **Z/R2*. Al estar activo, el texto pasará rápidamente.
+Tanto en Cinemáticos como fuera de ellas, si el jugador presiona **Z/R2** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Auto, activará o desactivará el modo Skip.
 
 ## Spectral Vision
 Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el **clic derecho/R2**, diferenciados por colores.
