@@ -14,3 +14,5 @@ Este script detecta si el jugador está usando teclado o mando, actualizando la 
 Escucha todos los eventos de entrada a través de **InputSystem.onEvent**.
 
 El script se encuentra en /Assets/Scripts.
+
+## Cinematic Dialogue
