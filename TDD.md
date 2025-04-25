@@ -12,5 +12,5 @@ El TDD (_Technical Design Document_) cuenta con las siguientes páginas:
 ## Todo
 * Añadir **NPCs Possessable** y **Objetos Interactuables** con funcionalidades específicas.
 * Añadir Shaders mejores para la **Spectral Vision**, tanto en el filtro de cámara, como los outlines de los _gameObjects_.
-* Optimizar el código creado funciones pequeña para evitar la repetición de código en ciertas partes.
+* Optimizar el código creado, separandolo en funciones pequeña para evitar la repetición de código en ciertas partes.
 
