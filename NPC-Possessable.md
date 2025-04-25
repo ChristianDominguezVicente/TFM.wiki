@@ -29,6 +29,8 @@ Esta función avanza el diálogo al siguiente nodo del guion, pudiendo ser una f
 * **Si el nodo es una pregunta**: mostrará las respuestas correpondientes a la pregunta, llamando a la función ShowChoices("pregunta").
 
 ## EndDialogue
+Esta función termina del diálogo actual, limpiando el estado interno y restablece todas las variables relacionadas.
+
 ## WritePhrase
 ## CompletedPhrase
 ## ShowChoices
