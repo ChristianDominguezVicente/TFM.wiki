@@ -11,3 +11,6 @@ En primer lugar, obtendrá el controlador actual del **PossessionManager**, llam
 * **Si no**: oculta la UI con la función **Hide()**.
 
 El script se encuentra en /Assets/Scripts.
+
+## DialogueHistory
+## ChoicesUI
