@@ -51,6 +51,14 @@ Esta función detectará mediante **Physics.OverlapSphere** los objetos alrededo
 Por último, devolverá el objeto más cercano según la distancia al jugador.
 
 ## History
+Esta función permite al jugador activar o desactivar el histórico con todos los diálogos que ha tenido hasta el momento. Se divide en dos modos esta función.
+
+### **Cinemáticas**
+Si el jugador presiona **H/Select** y no se hecho ninguna pregunta al jugador, ni esta activo el modo Auto o el modo Skip, activará o desactivará el histórico con todos los diálogos hasta el momento, mostrando el ratón en pantalla cuando el histórico este activo, y ocultándolo cuando el histórico este desactivado.
+
+### **Si no esta en una Cinemática**
+Mediante GetInteractuables() se obtendrá el NPC más cercano, comprobando si tiene activo el modo Auto o el modo Skip. Si no lo tiene activado, el jugador podrá presionar **H/Select** mientras este hablando con un NPC, mostrando u ocultando el histórico.
+
 ## UI_Move
 ## Auto
 ## Skip
