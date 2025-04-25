@@ -44,7 +44,10 @@ Esta función finaliza la escritura de una frase, mostrandola completa de inmedi
 Esta función muestra una pregunta con sus respuestas para que el jugador responda, pausando la conversación. Se añadirá la frase al histórico.
 
 ## SelectCurrentChoice
-
+Esta función maneja la selección de una respuesta del jugador a una pregunta, avanzando al siguiente nodo del diálogo mediante NextPhrase(). Se añadirá la frase al histórico.
+* **Si el índice está fuera de rango**: terminará el diálogo llamando a la función EndDialogue().
+* **Si es una Cinemática**: Se registrará en el histórico si el jugador estaba poseyendo a un NPC o no al responder la pregunta.
+* **Si no es una Cinemática**:  Se registrará en el histórico que NPC estaba poseyendo.
 
 ## AutoTalk
 
