@@ -41,9 +41,22 @@ Esta función finaliza la escritura de una frase, mostrandola completa de inmedi
 * **Si el nodo es una Frase**: Habiendo una corutina de escritura activa, se desactivará deteniendo la escritura y actualizando el índice al siguiente nodo.
 
 ## ShowChoices
+Esta función muestra una pregunta con sus respuestas para que el jugador responda, pausando la conversación. Se añadirá la frase al histórico.
+
 ## SelectCurrentChoice
+
+
 ## AutoTalk
+
+
 ## SkipTalk
+
+
 ## Update
+
+
 ## SetDialogueIndex
+
+
 ## StartCinematicDialogue
+
