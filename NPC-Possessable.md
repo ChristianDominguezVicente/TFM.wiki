@@ -63,7 +63,7 @@ Esta función activa omitir la conversación, pasará rápidamente el diálogo s
 En esta función, la cual se ejecuta en cada frame, actualizará la rotación del NPC que esta poseyendo el jugador y del NPC con el que interactúa durante una conversación, pero no durante una cinemática.
 
 ## SetDialogueIndex
-
+Esta función establece un nuevo índice para el diálogo al ser llamada.
 
 ## StartCinematicDialogue
-
+Esta función inicia un diálogo en una Cinemática, mostrando el diálogo correspondiente, bloqueando al jugador y NPCs durante la Cinemática. Empezará el sistema de diálogo como se explican en las demás funciones al llamar a NextPhrase().
