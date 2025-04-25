@@ -19,7 +19,7 @@ El script se encuentra en /Assets/Scripts/Dialogue.
 Clase que hereda de **DialogueNode**, la cual representa una pregunta del NPC con múltiples respuestas que el jugador puede elegir. 
 * **responses[]**: array de posibles respuestas del jugador.
 
-#### Response
+#### **Response**
 Estructura en **DialogueQuestion** para una respuesta individual del jugador. 
 * **playerText**: la respuesta del jugador.
 * **nextIndex**: índice del nodo siguiente.
