@@ -21,3 +21,15 @@ En primer lugar, desactiva los componentese del jugador, para posteriormente act
 
 ## DisablePossession
 En primer lugar, desactiva los componentese del NPC, para posteriormente reactivar los componentes del jugador, cambia el seguimiento de la cámara al jugador. Por último, llama a **DeactivateControl()** para detener el movimiento del NPC al terminar.
+
+## NextPhrase
+## EndDialogue
+## WritePhrase
+## CompletedPhrase
+## ShowChoices
+## SelectCurrentChoice
+## AutoTalk
+## SkipTalk
+## Update
+## SetDialogueIndex
+## StartCinematicDialogue
