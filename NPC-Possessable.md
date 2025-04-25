@@ -23,6 +23,11 @@ En primer lugar, desactiva los componentese del jugador, para posteriormente act
 En primer lugar, desactiva los componentese del NPC, para posteriormente reactivar los componentes del jugador, cambia el seguimiento de la cámara al jugador. Por último, llama a **DeactivateControl()** para detener el movimiento del NPC al terminar.
 
 ## NextPhrase
+Esta función avanza el diálogo al siguiente nodo del guion, pudiendo ser una frase o una pregunta.
+* **Si el índice está fuera de rango**: terminará el diálogo llamando a la función EndDialogue().
+* **Si el nodo es una frase**: empezará a escribir la siguiente frase activando la corrutina WritePhrase("con la frase correspondiente").
+* **Si el nodo es una pregunta**: mostrará las respuestas correpondientes a la pregunta, llamando a la función ShowChoices("pregunta").
+
 ## EndDialogue
 ## WritePhrase
 ## CompletedPhrase
