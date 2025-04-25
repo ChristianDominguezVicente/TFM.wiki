@@ -60,6 +60,11 @@ Si el jugador presiona **H/Select** y no se hecho ninguna pregunta al jugador, n
 Mediante GetInteractuables() se obtendrá el NPC más cercano, comprobando si tiene activo el modo Auto o el modo Skip. Si no lo tiene activado, el jugador podrá presionar **H/Select** mientras este hablando con un NPC, mostrando u ocultando el histórico.
 
 ## UI_Move
+Esta función gestiona la navegación en la interfaz. Actualmente, estás son las funcionalidades que desempeña:
+* **Seleccionar la respuesta correspondiente a una pregunta**: detecta la entrada vertical del jugador, **ui_mover.y**
+* **Desplazarse por el histórico de los diálogos**: desplazamiento vertical usando la entrada direccional.
+Esta funcionalidad funcionará tanto dentro como fuera de cinemáticas.
+
 ## Auto
 ## Skip
 
