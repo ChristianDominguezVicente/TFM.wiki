@@ -1,6 +1,24 @@
 # Third Person Controller
 A continuación, se detallan las funcionalidades que se han añadido las originales del _Starter Assets Pack_.
 
+## Update
+En esta función, la cual se ejecuta en cada frame, se establecerá qué acciones puede hacer el jugador dependiendo del contexto.
+### Si el jugador está hablando o en una cinemática
+Estarán disponibles las siguientes acciones:
+* **Interact**
+* **History**
+* **UI_Move**
+* **Auto**
+* **Skip**
+### Si el jugador no está hablando ni en una cinemática
+Estarán disponibles las siguientes acciones:
+* **JumpAndGravity**
+* **GroundedCheck**
+* **Move**
+* **Interact**
+* **SpectralVision**
+* **Cancel**
+
 ## Interact
 Esta funcionalidad se activará cuando el jugador presione **E/Δ**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
 Posteriormente, si el objeto implementa la interfaz:
@@ -12,6 +30,11 @@ Esta función detectará mediante **Physics.OverlapSphere** los objetos alrededo
 * **Si el jugador ya posee un NPC**: buscará solo objetos implementen la interfaz IInteractuable.
 * **Si el jugador no está poseyendo un NPC**: buscará solo objetos implementen la interfaz IPossessable.
 Por último, devolverá el objeto más cercano según la distancia al jugador.
+
+## History
+## UI_Move
+## Auto
+## Skip
 
 ## Spectral Vision
 Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el **clic derecho/R2**, diferenciados por colores.
