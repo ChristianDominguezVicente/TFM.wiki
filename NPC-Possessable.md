@@ -60,7 +60,7 @@ Esta función activa omitir la conversación, pasará rápidamente el diálogo s
 * **Si se desactiva el modo Skip**:  Detendrá la corrotina SkipTalkCouroutine().
 
 ## Update
-
+En esta función, la cual se ejecuta en cada frame, actualizará la rotación del NPC que esta poseyendo el jugador y del NPC con el que interactúa durante una conversación, pero no durante una cinemática.
 
 ## SetDialogueIndex
 
