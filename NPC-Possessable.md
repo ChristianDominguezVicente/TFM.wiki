@@ -37,6 +37,9 @@ Esta corutina escribe letra por letra una frase en pantalla. Se añadirá la fra
 * **Actualiza el índice del diálogo si es una Frase**: Pasa a la siguiente frase de la conversación.
 
 ## CompletedPhrase
+Esta función finaliza la escritura de una frase, mostrandola completa de inmediato, avanzando el índice del diálogo. Se añadirá la frase al histórico.
+* **Si el nodo es una Frase**: Habiendo una corutina de escritura activa, se desactivará deteniendo la escritura y actualizando el índice al siguiente nodo.
+
 ## ShowChoices
 ## SelectCurrentChoice
 ## AutoTalk
