@@ -50,10 +50,14 @@ Esta función maneja la selección de una respuesta del jugador a una pregunta, 
 * **Si no es una Cinemática**:  Se registrará en el histórico que NPC estaba poseyendo.
 
 ## AutoTalk
-
+Esta función activa la conversación automática, sin que el jugador tenga que interactuar manualmente.
+* **Si se activa el modo Auto**:  Iniciará la corrotina AutoTalkCouroutine().
+* **Si se desactiva el modo Auto**:  Detendrá la corrotina AutoTalkCouroutine().
 
 ## SkipTalk
-
+Esta función activa omitir la conversación, pasará rápidamente el diálogo sin que el jugador haga nada.
+* **Si se activa el modo Skip**:  Iniciará la corrotina SkipTalkCouroutine().
+* **Si se desactiva el modo Skip**:  Detendrá la corrotina SkipTalkCouroutine().
 
 ## Update
 
