@@ -3,10 +3,67 @@ Los NPCs contarán con este script, junto con los tres scripts que componen al j
 A continuación, se explicará el script base de los NPC que se pueden poseer, esta situado en /Assets/Scripts.
 
 ## Posses
-Llama al **PossesionManager **para iniciar la posesión del NPC si es posible.
+Esta función gestiona la lógica de cuando un jugador interactúa con un NPC, habiendo actualmente tres funcionalidades.
+
+### Si se está en una Cinemática
+* **NextPhrase**: Si ha terminado de escribir la frase y no se ha preguntado nada al jugador, pasará a la siguiente frase.
+* **CompletedPhrase**: Si se esta escribiendo la frase y el jugador pulsa **E/Δ**, completará la frase.
+
+### Si el jugador ya está poseyendo otro NPC
+* **NextPhrase**: Si ha terminado de escribir la frase y no se ha preguntado nada al jugador, pasará a la siguiente frase.
+* **CompletedPhrase**: Si se esta escribiendo la frase y el jugador pulsa **E/Δ**, completará la frase.
+
+### Si el jugador puede Posseer al NPC
+Llama al **PossesionManager** para iniciar la posesión del NPC si es posible.
 
 ## EnablePossession
 En primer lugar, desactiva los componentese del jugador, para posteriormente activar los componentes del NPC para que el jugador lo pueda controlar. Por último, cambia el seguimiento de la cámara al NPC.
 
 ## DisablePossession
 En primer lugar, desactiva los componentese del NPC, para posteriormente reactivar los componentes del jugador, cambia el seguimiento de la cámara al jugador. Por último, llama a **DeactivateControl()** para detener el movimiento del NPC al terminar.
+
+## NextPhrase
+Esta función avanza el diálogo al siguiente nodo del guion, pudiendo ser una frase o una pregunta.
+* **Si el índice está fuera de rango**: terminará el diálogo llamando a la función EndDialogue().
+* **Si el nodo es una frase**: empezará a escribir la siguiente frase activando la corrutina WritePhrase("con la frase correspondiente").
+* **Si el nodo es una pregunta**: mostrará las respuestas correpondientes a la pregunta, llamando a la función ShowChoices("pregunta").
+
+## EndDialogue
+Esta función termina del diálogo actual, limpiando el estado interno y restablece todas las variables relacionadas.
+
+## WritePhrase
+Esta corutina escribe letra por letra una frase en pantalla. Se añadirá la frase al histórico.
+* **Recorre cada carácter de la frase**: Dependiendo si esta activado el modo Skip o no, cambiará la velocidad de escritura.
+* **Actualiza el índice del diálogo si es una Frase**: Pasa a la siguiente frase de la conversación.
+
+## CompletedPhrase
+Esta función finaliza la escritura de una frase, mostrandola completa de inmediato, avanzando el índice del diálogo. Se añadirá la frase al histórico.
+* **Si el nodo es una Frase**: Habiendo una corutina de escritura activa, se desactivará deteniendo la escritura y actualizando el índice al siguiente nodo.
+
+## ShowChoices
+Esta función muestra una pregunta con sus respuestas para que el jugador responda, pausando la conversación. Se añadirá la frase al histórico.
+
+## SelectCurrentChoice
+Esta función maneja la selección de una respuesta del jugador a una pregunta, avanzando al siguiente nodo del diálogo mediante NextPhrase(). Se añadirá la frase al histórico.
+* **Si el índice está fuera de rango**: terminará el diálogo llamando a la función EndDialogue().
+* **Si es una Cinemática**: Se registrará en el histórico si el jugador estaba poseyendo a un NPC o no al responder la pregunta.
+* **Si no es una Cinemática**:  Se registrará en el histórico que NPC estaba poseyendo.
+
+## AutoTalk
+Esta función activa la conversación automática, sin que el jugador tenga que interactuar manualmente.
+* **Si se activa el modo Auto**:  Iniciará la corrotina AutoTalkCouroutine().
+* **Si se desactiva el modo Auto**:  Detendrá la corrotina AutoTalkCouroutine().
+
+## SkipTalk
+Esta función activa omitir la conversación, pasará rápidamente el diálogo sin que el jugador haga nada.
+* **Si se activa el modo Skip**:  Iniciará la corrotina SkipTalkCouroutine().
+* **Si se desactiva el modo Skip**:  Detendrá la corrotina SkipTalkCouroutine().
+
+## Update
+En esta función, la cual se ejecuta en cada frame, actualizará la rotación del NPC que esta poseyendo el jugador y del NPC con el que interactúa durante una conversación, pero no durante una cinemática.
+
+## SetDialogueIndex
+Esta función establece un nuevo índice para el diálogo al ser llamada.
+
+## StartCinematicDialogue
+Esta función inicia un diálogo en una Cinemática, mostrando el diálogo correspondiente, bloqueando al jugador y NPCs durante la Cinemática. Empezará el sistema de diálogo como se explican en las demás funciones al llamar a NextPhrase().

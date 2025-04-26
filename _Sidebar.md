@@ -5,11 +5,12 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD"> GDD </a> </li>
 
 <ul> <!-- GDD - Nivel2 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GameplayDesign"> Diseño de Jugabilidad </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Gameplay-Design"> Diseño de Jugabilidad </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/NarrativeDesign"> Diseño de Narrativa </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/LevelDesign"> Diseño de Niveles </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/SoundDesign"> Diseño de Sonido </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/UIDesign">Diseño de UI </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/High%E2%80%90Level-Document">Documento de alto nivel </a> </li>
 </ul> <!-- GDD - Nivel2 -->
 
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
@@ -25,6 +26,14 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Interfaces"> Interfaces </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/NPC-Possessable"> NPC Possessable </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Object-Interactuable"> Object Interactuable </a> </li>
+
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/DialogueData"> DialogueData </a> </li>
+
+<ul> <!-- TDD - DialogueData - Nivel3 -->
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/DialogueDataEditor"> DialogueDataEditor </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TriggerCinematic"> TriggerCinematic</a> </li>
+</ul> <!-- TDD - DialogueData - Nivel3 -->
+
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Game-Manager"> Game Manager </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Canvas"> Canvas </a> </li>
 </ul> <!-- TDD - Nivel2 -->
