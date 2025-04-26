@@ -19,6 +19,11 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/UIDesign">Diseño de UI </a> </li>
 </ul> <!-- GDD - Nivel2 -->
 
+
+
+
+
+
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
 
 <ul> <!-- TDD - Nivel2 -->
@@ -44,9 +49,22 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Canvas"> Canvas </a> </li>
 </ul> <!-- TDD - Nivel2 -->
 
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Art_Bible"> Biblia de Arte </a> </li>
 
+
+
+
+
+
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Art_Bible"> Biblia de Arte </a> </li>
 <ul> <!-- Biblia de Arte - Nivel2 -->
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GameCharacters"> Personajes del juego </a> </li>
+
+<ul> <!-- BA - Personajes del juego - Nivel 3 -->
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/CharEnmesis"> Enmesis </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/CharHelen"> Helen </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/CharRachel"> Rachel </a> </li>
+</ul><!-- BA - Personajes del juego - Nivel 3 -->
+
 </ul> <!-- Biblia de Arte - Nivel2 -->
 
 </ul> <!-- Nivel1 -->
