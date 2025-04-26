@@ -17,6 +17,20 @@
 
 # Esquema narrativo
 
+## Estructura
+
+La estructura de la historia es introducción (captíulo 0), nudo (capítulos 1-5) y desenlace (lo siguiente al capítulo 5). La estructura se ramifica tras los resultados obtenidos hasta el capítulo 3. Hay una ramificación en 2 para el capítulo 4 y una subramificación de ambos en otros dos, llevando a un total de cuatro finales, siendo uno de ellos bueno (aceptación), uno intermedio (enfado) y dos malos (rencor en diferentes niveles).
+
+_REDACTADO HASTA AQUÍ_
+
+
+
+
+
+
+
+# Esquema narrativo
+
 ## 0 - Introducción
 
 * **Título provisional**: ¿Por qué murió Rachel?
