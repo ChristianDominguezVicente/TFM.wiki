@@ -22,7 +22,7 @@ Clase que hereda de **DialogueNode**, la cual representa una pregunta del NPC co
 #### **Response**
 Estructura en **DialogueQuestion** para una respuesta individual del jugador. 
 * **playerText**: la respuesta del jugador.
-* **nextIndex**: índice del nodo siguiente del siguiente NPC.
+* **nextIndex**: índice del siguiente diálogo.
 
 El script se encuentra en /Assets/Scripts/Dialogue.
 
