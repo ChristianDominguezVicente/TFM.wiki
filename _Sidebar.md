@@ -5,12 +5,18 @@
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD"> GDD </a> </li>
 
 <ul> <!-- GDD - Nivel2 -->
+
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Gameplay-Design"> Diseño de Jugabilidad </a> </li>
+
+<ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDMechanics"> Mecánicas </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/High%E2%80%90Level-Document">Documento de alto nivel </a> </li>
+</ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
+
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/NarrativeDesign"> Diseño de Narrativa </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/LevelDesign"> Diseño de Niveles </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/SoundDesign"> Diseño de Sonido </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/UIDesign">Diseño de UI </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/High%E2%80%90Level-Document">Documento de alto nivel </a> </li>
 </ul> <!-- GDD - Nivel2 -->
 
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
