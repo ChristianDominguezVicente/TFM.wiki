@@ -4,7 +4,7 @@ Clase que guarda todos los nodos de una conversación. Se creará como un asset 
 El script se encuentra en /Assets/Scripts/Dialogue.
 
 ## DialogueNode
-Clase **abstracta **que servirá como base para todos los nodos de diálogo.
+Clase **abstracta** que servirá como base para todos los nodos de diálogo.
 * **npcText**: texto que dice el NPC.
 
 El script se encuentra en /Assets/Scripts/Dialogue.
