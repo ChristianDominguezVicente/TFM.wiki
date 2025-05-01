@@ -15,6 +15,13 @@
 
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/NarrativeDesign"> Diseño de Narrativa </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/LevelDesign"> Diseño de Niveles </a> </li>
+<ul> <!-- GDD - Diseño de Niveles - Nivel3 -->
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Puzle1"> Puzle 1 </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Puzle2"> Puzle 2 </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Puzle3"> Puzle 3 </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Puzle4"> Puzle 4 </a> </li>
+</ul> <!-- GDD - Diseño de Niveles - Nivel3 -->
+
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/SoundDesign"> Diseño de Sonido </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/UIDesign">Diseño de UI </a> </li>
 </ul> <!-- GDD - Nivel2 -->
