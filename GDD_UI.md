@@ -31,6 +31,7 @@ Versión 1.0 (22/04)
 - Audio en las memorias (?).
 
 ## HUD 
+
 **Aparece**: Durante el juego. 
 
 **Elementos persistentes:** 

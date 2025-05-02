@@ -27,5 +27,5 @@ Estructura en **DialogueQuestion** para una respuesta individual del jugador.
 El script se encuentra en /Assets/Scripts/Dialogue.
 
 ## Otros Scripts relacionados
-* **[DialogueDataEditor](https://github.com/ChristianDominguezVicente/TFM/wiki/DialogueDataEditor)**
-* **[TriggerCinematic](https://github.com/ChristianDominguezVicente/TFM/wiki/TriggerCinematic)**
+* **[DialogueDataEditor](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData_Editor)**
+* **[TriggerCinematic](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData_TriggerC)**

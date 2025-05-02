@@ -1,5 +1,5 @@
 <!-- Nivel0 -->
-<a href="https://github.com/ChristianDominguezVicente/TFM/wiki/_Home"> Home </a>
+<a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Home"> Home </a>
 <ul> <!-- Nivel1 -->
                                                 <!--         -->
                                                 <!--         -->
@@ -34,47 +34,36 @@
                                                 <!--   TDD   -->
                                                 <!--         -->
                                                 <!--         -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
-
-<ul> <!-- TDD - Nivel2 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Player"> Player </a> </li>
-
-<ul> <!-- TDD - Player - Nivel3 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/ThirdPersonController.cs"> ThirdPersonController.cs </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/PlayerInput"> PlayerInput </a> </li>
-</ul> <!-- TDD - Player - Nivel3 -->
-
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Interfaces"> Interfaces </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/NPC-Possessable"> NPC Possessable </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Object-Interactuable"> Object Interactuable </a> </li>
-
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/DialogueData"> DialogueData </a> </li>
-
-<ul> <!-- TDD - DialogueData - Nivel3 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/DialogueDataEditor"> DialogueDataEditor </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TriggerCinematic"> TriggerCinematic</a> </li>
-</ul> <!-- TDD - DialogueData - Nivel3 -->
-
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Game-Manager"> Game Manager </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Canvas"> Canvas </a> </li>
-</ul> <!-- TDD - Nivel2 -->
-
-
-
-
-
-
-
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB"> Biblia de Arte </a> </li>
-<ul> <!-- Biblia de Arte - Nivel2 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char"> Personajes del juego </a> </li>
-
-<ul> <!-- BA - Personajes del juego - Nivel 3 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Enmesis"> Enmesis </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen"> Helen </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Rachel"> Rachel </a> </li>
-</ul><!-- BA - Personajes del juego - Nivel 3 -->
-
-</ul> <!-- Biblia de Arte - Nivel2 -->
-
+    <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
+    <ul> <!-- TDD - Nivel2 -->
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Player"> Player </a> </li>
+        <ul> <!-- TDD - Player - Nivel3 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Player_TPC"> ThirdPersonController.cs </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Player_Input"> PlayerInput </a> </li>
+        </ul> <!-- TDD - Player - Nivel3 -->
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Interfaces"> Interfaces </a> </li>
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_NPCPos"> NPC Possessable </a> </li>
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ObjInt"> Object Interactuable </a> </li>
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData"> DialogueData </a> </li>
+        <ul> <!-- TDD - DialogueData - Nivel3 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData_Editor"> DialogueDataEditor </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData_TriggerC"> TriggerCinematic</a> </li>
+        </ul> <!-- TDD - DialogueData - Nivel3 -->
+    <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_GM"> Game Manager </a> </li>
+    <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Canvas"> Canvas </a> </li>
+    </ul> <!-- TDD - Nivel2 -->
+                                                <!--                    -->
+                                                <!--                    -->
+                                                <!--   Biblia de Arte   -->
+                                                <!--                    -->
+                                                <!--                    -->
+    <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB"> Biblia de Arte </a> </li>
+    <ul> <!-- Biblia de Arte - Nivel2 -->
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char"> Personajes del juego </a> </li>
+        <ul> <!-- BA - Personajes del juego - Nivel 3 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Enmesis"> Enmesis </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen"> Helen </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Rachel"> Rachel </a> </li>
+        </ul><!-- BA - Personajes del juego - Nivel 3 -->
+    </ul> <!-- Biblia de Arte - Nivel2 -->
 </ul> <!-- Nivel1 -->
