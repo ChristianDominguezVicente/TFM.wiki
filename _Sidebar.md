@@ -1,6 +1,5 @@
 <!-- Nivel0 -->
 <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/_Home"> Home </a>
-<spoiler>
 <ul> <!-- Nivel1 -->
                                                 <!--         -->
                                                 <!--         -->
@@ -30,7 +29,6 @@
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Sound"> Diseño de Sonido </a> </li>
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_UI">Diseño de UI </a> </li>
     </ul> <!-- GDD - Nivel2 -->
-</spoiler>
                                                 <!--         -->
                                                 <!--         -->
                                                 <!--   TDD   -->
@@ -74,7 +72,7 @@
 <ul> <!-- BA - Personajes del juego - Nivel 3 -->
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Enmesis"> Enmesis </a> </li>
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen"> Helen </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Charl_Rachel"> Rachel </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Rachel"> Rachel </a> </li>
 </ul><!-- BA - Personajes del juego - Nivel 3 -->
 
 </ul> <!-- Biblia de Arte - Nivel2 -->

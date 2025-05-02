@@ -1,4 +1,4 @@
-# GDD UI/UX
+# Diseño de  UX/UI
 Versión 1.0 (22/04)
 
 **Pantallas** 
