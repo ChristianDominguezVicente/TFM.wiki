@@ -1,41 +1,41 @@
 <!-- Nivel0 -->
-<a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Home"> Home </a>
-
+<a href="https://github.com/ChristianDominguezVicente/TFM/wiki/_Home"> Home </a>
+<spoiler>
 <ul> <!-- Nivel1 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD"> GDD </a> </li>
-
-<ul> <!-- GDD - Nivel2 -->
-
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Gameplay-Design"> Diseño de Jugabilidad </a> </li>
-
-<ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDMechanics"> Mecánicas </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/High%E2%80%90Level-Document">Documento de alto nivel </a> </li>
-</ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
-
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/NarrativeDesign"> Diseño de Narrativa </a> </li>
-<li><a>Diseño de Niveles</a>
-  <ul><li><a>Level1</a>
-    <ul>
-      <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/UbicacionObjetos">Ubicación de los Objetos</a></li>
-      <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/UbicacionPersonajes">Ubicación de los Personajes</a></li>
-      <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Puzle1">Puzle 1</a></li>
-      <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Puzle2">Puzle 2</a></li>
-      <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Puzle3">Puzle 3</a></li>
-      <li><a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Puzle4">Puzle 4</a></li>
-    </ul>
-  </li></ul>
-</li>
-
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/SoundDesign"> Diseño de Sonido </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/UIDesign">Diseño de UI </a> </li>
-</ul> <!-- GDD - Nivel2 -->
-
-
-
-
-
-
+                                                <!--         -->
+                                                <!--         -->
+                                                <!--   GDD   -->
+                                                <!--         -->
+                                                <!--         -->
+    <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD"> GDD </a> </li>
+    <ul> <!-- GDD - Nivel2 -->
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay"> Diseño de Jugabilidad </a> </li>
+        <ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_HLD"> Documento de alto nivel </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_Mech"> Mecánicas </a> </li>
+        </ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative"> Diseño de Narrativa </a> </li>
+        <li> <a href ="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level"> Diseño de Niveles </a> </li>
+        <ul> <!-- GDD - Diseño de Niveles - Nivel 3 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1"> Nivel 1 </a> </li>
+            <ul> <!-- GDD - Diseño de Niveles - Level 1 - Nivel 4-->
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1_Objects"> Ubicación de los Objetos </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1_Characters"> Ubicación de los Personajes </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1_Puzzle1"> Puzle 1 </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1_Puzzle2"> Puzle 2 </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1_Puzzle3"> Puzle 3 </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1_Puzzle4"> Puzle 4 </a> </li>
+            </ul> <!-- GDD - Diseño de Niveles - Level 1 - Nivel 4 -->
+        </ul> <!-- GDD - Diseño de Niveles - Nivel 3-->
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Sound"> Diseño de Sonido </a> </li>
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_UI">Diseño de UI </a> </li>
+    </ul> <!-- GDD - Nivel2 -->
+</spoiler>
+                                                <!--         -->
+                                                <!--         -->
+                                                <!--   TDD   -->
+                                                <!--         -->
+                                                <!--         -->
 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
 
 <ul> <!-- TDD - Nivel2 -->
@@ -67,14 +67,14 @@
 
 
 
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Art_Bible"> Biblia de Arte </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB"> Biblia de Arte </a> </li>
 <ul> <!-- Biblia de Arte - Nivel2 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GameCharacters"> Personajes del juego </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char"> Personajes del juego </a> </li>
 
 <ul> <!-- BA - Personajes del juego - Nivel 3 -->
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/CharEnmesis"> Enmesis </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/CharHelen"> Helen </a> </li>
-<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/CharRachel"> Rachel </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Enmesis"> Enmesis </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen"> Helen </a> </li>
+<li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Charl_Rachel"> Rachel </a> </li>
 </ul><!-- BA - Personajes del juego - Nivel 3 -->
 
 </ul> <!-- Biblia de Arte - Nivel2 -->
