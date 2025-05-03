@@ -4,7 +4,7 @@
 
 ### Boceto final
 
-![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_Rachel14Sketch.png)
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_Rachel14Sketch.PNG)
 
 ### Bocetos previos
 
