@@ -16,7 +16,7 @@ El diseño narrativo de los personajes secundarios se puede encontrar en el sigu
 
 Imagen de Jane
 
-### Henry (padre)
+### Henry (padre)
 
 Imagen de Henry
 
