@@ -4,7 +4,7 @@
 
 ### Boceto final
 
-![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_EmnesisSketch.png)
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_EmnesisSketch.PNG)
 
 ### Bocetos previos
 
