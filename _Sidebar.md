@@ -14,6 +14,28 @@
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_Mech"> Mecánicas </a> </li>
         </ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative"> Diseño de Narrativa </a> </li>
+        <ul> <!-- GDD - Diseño de Narrativa - Nivel3 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram"> Esquema Narrativo </a></li>
+                <ul> <!-- GDD - Diseño de Narrativa - Esquema - Nivel 4 -->
+                    <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram_Outline"> Escaleta </a></li>
+                </ul> <!-- GDD - Diseño de Narrativa - Esquema - Nivel 4 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters"> Personajes </a></li>
+            <ul> <!-- GDD - Diseño de Narrativa - Personajes - Nivel 4 -->
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Enmesis"> Enmesis </a></li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Helen"> Helen </a></li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Rachel"> Rachel </a></li>
+            </ul> <!-- GDD - Diseño de Narrativa - Personajes - Nivel 4 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters"> Capítulos </a></li>
+            <ul> <!-- GDD - Diseño de Narrativa - Capítulos - Nivel 4 -->
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_0"> Introducción </a></li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_1"> Capítulo 1 </a></li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_2"> Capítulo 2 </a></li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_3"> Capítulo 3 </a></li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_4"> Capítulo 4 </a></li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_5"> Capítulo 5 </a></li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_6"> Desenlace </a></li>
+            </ul> <!-- GDD - Diseño de Narrativa - Capítulos - Nivel 4 -->
+        </ul> <!-- GDD - Diseño de Narrativa - Nivel3 -->
         <li> <a href ="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level"> Diseño de Niveles </a> </li>
         <ul> <!-- GDD - Diseño de Niveles - Nivel 3 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1"> Nivel 1 </a> </li>
