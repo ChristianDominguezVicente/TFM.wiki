@@ -2,7 +2,7 @@
 
 ## Personajes principales
 
-* [Enmesis](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Enmesis)
+* [Emnesis](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Emnesis)
 * [Helen](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen)
 * [Rachel](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Rachel)
 

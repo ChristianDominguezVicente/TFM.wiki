@@ -14,7 +14,7 @@
 * **Tesis**: Cada persona tiene su realidad y la falta de información puede llevar a juicios incorrectos e injustos, quizá derivando incluso en consecuencias negativas para otros.
 
 ## Componentes de la historia
-![Componentes narrativos: Helen, Rachel, Enmesis](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/NarrDes_Components.png)
+![Componentes narrativos: Helen, Rachel, Emnesis](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/NarrDes_Components.png)
 
 ## Enlaces
 

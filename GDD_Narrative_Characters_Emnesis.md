@@ -5,7 +5,7 @@
 * **Función en la historia**: Guardián/Antagonista.
 * **Distintivo**: Ente.
 * **Edad**: ???
-* **Diseño visual**: [Enmesis - Biblia de Arte](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Enmesis)
+* **Diseño visual**: [Emnesis - Biblia de Arte](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Emnesis)
 
 ## Descripción general
 

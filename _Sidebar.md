@@ -21,7 +21,7 @@
                 </ul> <!-- GDD - Diseño de Narrativa - Esquema - Nivel 4 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters"> Personajes </a></li>
             <ul> <!-- GDD - Diseño de Narrativa - Personajes - Nivel 4 -->
-                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Enmesis"> Enmesis </a></li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Emnesis"> Emnesis </a></li>
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Helen"> Helen </a></li>
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Rachel"> Rachel </a></li>
             </ul> <!-- GDD - Diseño de Narrativa - Personajes - Nivel 4 -->
@@ -83,7 +83,7 @@
     <ul> <!-- Biblia de Arte - Nivel2 -->
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char"> Personajes del juego </a> </li>
         <ul> <!-- BA - Personajes del juego - Nivel 3 -->
-            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Enmesis"> Enmesis </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Emnesis"> Emnesis </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen"> Helen </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Rachel"> Rachel </a> </li>
         </ul><!-- BA - Personajes del juego - Nivel 3 -->

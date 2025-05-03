@@ -2,7 +2,7 @@
 
 ## Personajes principales
 
-* [Enmesis](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Enmesis)
+* [Emnesis](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Emnesis)
 * [Helen](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Helen)
 * [Rachel](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Rachel)
 
