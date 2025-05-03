@@ -9,7 +9,7 @@
 ## Personajes secundarios
 
 
-### Jane (madre Helen y Rachel)
+### Jane (madre Helen y Rachel)
 
 * **Nombre**: Jane.
 * **Edad**: 38 años en el cumpleaños, 40 en el momento de su muerte. 
@@ -20,7 +20,7 @@ Es quien organiza todo para las niñas y mantiene la economía familiar, a la ve
 Fallece por una enfermedad terminal repentina cuando Helen tiene 11 años y Rachel 16, tras haber estado ingresada durante dos semanas en el hospital. 
 
 
-### Henry (padre de Helen y Rachel)
+### Henry (padre de Helen y Rachel)
 
 * **Nombre**: Henry.
 * **Edad**: 35 años en el cumpleaños, 43 en la actualidad.
