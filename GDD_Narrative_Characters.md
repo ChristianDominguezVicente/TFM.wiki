@@ -9,7 +9,7 @@
 ## Personajes secundarios
 
 
-### Madre de Helen y Rachel
+### Jane (madre Helen y Rachel)
 
 * **Nombre**: Jane.
 * **Edad**: 38 años en el cumpleaños, 40 en el momento de su muerte. 
@@ -20,7 +20,7 @@ Es quien organiza todo para las niñas y mantiene la economía familiar, a la ve
 Fallece por una enfermedad terminal repentina cuando Helen tiene 11 años y Rachel 16, tras haber estado ingresada durante dos semanas en el hospital. 
 
 
-### Padre de Helen y Rachel
+### Henry (padre de Helen y Rachel)
 
 * **Nombre**: Henry.
 * **Edad**: 35 años en el cumpleaños, 43 en la actualidad.
@@ -33,7 +33,7 @@ Cuando falleció su mujer fue quien lo pasó peor. Inconscientemente, le legó u
 La muerte de Rachel y, especialmente, sus circunstancias, lo hicieron enloquecer hasta el punto de ser despedido de su trabajo y necesitar el ingreso en un sanatorio, dejando a Helen sola hasta el momento en el que empieza el juego. 
 
 
-### Tío de Helen y Rachel
+### Erick (Tío de Helen y Rachel)
 
 * **Nombre**: Erick.
 * **Edad**: 43 años en el cumpleaños, 51 en la actualidad.
@@ -44,7 +44,7 @@ Hermano de la madre de Helen y Rachel. Un hombre con bastante humor y muy manita
 La muerte de Rachel le afectó, pero no dejó de expresar su "ya te lo estaba diciendo", dejando caer más culpa todavía en el padre, cosa que ayudó a su posterior internamiento. Para ese momento, ya era una persona bastante ajena a Helen. 
 
 
-### Mejor amiga de Helen
+### Lia (Mejor amiga de Helen)
 
 * **Nombre**: Lia.
 * **Edad**: 9 años en el cumpleaños, 17 en la actualidad.
@@ -53,7 +53,7 @@ La muerte de Rachel le afectó, pero no dejó de expresar su "ya te lo estaba di
 Una niña que estuvo siempre en la misma clase que Helen. Fue su mejor amiga hasta el instituto, cuando terminó mudándose con su familia a otra ciudad. Perdieron el contacto a partir de ese momento. Es una niña muy activa y popular en clase. Tiene mucho temperamento, pero a la vez es muy educada. 
 
 
-### Amiga tímida de Helen
+### Mary (Amiga tímida de Helen)
 
 * **Nombre**: Mary.
 * **Edad**: 9 años en el cumpleaños, 17 en la actualidad.
@@ -63,7 +63,7 @@ Una niña muy tímida que también compartió siempre clase con Lia y Helen. Má
 comenzó a tener más problemas fue flaqueando y terminó en nada. Mary decidió dejar los estudios con 16 años para dedicarse a la hostelería, ya que su familia era pobre y no pudieron permitirse pagar los estudios de su hija. 
 
 
-### Amigo bromista de Helen
+### Paul (Amigo bromista de Helen)
 
 * **Nombre**: Paul.
 * **Edad**: 9 años en el cumpleaños, 17 en la actualidad.
