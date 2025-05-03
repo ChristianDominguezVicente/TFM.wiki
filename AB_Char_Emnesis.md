@@ -1,4 +1,4 @@
-# Enmesis
+# Emnesis
 
 ## Moodboard general
 
