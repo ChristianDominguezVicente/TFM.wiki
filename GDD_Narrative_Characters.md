@@ -8,6 +8,7 @@
 
 ## Personajes secundarios
 
+
 ### Madre de Helen y Rachel
 
 * **Nombre**: Jane.
@@ -17,6 +18,7 @@
 Es quien organiza todo para las niñas y mantiene la economía familiar, a la vez que trae una fuente de ingresos mucho mayor que el padre. Suele estar estresada y, a pesar de que quiere a su familia, se olvida constantemente por la cantidad de estrés a la que está sometida.
 
 Fallece por una enfermedad terminal repentina cuando Helen tiene 11 años y Rachel 16, tras haber estado ingresada durante dos semanas en el hospital. 
+
 
 ### Padre de Helen y Rachel
 
@@ -30,6 +32,7 @@ Cuando falleció su mujer fue quien lo pasó peor. Inconscientemente, le legó u
 
 La muerte de Rachel y, especialmente, sus circunstancias, lo hicieron enloquecer hasta el punto de ser despedido de su trabajo y necesitar el ingreso en un sanatorio, dejando a Helen sola hasta el momento en el que empieza el juego. 
 
+
 ### Tío de Helen y Rachel
 
 * **Nombre**: Erick.
@@ -40,6 +43,7 @@ Hermano de la madre de Helen y Rachel. Un hombre con bastante humor y muy manita
 
 La muerte de Rachel le afectó, pero no dejó de expresar su "ya te lo estaba diciendo", dejando caer más culpa todavía en el padre, cosa que ayudó a su posterior internamiento. Para ese momento, ya era una persona bastante ajena a Helen. 
 
+
 ### Mejor amiga de Helen
 
 * **Nombre**: Lia.
@@ -47,6 +51,7 @@ La muerte de Rachel le afectó, pero no dejó de expresar su "ya te lo estaba di
 * **Profesión**: Estudiante.
 
 Una niña que estuvo siempre en la misma clase que Helen. Fue su mejor amiga hasta el instituto, cuando terminó mudándose con su familia a otra ciudad. Perdieron el contacto a partir de ese momento. Es una niña muy activa y popular en clase. Tiene mucho temperamento, pero a la vez es muy educada. 
+
 
 ### Amiga tímida de Helen
 
