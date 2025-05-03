@@ -10,6 +10,7 @@
     * **Capítulo 2**: 10 años.
     * **Capítulo 3**: 12 años.
     * **Capítulos 4 y 5**: 13 años. 
+* **Diseño visual**: [Helen - Biblia de Arte](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen)
 
 ## Descripción general
 

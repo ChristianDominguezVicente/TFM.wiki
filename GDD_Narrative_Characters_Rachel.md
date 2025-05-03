@@ -10,6 +10,7 @@
     * **Capítulo 2**: 15 años.
     * **Capítulo 3**: 17 años.
     * **Capítulos 4 y 5**: 18 años (†). 
+* **Diseño visual**: [Rachel - Biblia de Arte](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Rachel)
 
 ## Descripción general
 Hermana mayor de Helen, su infancia fue lo más normal que podría tener una niña. Al ser la primera en llegar, era la joya de la familia, aportando mucha felicidad y calidez en la casa. Si es cierto que la llegada de su hermana Helen, propició en ella una cierta envidia, dado que toda la atención la tenía la pequeña hermana. Aunque en un primer momento sea lo normal, resquició en parte su relación con su hermana, pero no siendo un obstáculo para quererla. 
