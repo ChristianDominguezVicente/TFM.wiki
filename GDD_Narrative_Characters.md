@@ -44,7 +44,7 @@ Hermano de la madre de Helen y Rachel. Un hombre con bastante humor y muy manita
 La muerte de Rachel le afectó, pero no dejó de expresar su "ya te lo estaba diciendo", dejando caer más culpa todavía en el padre, cosa que ayudó a su posterior internamiento. Para ese momento, ya era una persona bastante ajena a Helen. 
 
 
-### Lia (Mejor amiga de Helen)
+### Lia (Mejor amiga de Helen)
 
 * **Nombre**: Lia.
 * **Edad**: 9 años en el cumpleaños, 17 en la actualidad.
@@ -63,7 +63,7 @@ Una niña muy tímida que también compartió siempre clase con Lia y Helen. Má
 comenzó a tener más problemas fue flaqueando y terminó en nada. Mary decidió dejar los estudios con 16 años para dedicarse a la hostelería, ya que su familia era pobre y no pudieron permitirse pagar los estudios de su hija. 
 
 
-### Paul (Amigo bromista de Helen)
+### Paul (Amigo bromista de Helen)
 
 * **Nombre**: Paul.
 * **Edad**: 9 años en el cumpleaños, 17 en la actualidad.
