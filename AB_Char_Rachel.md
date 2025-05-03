@@ -1,17 +1,18 @@
 # Rachel
 
-## Ficha técnica
+## Bocetos con 14 años
 
-Texto
+### Boceto final
 
-## Moodboard con 9 años
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_Rachel14Sketch.png)
 
-![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_RachelMoodboard_1.png)
-![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_RachelMoodboard_2.png)
-![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_RachelMoodboard_3.png)
+### Bocetos previos
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_Rachel14Fail.png)
+
+## Moodboard con 14 años
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_RachelMoodboard.png)
 
 CORE DESIGN: Adolescente, con tintas marginales/macarras, pero con una expresividad de bondad. 
 
-## Bocetos con 14 años
-
-Texto
