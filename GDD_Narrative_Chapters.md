@@ -11,7 +11,7 @@ Los siete capítulos narrativos totales (Introducción, capítulos 1-5, desenlac
 * **Desenlace**: —
 
 
-## Capítulos
+## Capítulos
 
 * [Introducción](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_0)
 * [Capítulo 1](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_1)
