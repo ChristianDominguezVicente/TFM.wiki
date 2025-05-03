@@ -4,7 +4,7 @@
 
 ### Boceto final
 
-![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_Helen9Sketch.png)
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_Helen9Sketch.PNG)
 
 ### Bocetos previos
 
@@ -14,7 +14,7 @@
 
 ### Boceto final
 
-![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_Helen17Sketch.png)
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_Helen17Sketch.PNG)
 
 ### Bocetos previos
 
