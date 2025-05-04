@@ -4,6 +4,7 @@
 ![personajes primer piso](https://github.com/user-attachments/assets/a9b1594b-8f00-491e-9612-a7a8eca5531c)
 
 ---
+## PERSONAJES DEL NIVEL
 
 Los personajes son los siguientes con su respectiva ubicación, Idle y Función:
 
