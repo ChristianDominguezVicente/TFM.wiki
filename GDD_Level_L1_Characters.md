@@ -6,12 +6,12 @@
 ---
 ## PERSONAJES DEL NIVEL
 
-Los personajes son los siguientes con su respectiva ubicación, Idle y Función:
+Los personajes son los siguientes con su respectiva ubicación, _Idle_ y justificación:
 
 ### HELEN DEL FUTURO (21 AÑOS) – PROTAGONISTA  
 **Ubicación inicial:** En la entrada de la casa, frente a la puerta.  
 **Idle:** No tiene cuerpo físico, observa en silencio.  
-**Función:** Punto de inicio para las posesiones. El jugador controla a Helen desde este lugar.
+**Justificación:** Punto de inicio para las posesiones. El jugador controla a Helen desde este lugar.
 
 ### HELEN (9 AÑOS) – CUMPLEAÑERA  
 **Ubicación inicial:** En el comedor con su amiga Helen (planta baja).  
