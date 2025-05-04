@@ -19,12 +19,6 @@ Este concepto está un poco en el aire, por lo que definiré en que consistirá 
 
 En el caso del cooldown de posesión, el jugador una vez haya acabado el tiempo de posesión o se haya desprendido de él antes de tiempo, no podrá  poseer dicho cuerpo en un tiempo determinado. Esto hace que el proceso de posesión y desposesión no sea plano, es decir, que no esté el jugador todo el rato poseyendo y desprendiéndose de él todo el rato. En este caso, habrá que definir muy bien los patrones de los cuerpos a poseer, dado que éstos seguramente estén en movimento y a la hora de diseñar los niveles, se tendrá que definir sus pathings para que sea factible volver a poseerlos. 
 
-### Situaciones climatológicas o de ambiente adversas
-
-Para que no se sienta un juego de veo algo que poseer y soluciono el objetivo, propongo que el jugador tenga que buscar lugares seguros o formas para paliar las situaciones adversas del nivel. Por ejemplo, pongamos el caso del nivel del cumpleaños, podemos optar a que como es de día el sol le afecte al jugador, dado que es fotosensible, por lo que tendrá que resguardarse en zonas con sombra para no sucumbir. Otro ejemplo sería que la lluvia le afectase, a lo mejor no es muy lógico dado que sería ectoplasmático, es decir que todo le atravesaría pero se puede tirar porque sea sensible al agua. Y otro ejemplo sería en niveles con fuerte viento, dado que el jugador en su estado no tiene tanta masa o densidad, y sea sensible a fuertes rachas de viento, que le haga desplazarse o no poder avanzar en diferentes zonas. Todo ello va a ser sometido a debate, pero igualmente propongo ideas para empezar a trabajarlas. 
-
-En el caso de lugares cerrados, se puede proponer debufos más psicológicos, como claustrofobia, crisis de ansiedad o ansiedad. 
-
 ### Interacciones con el entorno
 
 A veces la persona a poseer no está disponible dado que las circunstancias en la que se encuentra imposibilita la acción. Por ende, el jugador deberá alterar el escenario para que dicha persona sea eligible. Por ejemplo, una persona está dormida, y el jugador deberá tirar algún elemento para despertarlo y poder poseerlo. 
