@@ -6,6 +6,7 @@ El script se encuentra en /Assets/Scripts/Dialogue.
 ## DialogueNode
 Clase **abstracta** que servirá como base para todos los nodos de diálogo.
 * **npcText**: texto que dice el NPC.
+* **image**: expresión del personaje.
 
 El script se encuentra en /Assets/Scripts/Dialogue.
 
@@ -23,6 +24,7 @@ Clase que hereda de **DialogueNode**, la cual representa una pregunta del NPC co
 Estructura en **DialogueQuestion** para una respuesta individual del jugador. 
 * **playerText**: la respuesta del jugador.
 * **nextIndex**: índice del siguiente diálogo.
+* **image**: expresión del personaje.
 
 El script se encuentra en /Assets/Scripts/Dialogue.
 
