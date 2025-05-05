@@ -66,6 +66,7 @@
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Interfaces"> Interfaces </a> </li>
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_NPCPos"> NPC Possessable </a> </li>
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ObjInt"> Object Interactuable </a> </li>
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Stairs"> Stairs </a> </li>
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData"> DialogueData </a> </li>
         <ul> <!-- TDD - DialogueData - Nivel3 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData_Editor"> DialogueDataEditor </a> </li>
