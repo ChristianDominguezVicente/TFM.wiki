@@ -27,16 +27,16 @@ Estarán disponibles las siguientes acciones:
 En esta función se maneja la lógica de interacción del jugador, adaptandose según el contexto.
 
 #### **Cinemáticas**
-Al estar en una cinemática, cuando el jugador presione **E/Δ** y el histórico no está activo existen dos opciones:
+Al estar en una cinemática, cuando el jugador presione **E/X** y el histórico no está activo existen dos opciones:
 * **Si es una Pregunta**: llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
 * **Si es una Frase** (sin modo auto o skip activado): llamará a su método Possess().
 
 #### **Pistas**
-Al pedir pistas, cuando el jugador presione **E/Δ** y el histórico no está activo existen dos opciones:
+Al pedir pistas, cuando el jugador presione **E/X** y el histórico no está activo existen dos opciones:
 * **Sin modo auto o skip activado**: llamará a su método Possess().
 
 #### **Si no esta en una Cinemática/Pista y hay que Responder a una pregunta**
-Al no estar en una cinemática y se ha hecho una pregunta al jugador, cuando este presione **E/Δ** llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
+Al no estar en una cinemática y se ha hecho una pregunta al jugador, cuando este presione **E/X** llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
 
 #### **Si no se puede interactuar**
 Si esta activa cualquiera de las siguientes opciones no se podrá interactuar:
@@ -45,7 +45,7 @@ Si esta activa cualquiera de las siguientes opciones no se podrá interactuar:
 * Modo **Skip** activado.
 
 #### **En otro caso**
-Esta funcionalidad se activará cuando el jugador presione **E/Δ**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
+Esta funcionalidad se activará cuando el jugador presione **E/X**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
 Posteriormente, si el objeto implementa la interfaz:
 * **IInteractuable**: llamará a su método Interact().
 * **IPossessable**: llamará a su método Possess().
@@ -67,7 +67,7 @@ Si esta activa cualquiera de las siguientes opciones no se podrá escuchar:
 * **Escuchar** ya activado.
 
 #### **En otro caso**
-Esta funcionalidad se activará cuando el jugador presione **E/Δ**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
+Esta funcionalidad se activará cuando el jugador presione **Z/□**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
 Posteriormente, si el objeto es un NPCPossessable:
 * **NPCPossessable**: llamará a su método StartListeningDialogue().
 
@@ -100,10 +100,10 @@ Tanto en Cinemáticas/Pistas como fuera de ellas, si el jugador presiona **R/□
 
 ## Skip
 En esta función se activa el modo de salto de diálogo **Skip** cuando el jugador pulse **Z/R2**. Al estar activo, el texto pasará rápidamente.
-Tanto en Cinemáticas/Pistas como fuera de ellas, si el jugador presiona **Z/R2** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Auto, activará o desactivará el modo Skip.
+Tanto en Cinemáticas/Pistas como fuera de ellas, si el jugador presiona **Z/△** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Auto, activará o desactivará el modo Skip.
 
 ## Spectral Vision
-Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el **clic derecho/R2**, diferenciados por colores.
+Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el **clic derecho/R1**, diferenciados por colores.
 
 En primer lugar, al pulsarlo se producirá una transición visual suave hacia el efecto visual, y al soltarlo ocurrirá lo mismo, pero de forma inversa. Para que esto ocurra se ha creado un nuevo _**Universal Renderer Data**_, llamado _Custom_Renderer_. Esta situado en /Assets/Settings.
 
