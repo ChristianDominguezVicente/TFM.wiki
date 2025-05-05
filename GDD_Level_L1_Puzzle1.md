@@ -30,6 +30,8 @@ Preparar el pastel de cumpleaños de Helen. Rachel había prometido hacerlo, per
 **Carga emocional:**  
 Si Rachel se aísla, Helen se molesta, y se bloquea la posibilidad de descubrir que Rachel sufre bullying → +1 hacia Desenlace 2
 
+![flow 1](https://github.com/user-attachments/assets/e9fa1600-bfa3-4b24-a5ce-69ec364ad6e0)
+
 **Pasos:**  
 1. Dirigirse al comedor.  
 2. Examinar el calendario para deducir la fecha de nacimiento de Helen (pista del código).  
