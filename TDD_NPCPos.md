@@ -2,6 +2,9 @@
 Los NPCs contarán con este script, junto con los tres scripts que componen al jugador, pero desactivados.
 A continuación, se explicará el script base de los NPC que se pueden poseer, esta situado en /Assets/Scripts.
 
+## Awake
+Esta función al iniciar el nivel se activa, donde conseguimos la referencia para algunas variables.
+
 ## Posses
 Esta función gestiona la lógica de cuando un jugador interactúa con un NPC, habiendo actualmente tres funcionalidades.
 
@@ -25,6 +28,7 @@ En primer lugar, desactiva los componentese del NPC, para posteriormente reactiv
 ## NextPhrase
 Esta función avanza el diálogo al siguiente nodo del guion, pudiendo ser una frase o una pregunta.
 * **Si el índice está fuera de rango**: terminará el diálogo llamando a la función EndDialogue().
+* **Si se ha conseguido una referencia del blur**: se activará el blur mediante la corrutina SetBlur(true).
 * **Si el nodo es una frase**: empezará a escribir la siguiente frase activando la corrutina WritePhrase("con la frase correspondiente").
 * **Si el nodo es una pregunta**: mostrará las respuestas correpondientes a la pregunta, llamando a la función ShowChoices("pregunta").
 
@@ -67,3 +71,9 @@ Esta función establece un nuevo índice para el diálogo al ser llamada.
 
 ## StartCinematicDialogue
 Esta función inicia un diálogo en una Cinemática, mostrando el diálogo correspondiente, bloqueando al jugador y NPCs durante la Cinemática. Empezará el sistema de diálogo como se explican en las demás funciones al llamar a NextPhrase().
+
+## StartListeningDialogue
+Esta función inicia el escuchar un diálogo, mostrando el diálogo correspondiente, bloqueando al jugador y NPCs. Se utilizará el ScriptableObject con los diálogos correspondientes a escuchar la conversación. Empezará el sistema de diálogo como se explican en las demás funciones al llamar a NextPhrase().
+
+## SetBlur
+En cualquier conversación se llamará a esta corrutina, la cual mediante una transición **Mathf.Lerp()**, se activará o desactivará el blur en la escena, haciendo que el jugador se centre más en los diálogos del juego.
