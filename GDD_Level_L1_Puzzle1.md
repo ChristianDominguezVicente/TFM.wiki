@@ -30,10 +30,10 @@ Preparar el pastel de cumpleaños de Helen. Rachel había prometido hacerlo, per
 **Carga emocional:**  
 Si Rachel se aísla, Helen se molesta, y se bloquea la posibilidad de descubrir que Rachel sufre bullying → +1 hacia Desenlace 2
 
-![flow 1](https://github.com/user-attachments/assets/e9fa1600-bfa3-4b24-a5ce-69ec364ad6e0)
+![flow 1](https://github.com/user-attachments/assets/8b3750e2-95e9-4105-83ab-f47372866753)
 
 **Pasos:**  
-1. Dirigirse al comedor.  
+1. Poseer al niño travieso en el exterior del jardín, para abrir la puerta de entrada y dirigirse al comedor.  
 2. Examinar el calendario para deducir la fecha de nacimiento de Helen (pista del código).  
 3. Ir a la oficina (planta baja) y abrir el cajón cerrado usando el código deducido → obtener llave maestra.  
 4. Usar la llave maestra para abrir el garaje.  
