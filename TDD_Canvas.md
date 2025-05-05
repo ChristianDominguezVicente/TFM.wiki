@@ -13,6 +13,15 @@ En primer lugar, obtendrá el controlador actual del **PossessionManager**, llam
 
 El script se encuentra en /Assets/Scripts.
 
+## PlayerListenUI
+Este script mostrará dinámicamente el texto de escuchar en pantalla cuando el jugador se acerque a un NPC poseíble.
+
+En primer lugar, obtendrá el controlador actual del **PossessionManager**, llamando a la función **GetInteractuables** para ver si hay algún objeto poseíble cerca:
+* **Si hay uno**: muestra el texto con la función **Show()**.
+* **Si no**: oculta la UI con la función **Hide()**.
+
+El script se encuentra en /Assets/Scripts.
+
 ## DialogueHistory
 Este script gestiona el histórico de todos los diálogos que ha participado o visto el jugador.
 * **AddLine**: Añade una línea al histórico, "Nombre: Texto".
@@ -28,6 +37,6 @@ Este script gestiona la UI de selección de respuestas en el sistema de diálogo
 * **MoveSelection**: Cambia la opción seleccionada al pulsar el jugador arriba o abajo. Si sale del rango, generá un bucle, empezando por el índice contrario. Por último, llamará a UpdatePanel() para actualizar el panel.
 * **Hide**: Oculta el panel de opciones, limpiando las respuestas anteriores al llamar a Clear().
 * **Clear**: Elimina todas las respuestas anteriores del panel.
-* **UpdatePanel**: Actualiza el color de los botones dependiendo de si está seleccionado o no.
+* **UpdatePanel**: Actualiza el color de los botones dependiendo de si está seleccionado o no. Por otra parte, también actualiza las expresiones del Player/NPC Poseído según la respuesta seleccionada.
 
 El script se encuentra en /Assets/Scripts.
