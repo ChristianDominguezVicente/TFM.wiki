@@ -10,11 +10,11 @@ Esta función gestiona la lógica de cuando un jugador interactúa con un NPC, h
 
 ### Si se está en una Cinemática
 * **NextPhrase**: Si ha terminado de escribir la frase y no se ha preguntado nada al jugador, pasará a la siguiente frase.
-* **CompletedPhrase**: Si se esta escribiendo la frase y el jugador pulsa **E/Δ**, completará la frase.
+* **CompletedPhrase**: Si se esta escribiendo la frase y el jugador pulsa **E/X**, completará la frase.
 
 ### Si el jugador ya está poseyendo otro NPC
 * **NextPhrase**: Si ha terminado de escribir la frase y no se ha preguntado nada al jugador, pasará a la siguiente frase.
-* **CompletedPhrase**: Si se esta escribiendo la frase y el jugador pulsa **E/Δ**, completará la frase.
+* **CompletedPhrase**: Si se esta escribiendo la frase y el jugador pulsa **E/X**, completará la frase.
 
 ### Si el jugador puede Posseer al NPC
 Llama al **PossesionManager** para iniciar la posesión del NPC si es posible.
