@@ -191,7 +191,7 @@ Una vez introducido los grupos de controles, en base a los mismos se detallará 
 * Saltar diálogo --> Z
 * Abrir el menú de pausa --> ESC
 
-##~# Controles del sistema de misiones
+### Controles del sistema de misiones
 
 #### Controles de mando
 
