@@ -10,7 +10,8 @@
 
 ![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_Helen9Fail.png)
 
-## Bocetos con 17 años
+
+## Bocetos con 17 años
 
 ### Boceto final
 
