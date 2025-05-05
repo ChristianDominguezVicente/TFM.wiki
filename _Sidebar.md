@@ -12,6 +12,7 @@
         <ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_HLD"> Documento de alto nivel </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_Mech"> Mecánicas </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Controls-Binding"> Mapeado de controles </a> </li>
         </ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative"> Diseño de Narrativa </a> </li>
         <ul> <!-- GDD - Diseño de Narrativa - Nivel3 -->
