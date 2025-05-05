@@ -21,6 +21,6 @@ Este script gestiona los diálogos en las Cinemáticas. Cada NPC tendrá un Scri
 El script se encuentra en /Assets/Scripts/Dialogue.
 
 ## Hint Manager
-Este script gestiona el sistema de pistas del nivel. Tiene la misma funcionalidad que un NPCPossessable, con la diferencia de que no se puede escuchar. Actualemente, solo se puede asignar un ScriptableObject con la información sobre las pistas, en un futuro se conectará con los ObjectosInteractuables del nivel y el sistema de misiones, para que proporcione las pistas correspondientes a los puzles no completados.
+Este script gestiona el sistema de pistas del nivel. Tiene la misma funcionalidad que un **NPCPossessable**, con la diferencia de que no se puede escuchar. Actualemente, solo se puede asignar un ScriptableObject con la información sobre las pistas, en un futuro se conectará con los **ObjectosInteractuables**del nivel y el sistema de misiones, para que proporcione las pistas correspondientes a los puzles no completados.
 
 El script se encuentra en /Assets/Scripts.
