@@ -10,7 +10,7 @@ Preparar el pastel de cumpleaños de Helen. Rachel había prometido hacerlo, per
 
 **Estructura:**  
 - El horno no funciona hasta que se active la válvula de gas en el garaje (cerrado).  
-- La llave del garaje se encuentra ahora en un cajón cerrado en la oficina (planta baja).  
+- La llave maestra se encuentra ahora en un cajón cerrado en la oficina (planta baja).  
 - Código: fecha de nacimiento de Helen, deducible por un dibujo infantil suyo marcado en el calendario del comedor.
 
 **Ingredientes a buscar:**  
@@ -30,13 +30,11 @@ Preparar el pastel de cumpleaños de Helen. Rachel había prometido hacerlo, per
 **Carga emocional:**  
 Si Rachel se aísla, Helen se molesta, y se bloquea la posibilidad de descubrir que Rachel sufre bullying → +1 hacia Desenlace 2
 
-![flow 1](https://github.com/user-attachments/assets/4ad674bd-3555-4688-911e-c6333fdac651)
-
 **Pasos:**  
 1. Dirigirse al comedor.  
 2. Examinar el calendario para deducir la fecha de nacimiento de Helen (pista del código).  
-3. Ir a la oficina (planta baja) y abrir el cajón cerrado usando el código deducido → obtener llave del garaje.  
-4. Usar la llave para abrir el garaje.  
+3. Ir a la oficina (planta baja) y abrir el cajón cerrado usando el código deducido → obtener llave maestra.  
+4. Usar la llave maestra para abrir el garaje.  
 5. Activar la válvula de gas en el garaje (habilita el horno).  
 6. Ir al jardín exterior y usar la misma llave del garaje para abrir el trastero → obtener el azúcar.  
 7. Ir a la cocina y recoger la harina (despensa).  
@@ -46,3 +44,6 @@ Si Rachel se aísla, Helen se molesta, y se bloquea la posibilidad de descubrir 
 11. Combinar ambas partes de la receta.  
 12. Usar los ingredientes y la receta para preparar el pastel en la cocina (ya con el horno funcionando).  
 13. Esperar a que el horno haya terminado de hacer el pastel.
+
+**Narrativa adicional:**  
+*Al finalizar el puzle, Helen pequeña cogerá la llave maestra y la esconderá en un cofre con combinación de 4 dígitos, que solo sabrá su amiga y que le susurrará mientras conversan (narrativa).*
