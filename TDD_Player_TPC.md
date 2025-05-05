@@ -2,7 +2,7 @@
 A continuación, se detallan las funcionalidades que se han añadido las originales del _Starter Assets Pack_.
 
 ## Update
-En esta función, la cual se ejecuta en cada frame, se establecerá qué acciones puede hacer el jugador dependiendo del contexto.
+En esta función, la cual se ejecuta en cada frame, se establecerá qué acciones puede hacer el jugador dependiendo del contexto. Se resetearán los inputs que coincidan los botones para realizar una acción, haciendo que no se solapen las diferentes acciones.
 
 ### Si el jugador está hablando o en una cinemática
 Estarán disponibles las siguientes acciones:
@@ -18,6 +18,8 @@ Estarán disponibles las siguientes acciones:
 * **GroundedCheck**
 * **Move**
 * **Interact**
+* **Listen**
+* **Hint**
 * **SpectralVision**
 * **Cancel**
 
@@ -29,7 +31,11 @@ Al estar en una cinemática, cuando el jugador presione **E/Δ** y el histórico
 * **Si es una Pregunta**: llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
 * **Si es una Frase** (sin modo auto o skip activado): llamará a su método Possess().
 
-#### **Si no esta en una Cinemática y hay que Responder a una pregunta**
+#### **Pistas**
+Al pedir pistas, cuando el jugador presione **E/Δ** y el histórico no está activo existen dos opciones:
+* **Sin modo auto o skip activado**: llamará a su método Possess().
+
+#### **Si no esta en una Cinemática/Pista y hay que Responder a una pregunta**
 Al no estar en una cinemática y se ha hecho una pregunta al jugador, cuando este presione **E/Δ** llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
 
 #### **Si no se puede interactuar**
@@ -50,27 +56,51 @@ Esta función detectará mediante **Physics.OverlapSphere** los objetos alrededo
 * **Si el jugador no está poseyendo un NPC**: buscará solo objetos implementen la interfaz IPossessable.
 Por último, devolverá el objeto más cercano según la distancia al jugador.
 
+## Listen
+Esta función permite al jugador escuchar a los NPCs, abriendo el sistema de diálogo.
+
+#### **Si no se puede escuchar**
+Si esta activa cualquiera de las siguientes opciones no se podrá escuchar:
+* **Diálogo Normal** activado.
+* Modo **Auto** activado.
+* Modo **Skip** activado.
+* **Escuchar** ya activado.
+
+#### **En otro caso**
+Esta funcionalidad se activará cuando el jugador presione **E/Δ**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
+Posteriormente, si el objeto es un NPCPossessable:
+* **NPCPossessable**: llamará a su método StartListeningDialogue().
+
+## Hint
+Esta función permite al jugador pedir una pista, abriendo el sistema de diálogo.
+
+**Si no hay otro diálogo activo y no esta el modo Cinemático activo**:
+* **HintManager**: llamará a su método Possess(), ya que implementa la interfaz IPossessable.
+
 ## History
 Esta función permite al jugador activar o desactivar el histórico con todos los diálogos que ha tenido hasta el momento. Se divide en dos modos esta función.
 
 ### **Cinemáticas**
 Si el jugador presiona **H/Select** y no se hecho ninguna pregunta al jugador, ni esta activo el modo Auto o el modo Skip, activará o desactivará el histórico con todos los diálogos hasta el momento, mostrando el ratón en pantalla cuando el histórico este activo, y ocultándolo cuando el histórico este desactivado.
 
+### **Pistas**
+Si el jugador presiona **H/Select** y no se hecho ninguna pregunta al jugador, ni esta activo el modo Auto o el modo Skip, activará o desactivará el histórico con todos los diálogos hasta el momento, mostrando el ratón en pantalla cuando el histórico este activo, y ocultándolo cuando el histórico este desactivado.
+
 ### **Si no esta en una Cinemática**
 Mediante GetInteractuables() se obtendrá el NPC más cercano, comprobando si tiene activo el modo Auto o el modo Skip. Si no lo tiene activado, el jugador podrá presionar **H/Select** mientras este hablando con un NPC, mostrando u ocultando el histórico.
 
 ## UI_Move
-Esta función gestiona la navegación en la interfaz. Esta funcionalidad funcionará tanto dentro como fuera de cinemáticas. Actualmente, estás son las funcionalidades que desempeña:
+Esta función gestiona la navegación en la interfaz. Esta funcionalidad funcionará tanto dentro como fuera de cinemáticas/pistas. Actualmente, estás son las funcionalidades que desempeña:
 * **Seleccionar la respuesta correspondiente a una pregunta**: detecta la entrada vertical del jugador, **ui_mover.y**
 * **Desplazarse por el histórico de los diálogos**: desplazamiento vertical usando la entrada direccional.
 
 ## Auto
 En esta función se activa el modo de conversación automática o **Auto** cuando el jugador pulse **R/□**. Al estar activo, el texto pasará lentamente de manera autónoma.
-Tanto en Cinemáticos como fuera de ellas, si el jugador presiona **R/□** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Skip, activará o desactivará el modo Auto.
+Tanto en Cinemáticas/Pistas como fuera de ellas, si el jugador presiona **R/□** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Skip, activará o desactivará el modo Auto.
 
 ## Skip
 En esta función se activa el modo de salto de diálogo **Skip** cuando el jugador pulse **Z/R2**. Al estar activo, el texto pasará rápidamente.
-Tanto en Cinemáticos como fuera de ellas, si el jugador presiona **Z/R2** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Auto, activará o desactivará el modo Skip.
+Tanto en Cinemáticas/Pistas como fuera de ellas, si el jugador presiona **Z/R2** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Auto, activará o desactivará el modo Skip.
 
 ## Spectral Vision
 Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el **clic derecho/R2**, diferenciados por colores.
