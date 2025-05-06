@@ -32,6 +32,10 @@ Rememorar tus recuerdos nunca fue tan importante, dado que la esencia de los mis
 
 Cada uno de los niveles reavivan ecos del pasado que tenía Helen guardado en su alma. Completar cada uno de los objetivos generará la esencia necesaria para adentrarte en la historia de Rachel y tenerla aún más presente si cabe. Además, cada uno de los recuerdos esconden objetivos secretos, que dará pie a un nuevo vuelco en el destino que te deparará.
 
+**Aprovecha el entorno que te rodea**
+
+En cada uno de los niveles, tendrás a disposición tanto objetos, mecanismos e incluso valerte de los personajes que habitan el lugar para completar cada uno de tus objetivos. Deberás jugar muy bien tus cartas, y utilizar todos los recursos que se te proporcionan para completar tu misión. Desde activar mecanismos para provocar un suceso, como obtener llaves para abrir nuevas áreas, o incluso escuchar conversaciones u visualizar objetos del entorno que te proporcionarán información relevante para seguir avanzando.
+
 
 ## Ambientación
 
