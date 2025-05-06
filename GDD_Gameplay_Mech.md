@@ -19,7 +19,7 @@ Este concepto está un poco en el aire, por lo que definiré en que consistirá 
 
 En el caso del cooldown de posesión, el jugador una vez haya acabado el tiempo de posesión o se haya desprendido de él antes de tiempo, no podrá  poseer dicho cuerpo en un tiempo determinado. Esto hace que el proceso de posesión y desposesión no sea plano, es decir, que no esté el jugador todo el rato poseyendo y desprendiéndose de él todo el rato. En este caso, habrá que definir muy bien los patrones de los cuerpos a poseer, dado que éstos seguramente estén en movimento y a la hora de diseñar los niveles, se tendrá que definir sus pathings para que sea factible volver a poseerlos. 
 
-### Interacciones con el entorno
+### Interacciones con el entorno (mecanismos y objetos del nivel)
 
 A veces la persona a poseer no está disponible dado que las circunstancias en la que se encuentra imposibilita la acción. Por ende, el jugador deberá alterar el escenario para que dicha persona sea eligible. Por ejemplo, una persona está dormida, y el jugador deberá tirar algún elemento para despertarlo y poder poseerlo. A su vez, podrás valerte de algunos objetos o acontecimientos que sucedan, por ejemplo una conversación, para obtener información valiosa para estar más cerca de cumplir tus objetivos.
 
