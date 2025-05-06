@@ -66,43 +66,19 @@ Una vez introducido los grupos de controles, en base a los mismos se detallará 
 
 ##### PlayStation
 
-* Movimiento del jugador --> joystick izquierdo
-* Movimiento de la cámara --> joystick derecho
-* Interactuar --> botón X
-* Visualizar objetivos de la misión --> botón L1
-* Pausar el juego --> botón options
-* Esprintar --> botón R2
-* Cancelar posesión--> botón O
-* Utilizar visión espectral --> botón R1
-* Escuchar conversación --> botón cuadrado
-* Pedir pista --> botón triángulo
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesDentroDelJuego_Play_Frontal.png)
+
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesDentroDelJuego_Play_Trasera.png)
 
 ##### Xbox
 
-* Movimiento del jugador --> joystick izquierdo
-* Movimiento de la cámara --> joystick derecho
-* Interactuar --> botón A
-* Visualizar objetivos de la misión --> botón LB
-* Pausar el juego --> botón start
-* Esprintar --> botón RT
-* Cancelar posesión--> botón B
-* Utilizar visión espectral --> botón RB
-* Escuchar conversación --> botón X
-* Pedir pista --> botón Y
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesDentroDelJuego_Xbox_Frontal.png)
+
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesDentroDelJuego_Xbox_Trasera.png)
 
 #### Controles del teclado
 
-* Movimiento del jugador --> WASD
-* Movimiento de la cámara --> movimiento del ratón
-* Interactuar --> E
-* Visualizar objetivos de la misión --> TAB
-* Pausar el juego --> ESC
-* Saltar --> Espacio
-* Esprintar --> Shift izquierdo
-* Cancelar posesión --> Q
-* Utilizar visión espectral --> botón click derecho del ratón
-* Escuchar conversación --> Z
-* Pedir pista --> R
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesDentroDelJuego_TecladoRaton.png)
 
 ### Controles referidos a los menús de pausa
 
@@ -110,30 +86,15 @@ Una vez introducido los grupos de controles, en base a los mismos se detallará 
 
 ##### PlayStation
 
-* Navegar por las opciones --> joystick izquierdo/D-Pad
-* Seleccionar opción del menú --> botón X
-* Volver al menú anterior --> botón O
-* Restaurar valores por defecto --> botón cuadrado
-* Marcar/desmarcar check de una opción --> botón X
-* Reanudar el juego --> botón options
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesMenuPausa_Play_Frontal.png)
 
 ##### Xbox
 
-* Navegar por las opciones --> joystick izquierdo/D-Pad
-* Seleccionar opción del menú --> botón A
-* Volver al menú anterior --> botón B
-* Restaurar valores por defecto --> botón X
-* Marcar/desmarcar check de una opción --> botón A
-* Reanudar el juego --> botón start
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesMenuPausa_Xbox_Frontal.png)
 
 #### Controles del teclado
 
-* Navegar por las opciones --> movimiento del ratón
-* Seleccionar opción del menú --> botón click izquierdo del ratón
-* Volver al menú anterior --> botón de retroceso
-* Restaurar valores por defecto --> R
-* Marcar/desmarcar check de una opción --> botón click izquierdo del ratón
-* Reanudar el juego --> ESC
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesMenuPausa_TecladoRaton.png)
 
 ### Controles de cinemáticas
 
@@ -141,21 +102,15 @@ Una vez introducido los grupos de controles, en base a los mismos se detallará 
 
 ##### PlayStation
 
-* Detener/Reanudar cinemática --> botón options
-* Saltar cinemática (previamente la cinemática tiene que estar detenida) --> mantener pulsado el botón X
-* Abrir el menú de opciones (previamente la cinemática tiene que estar detenida) --> botón triángulo
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesCinematicasPlay_Frontal.png)
 
 ##### Xbox
 
-* Detener/Reanudar cinemática --> botón start
-* Saltar cinemática (previamente la cinemática tiene que estar detenida) --> mantener pulsado el botón A
-* Abrir el menú de opciones (previamente la cinemática tiene que estar detenida) --> botón Y
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesCinematicas_Xbox_Frontal.png)
 
 #### Controles del teclado
 
-* Detener/Reanudar cinemática --> ESC
-* Saltar cinemática (previamente la cinemática tiene que estar detenida) --> mantener pulsado la tecla de espacio
-* Abrir el menú de opciones (previamente la cinemática tiene que estar detenida) --> P
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesCinematicas_TecladoRaton.png)
 
 ### Controles del sistema de diálogos
 
@@ -163,33 +118,19 @@ Una vez introducido los grupos de controles, en base a los mismos se detallará 
 
 ##### PlayStation
 
-* Navegar entre las respuestas --> joystick izquierdo
-* Elegir respuesta --> botón X
-* Pasar a la siguiente línea de diálogo --> botón X
-* Poner/quitar el modo automático --> botón cuadrado
-* Visualizar el historial del diálogo --> botón L1
-* Saltar diálogo --> botón triángulo
-* Abrir el menú de pausa --> botón options
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesSistemaDialogos_Play_Frontal.png)
+
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesSistemaDialogos_Play_Trasera.png)
 
 ##### Xbox
 
-* Navegar entre las respuestas --> joystick izquierdo
-* Elegir respuesta --> botón A
-* Pasar a la siguiente línea de diálogo --> botón A
-* Poner/quitar el modo automático --> botón X
-* Visualizar el historial del diálogo --> botón LB
-* Saltar diálogo --> botón Y
-* Abrir el menú de pausa --> botón start
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesSistemaDialogos_Xbox_Frontal.png)
+
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesSistemaDialogos_Xbox_Trasera.png)
 
 #### Controles del teclado
 
-* Navegar entre las respuestas --> joystick izquierdo
-* Elegir respuesta --> botón click izquierdo del ratón
-* Pasar a la siguiente línea de diálogo --> botón click izquierdo del ratón
-* Poner/quitar el modo automático --> R
-* Visualizar el historial del diálogo --> H
-* Saltar diálogo --> Z
-* Abrir el menú de pausa --> ESC
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesSistemaDialogos_TecladoRaton.png)
 
 ### Controles del sistema de misiones
 
@@ -197,16 +138,13 @@ Una vez introducido los grupos de controles, en base a los mismos se detallará 
 
 ##### PlayStation
 
-* Navegar por las distintas misiones --> joystick izquierdo
-* Volver al juego --> botón círculo
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesSistemaMisiones_Play_Frontal.png)
 
 ##### Xbox
 
-* Navegar por las distintas misiones --> joystick izquierdo
-* Volver al juego --> botón B
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesSistemaMisiones_Xbox_Frontal.png)
 
 #### Controles del teclado
 
-* Navegar por las distintas misiones --> movimiento con el ratón
-* Volver al juego --> ESC
+![Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ControlesSistemaMisiones_TecladoRaton.png)
 
