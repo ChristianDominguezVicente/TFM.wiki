@@ -21,7 +21,7 @@ En el caso del cooldown de posesión, el jugador una vez haya acabado el tiempo 
 
 ### Interacciones con el entorno
 
-A veces la persona a poseer no está disponible dado que las circunstancias en la que se encuentra imposibilita la acción. Por ende, el jugador deberá alterar el escenario para que dicha persona sea eligible. Por ejemplo, una persona está dormida, y el jugador deberá tirar algún elemento para despertarlo y poder poseerlo. 
+A veces la persona a poseer no está disponible dado que las circunstancias en la que se encuentra imposibilita la acción. Por ende, el jugador deberá alterar el escenario para que dicha persona sea eligible. Por ejemplo, una persona está dormida, y el jugador deberá tirar algún elemento para despertarlo y poder poseerlo. A su vez, podrás valerte de algunos objetos o acontecimientos que sucedan, por ejemplo una conversación, para obtener información valiosa para estar más cerca de cumplir tus objetivos.
 
 ### Interacciones con NPC
 
