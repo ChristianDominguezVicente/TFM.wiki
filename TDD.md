@@ -25,7 +25,7 @@ Los diálogos se estructuran en un **ScriptableObject** llamado **DialogueData**
 
 **DialogueHistory** es la clase que gestiona el histórico de conversación que ha tenido el jugador con **HintManager** y **NPCPossessable**. 
 
-Por último, un jugador puede activar entrando **TriggerCinematic** un **CinematicDialogue** con **NPCPossessable**. Este **CinematicDialogue** está compuesto de **DialogueEntry**. También, el jugador podrá interactuar con **ObjectInteractuables** y **Stairs**, siendo **ObjectInteractuables** los distintos objetos que hay repartidos por él nivel para resolver el puzle, y Stairs un _trigger_ para poder acceder a la parte de arriba de la casa en la que se sitúa el juego.
+Por último, un jugador puede activar entrando **TriggerCinematic** un **CinematicDialogue** con **NPCPossessable**. Este **CinematicDialogue** está compuesto de **DialogueEntry**. También, el jugador podrá interactuar con **ObjectInteractuables** y **Stairs**, siendo **ObjectInteractuables** los distintos objetos que hay repartidos por él nivel para resolver el puzle, y **Stairs** un _trigger_ para poder acceder a la parte de arriba de la casa en la que se sitúa el juego.
  
 ![Diseño Arquitectónico](https://github.com/user-attachments/assets/948fcc68-b741-4f2a-85f6-272b884d0143)
 
