@@ -83,7 +83,7 @@
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DA"> Diseño Arquitectónico </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DM"> Diagrama Modular </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_I"> Implementación </a> </li>
-            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RM"> Requisitos Mínimos </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RT"> Requisitos Técnicos </a> </li>
         </ul> <!-- TDD - Nivel3 -->
     </ul> <!-- TDD - Nivel2 -->
                                                 <!--                    -->
