@@ -1,5 +1,5 @@
-# TDD
-El TDD (_Technical Design Document_) cuenta con las siguientes páginas:
+# Módulos que componen el Proyecto
+Estos son los módulos que componen el Proyecto:
 
 * [Player](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Player)
 * [Interfaces](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Interfaces)
