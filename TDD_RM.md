@@ -1,4 +1,4 @@
-La estimación que se ha realizado sobre cuáles son los requisitos **MÍNIMOS **que se necesita para jugar este juego basado en juegos que nos han influenciado: 
+La estimación que se ha realizado sobre cuáles son los requisitos **MÍNIMOS** que se necesita para jugar este juego basado en juegos que nos han influenciado: 
 
 * Requiere un procesador y un sistema operativo de 64 bits 
 * **SO:** Windows 7/8 (se necesita SO de 64 bits). 
