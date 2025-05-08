@@ -46,6 +46,6 @@ Otra de las tareas que se realiza en **ThirdPersonController**, es cuando se act
 
 **Figura 4:** UI_Move (Diagrama de Secuencia) 
 
-En este caso, se puede ver los diferentes caminos y comprobaciones que hace **ThirdPersonController **antes de activar el histórico. En primer lugar, estará detectando en el método **Update()** si se pulsa el _input_ asociado a **UI_Move** en **StarterAssetsInputs**. 
+En este caso, se puede ver los diferentes caminos y comprobaciones que hace **ThirdPersonController** antes de activar el histórico. En primer lugar, estará detectando en el método **Update()** si se pulsa el _input_ asociado a **UI_Move** en **StarterAssetsInputs**. 
 
 Después de esto, habrá varias comprobaciones para diferentes situaciones dependiendo de si el jugador está en una Cinemática, pidiendo una pista o respondiendo una pregunta, detectando los _inputs_ correspondientes para pasar a la siguiente respuesta mediante **MoveSelection(direction)**, actualizándolo en _UI_ mediante **UpdatePanel()**. 
