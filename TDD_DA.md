@@ -1,3 +1,5 @@
+# Diseño Arquitectónico
+
 En este juego, la clase principal es ThirdPersonController, la cual se relaciona con la mayoría de las otras clases, siendo la clase que llevará el jugador en todo momento. Principalmente, se relaciona con NPCPossessable, en una relación 1 a 0..1, debido a que solamente puede poseer/interactuar con NPC a la vez, tanto para poseerlo, escucharlo o hablar con él. 
 
 Por otra parte, esta clase siempre va acompañada de BasicRigidBodyPush, la cual controla la física del personaje, y StarterAssetsInput, el cual gestiona el sistema de Inputs. Estas dos clases se relacionan con ThirdPersonController en 1 a 1, debido a que se necesitan para funcionar correctamente. InputDetector detecta los Inputs de StarterAssetsInput, para cambiar dinámicamente la UI dependiendo de si está usando gamepad o teclado y ratón, siendo una relación 1 a 1. 
