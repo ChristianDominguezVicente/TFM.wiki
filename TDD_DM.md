@@ -35,7 +35,7 @@ En **ThirdPersonController**, otra de las relaciones importantes es el modo de d
 
 **Figura 3:** Auto (Diagrama de Secuencia) 
 
-En esta tarea se puede ver los diferentes caminos y comprobaciones que hace **ThirdPersonController **antes de activar el modo automático. En primer lugar, estará detectando en el método **Update()** si se pulsa el _input_ asociado a **Auto** en **StarterAssetsInputs**. 
+En esta tarea se puede ver los diferentes caminos y comprobaciones que hace **ThirdPersonController** antes de activar el modo automático. En primer lugar, estará detectando en el método **Update()** si se pulsa el _input_ asociado a **Auto** en **StarterAssetsInputs**. 
 
 Posteriormente, independientemente del modo en el que este el jugador, activará siempre un método llamado **Autotalk()**, activando una corrutina llamada **AutoTalkCoroutine()** que irá reproduciendo la conversación automáticamente. 
 
