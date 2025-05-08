@@ -78,7 +78,7 @@
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_GM"> Game Manager </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Canvas"> Canvas </a> </li>
         </ul> <!-- TDD - Nivel3 -->
-        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_AS"> Arquitectura de Software </a> </li>
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_AS"> Arquitectura del Software </a> </li>
 <ul> <!-- TDD - Nivel3 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DA"> Diseño Arquitectónico </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DM"> Diagrama Modular </a> </li>
