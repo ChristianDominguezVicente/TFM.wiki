@@ -59,7 +59,7 @@
                                                 <!--         -->
     <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD"> TDD </a> </li>
     <ul> <!-- TDD - Nivel2 -->
-        <li> <a> Módulos </a> </li>
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_M"> Módulos </a> </li>
         <ul> <!-- TDD - Nivel3 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Player"> Player </a> </li>
             <ul> <!-- TDD - Player - Nivel4 -->
@@ -78,7 +78,7 @@
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_GM"> Game Manager </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Canvas"> Canvas </a> </li>
         </ul> <!-- TDD - Nivel3 -->
-        <li> <a> Arquitectura de Software </a> </li>
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_AS"> Arquitectura de Software </a> </li>
 <ul> <!-- TDD - Nivel3 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DA"> Diseño Arquitectónico </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DM"> Diagrama Modular </a> </li>
