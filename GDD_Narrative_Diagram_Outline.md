@@ -29,7 +29,7 @@ La totalidad de elementos distintos dentro del nivel 1 teniendo en cuenta su ubi
             * Cadena original de la bici de Helen.
             * Azúcar.
         * Oficina:
-            * Llave maestra.
+            * Llave maestra (puzle 1).
             * Papel de regalo.
         * Cocina:
             * Calendario.
@@ -38,23 +38,25 @@ La totalidad de elementos distintos dentro del nivel 1 teniendo en cuenta su ubi
             * Horno.
             * Receta del pastel (parte 1).
         * Garaje:
+            * Puerta del garaje.
             * Válvula de gas.
     * Primera planta
         * Baño común:
-            * Nota (1).
+            * Nota.
             * Caja de herramientas.
         * Vestidor:
-            * Foto (4).
+            * Foto.
         * Habitación de los padres:
             * Carta respuesta de Helen.
         * Habitación de Rachel:
+            * Puerta de la habitación de Rachel.
             * Receta del pastel (parte 2).
             * Diario de Rachel.
             * Papel 4 iconos.
-            * Poster (3).
-            * Tablet (5).
+            * Poster.
+            * Tablet.
         * Habitación de Helen:
-            * Llave del trastero.
+            * Llave maestra (puzle 2 y siguientes).
             * Manual de montajes.
             * Dibujo de Helen.
 
@@ -74,7 +76,7 @@ La totalidad de elementos distintos dentro del nivel 1 teniendo en cuenta su ubi
             * Mary (niña tímida).
     * Primera planta:
         * Habitación de Rachel:
-            * Rachel (hermana mayor).
+            * Rachel (hermana mayor). (! - No interactuable)
 
 
 Algunos elementos van desapareciendo y algunos personajes van cambiando de sitio según el diseño narrativo del nivel. A mayores, siempre existe una interacción adicuonal con Emnesis (pista) que va cambiando según la fase del puzle y el puzle en el que se encuentra el jugador.
