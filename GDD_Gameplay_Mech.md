@@ -21,9 +21,9 @@ En el caso del cooldown de posesión, el jugador una vez haya acabado el tiempo 
 
 ### Interacciones con el entorno (mecanismos y objetos del nivel)
 
-A veces la persona a poseer no está disponible dado que las circunstancias en la que se encuentra imposibilita la acción. Por ende, el jugador deberá alterar el escenario para que dicha persona sea eligible. Por ejemplo, una persona está dormida, y el jugador deberá tirar algún elemento para despertarlo y poder poseerlo. A su vez, podrás valerte de algunos objetos o acontecimientos que sucedan, por ejemplo una conversación, para obtener información valiosa para estar más cerca de cumplir tus objetivos.
+Las circunstancias en las que se encuentran algunos personajes imposibilitan la acción de poseerlos. Para que dicha persona sea elegible, el jugador deberá alterar el escenario, por ejemplo, tirando algún elemento para despertar a un personaje y habilitarlo. El jugador podrá valerse de algunos objetos o acontecimientos como conversaciones para obtener información valiosa que le acercará a la consecución de sus objetivos. 
 
 ### Interacciones con NPC
 
-El jugador de manera adicional para conocer más sobre el lore, del juego, puede meterse en la mente de los NPC e incluso escuchar sus conversaciones, para obtener información de la historia, e incluso desbloquear objetivos secretos.
+El jugador puede meterse en la mente de los NPC e incluso escuchar sus conversaciones para obtener información adicional para la historia, objetivos secretos y el lore del juego. 
 

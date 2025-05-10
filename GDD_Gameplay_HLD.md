@@ -34,7 +34,7 @@ Cada uno de los niveles reavivan ecos del pasado que tenía Helen guardado en su
 
 **Aprovecha el entorno que te rodea**
 
-En cada uno de los niveles, tendrás a disposición tanto objetos, mecanismos e incluso valerte de los personajes que habitan el lugar para completar cada uno de tus objetivos. Deberás jugar muy bien tus cartas, y utilizar todos los recursos que se te proporcionan para completar tu misión. Desde activar mecanismos para provocar un suceso, como obtener llaves para abrir nuevas áreas, o incluso escuchar conversaciones u visualizar objetos del entorno que te proporcionarán información relevante para seguir avanzando.
+En cada uno de los niveles tendrás a tu disposición objetos y mecanismos, e incluso podrás valerte de los personajes que habitan el lugar para completar cada uno de tus objetivos. Deberás jugar muy bien tus cartas y utilizar todos los recursos que se te proporcionan para completar tu misión: desde activar mecanismos para provocar un suceso, hasta obtener llaves para abrir nuevas áreas, pasando por escuchar conversaciones o visualizar objetos del entorno que te proporcionarán información relevante para seguir avanzando.
 
 
 ## Ambientación
