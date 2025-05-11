@@ -9,6 +9,8 @@ Preparar el pastel de cumpleaños de Helen. Rachel había prometido hacerlo, per
 - Asociación emocional (calendario)
 
 **Estructura:**  
+- Abrir la puerta de la casa.
+- Encontrar los ingredientes del pastel. 
 - El horno no funciona hasta que se active la válvula de gas en el garaje (cerrado).  
 - La llave maestra se encuentra ahora en un cajón cerrado en la oficina (planta baja).  
 - Código: fecha de nacimiento de Helen, deducible por un dibujo infantil suyo marcado en el calendario del comedor.
