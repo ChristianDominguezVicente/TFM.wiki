@@ -66,7 +66,7 @@ Versión 1.3 (14/05)
 (alineados verticalmente a la izquierda)
 
 - *Opciones de texto*: Ajustes de la configuración del sistema de dialogo incluyendo la reproducción automática, opacidad del cuadro de texto y la velocidad del texto.
-- *Gráficos:* Configuración del modo de pantalla, resolución, brillo y otros ajustes.
+- *Gráficos:* Configuración del modo de pantalla, resolución y brillo.
 - *Audio:* Ajustes de volumen (bgm, sfx, voice, general).
 - *Teclado/Mando:* Visualización de la configuración del mando/teclado/ratón.
 - *Idioma:* Selección de lenguaje <a name="_int_4jtcmabc"></a>Español/English.
