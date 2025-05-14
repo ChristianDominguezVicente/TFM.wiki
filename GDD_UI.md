@@ -128,10 +128,18 @@ Versión 1.3 (14/05)
 
 
 # Flujo de pantallas 
+## Flujo Menú inicio
+![Flujo menuInicio](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-MenuInicial.drawio.png)
 
+## Flujo HUD
+![Flujo HUD](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-HUD.drawio.png)
 
+## Flujo Menú de opciones
+![Flujo menuOpciones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-MenuOpciones.drawio.png)
 
+## Flujo sistema de misiones
+![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-SistemaMisiones.drawio.png)
 
-
-
+## Flujo Menú Pausa
+![Flujo menuPausa](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-MenuPausa.drawio.png)
 
