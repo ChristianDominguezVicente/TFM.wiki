@@ -16,6 +16,6 @@ Los diálogos se estructuran en un ScriptableObject llamado **DialogueData**, el
 
 Por último, un jugador puede activar entrando **TriggerCinematic** un **CinematicDialogue** con **NPCPossessable**. Este **CinematicDialogue** está compuesto de **DialogueEntry**. También, el jugador podrá interactuar con **ObjectInteractuables** y **Stairs**, siendo **ObjectInteractuables** los distintos objetos que hay repartidos por él nivel para resolver el puzle, y **Stairs** un trigger para poder acceder a la parte de arriba de la casa en la que se sitúa el juego. 
 
-![Diseño Arquitectónico](https://github.com/user-attachments/assets/862bada3-1eb9-4286-b544-e04e33963ff4)
+![Diseño Arquitectónico](https://github.com/user-attachments/assets/978e944d-1bca-496d-8d24-e6301b5dc4a2)
 
 **Figura 1:** Modelo de Dominio (Diagrama de Clases) 
