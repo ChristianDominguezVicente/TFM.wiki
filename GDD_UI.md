@@ -1,5 +1,5 @@
-# Diseño de  UX/UI
-Versión 1.0 (22/04)
+# GDD UI/UX
+Versión 1.3 (14/05)
 
 **Pantallas** 
 
@@ -17,32 +17,36 @@ Versión 1.0 (22/04)
 
 - Título del juego (esquina superior izquierda).
 - Botones (alineados verticalmente a la izquierda):
-  - *Start*: Submenú con opción de nueva partida o cargar partida.
-  - *Options*: Acceso al menú de opciones.
-  - *Memories*: Galería de finales desbloqueables.
-  - *Credits*: Mención del equipo involucrado en el juego. 
-  - *Quit*: Cierre del juego.
+  - *Inicio*: Submenú con opción de nueva partida o cargar partida.
+  - *Opciones*: Acceso al menú de opciones.
+  - *Memorias*: Galería de finales desbloqueables.
+  - *Créditos*: Mención del equipo involucrado en el juego. 
+  - *Salir*: Cierre del juego.
 
 **Interacciones:**
 
 - Efecto de sonido al seleccionar botones.
 - Cambio de color al resaltar un botón.
+- Audio de fondo.
 - Audio en los créditos (?).
 - Audio en las memorias (?).
 
 ## HUD 
-
 **Aparece**: Durante el juego. 
 
 **Elementos persistentes:** 
 
-- Barra de misiones (esquina superior izquierda).
+- Barra de misiones (superior izquierda).
 
 **Elementos emergentes:** 
 
-- Barra del tiempo de posesión (POR DETERMINAR POSICIÓN).
-- Barra del *cooldown* de posesión (POR DETERMINAR POSICIÓN).
-- Botón de interacción (centro derecho).
+- Barra del tiempo de posesión (esquina superior izquierdo).
+- Barra del *cooldown* de posesión (esquina superior izquierdo).
+- Botón de interacción una vez poseído (inferior derecho).
+- Botón de escucha en forma espectral (inferior derecho).
+- Botón de conversación una vez poseído (inferior derecho).
+- Botón de poseer en forma espectral (inferior derecho).
+- Cancelar posesión (inferior derecho).
 - Indicador de autoguardado (círculo pequeño en la esquina inferior derecha).
 - Sistema de diálogos.
 
@@ -61,34 +65,38 @@ Versión 1.0 (22/04)
 
 (alineados verticalmente a la izquierda)
 
-- *Game Settings* : Ajustes narrativos del juego. 
-- *Graphics:* Configuración de resolución, brillo, efectos visuales, etc.
+- *Opciones de texto*: Ajustes de la configuración del sistema de dialogo incluyendo la reproducción automática, opacidad del cuadro de texto y la velocidad del texto.
+- *Gráficos:* Configuración del modo de pantalla, resolución, brillo y otros ajustes.
 - *Audio:* Ajustes de volumen (bgm, sfx, voice, general).
-- *Control Options:* Personalización de mandos/teclado/ratón.
-- *Back:* Volver al menú anterior.
+- *Teclado/Mando:* Visualización de la configuración del mando/teclado/ratón.
+- *Idioma:* Selección de lenguaje <a name="_int_4jtcmabc"></a>Español/English.
+- *Restaurar valores:* Volver a los ajustes predeterminados del juego.
+- *Volver:* Volver al menú anterior.
 
 **Interacciones:**
 
 - Mismos efectos de sonido/color que el menú principal.
 
 ## Sistema de Misiones 
-**Aparece:** Al pulsar \_\_ ratón/mando \_\_  
+**Aparece:** Al presionar el botón L1 en PlayStation 5, el botón LB en Xbox o la tecla TAB en un teclado.
 
 **Elementos:** (PROVISIONAL - POR DETERMINAR POSICIÓN)
 
-- Botón del capítulo. 
-- Título de la misión
-- Tipo de misión 
-- Descripción de la misión 
+- Botón para navegar por las misiones (esquina inferior izquierdo).
+- Botón para volver al HUD (esquina inferior izquierdo).
+- Título de la misión (esquina superior izquierdo).
+- Número del capítulo (esquina superior izquierdo).
+- Descripción de la misión (centro).
+- Objetivos de la misión (centro).
 ## Sistema de Diálogos
 **Aparece:** Al interaccionar con NPCs.
 
 **Elementos:**
 
-- Barra narrativa del texto. (abajo centro)
-- Barra circular: Retrato circular del personaje.(abajo izquierda) 
-- Barra del nombre del personaje.(abajo izquierda) 
-- Botones: (abajo derecha)
+- Barra narrativa del texto. (inferior centro)
+- Barra circular: Retrato circular del personaje. (inferior izquierda)  
+- Barra del nombre del personaje. (inferior izquierda)
+- Botones: (inferior derecha)
   - *Skip :* Omitir diálogo.
   - *History*: Submenú del historial de conversaciones.
   - *Next:* Avanza al siguiente diálogo.
@@ -100,17 +108,17 @@ Versión 1.0 (22/04)
 - Efecto de color al estar en un botón.
 
 ## Menú Pausa
-**Aparece**: Al pulsar \_\_ ratón/mando \_\_  
+**Aparece**: Al presionar el botón de opciones en PlayStation 5, botón START en Xbox o la tecla ESC en un teclado.
 
 **Elementos:** 
 
-(alineados verticalmente a la izquierda) 
+(alineados verticalmente a la izquierda)
 
-- *Save*: Guardar partida actual. 
-- *Load*: Cargar partida guardada.
-- *Options*: Acceso al menú de opciones.
-- *Back*: Salir del menú de pausa.
-- *Quit*: Cierre del juego.  
+- *Guardar*: Guardar partida actual. 
+- *Cargar:* Cargar partida guardada.
+- *Opciones:* Acceso al menú de opciones.
+- *Volver*: Salir del menú de pausa.
+- *Salir*: Cierre del juego.  
 
 **Interacciones:**
 
@@ -121,4 +129,9 @@ Versión 1.0 (22/04)
 
 # Flujo de pantallas 
 
-[https://alumnosunir-my.sharepoint.com/personal/carlos_ortega808_comunidadunir_net/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcarlos%5Fortega808%5Fcomunidadunir%5Fnet%2FDocuments%2FTFM%2FDise%C3%B1o%20de%20UI%2FFlujo&e=5%3A71fcc025bd1845c189c3836a0cce7afb&sharingv2=true&fromShare=true&at=9&CT=1742326714562&OR=OWA%2DNT%2DMail&CID=fddaa75f%2D24ef%2Da5d3%2D3043%2Da03668905d66&clickParams=eyJYLUFwcE5hbWUiOiJNaWNyb3NvZnQgT3V0bG9vayBXZWIgQXBwIiwiWC1BcHBWZXJzaW9uIjoiMjA](Flujo_One_Drive_DiseñoUI)
+
+
+
+
+
+
