@@ -80,7 +80,7 @@ Versión 1.3 (14/05)
 ## Sistema de Misiones 
 **Aparece:** Al presionar el botón L1 en PlayStation 5, el botón LB en Xbox o la tecla TAB en un teclado.
 
-**Elementos:** (PROVISIONAL - POR DETERMINAR POSICIÓN)
+**Elementos:**
 
 - Botón para navegar por las misiones (esquina inferior izquierdo).
 - Botón para volver al HUD (esquina inferior izquierdo).
