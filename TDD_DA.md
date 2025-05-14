@@ -8,7 +8,7 @@ Para gestionar el sistema de posesión de este juego, se utiliza la clase **Poss
 
 Respecto a la clase **HintManager**, es el sistema que da pistas al jugador de cómo resolver los puzles del nivel. Este se comunicará con más clases, como **PossessionManager**, pausando el tiempo de posesión si el jugador está poseyendo un _NPC_ mientras está recibiendo las pistas, siendo una relación **1** a **1**. 
 
-En el caso de **ChoiceUI**, es la clase que muestra por pantalla las diferentes Responses que el jugador puede dar, tanto a un **NPCPossessable** como al **HintManager**, representado por el personaje _**Emnesis**_, siendo todas sus relaciones **0..1** a **0..***, ya que puede haber preguntas o no dependiendo del nivel. 
+En el caso de **ChoiceUI**, es la clase que muestra por pantalla las diferentes Responses que el jugador puede dar, tanto a un **NPCPossessable** como al **HintManager**, representado por el personaje _**Emnesis**_, siendo casi todas sus relaciones **0..1** a **0..***, ya que puede haber preguntas o no dependiendo del nivel. 
 
 Los diálogos se estructuran en un ScriptableObject llamado **DialogueData**, el cual estará relacionado con el **HintManager** y **NPCPossessable**. Necesitando **1** y **2** respectivamente para sus correspondientes diálogos. Por otra parte, **DialogueData** se compone de **DialogueNodes**, que a su vez de este hay dos clases que heredan, **DialoguePhrase** y **DialogueQuestion**, componiéndose este último de **Responses**. 
 
