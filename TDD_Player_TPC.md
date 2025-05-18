@@ -6,7 +6,7 @@ En esta función, la cual se ejecuta en cada frame, se establecerá qué accione
 
 ### Si el jugador está introduciendo un código
 Estarán disponibles las siguientes acciones:
-* Se pasará a **CodeUI **a través de la función **Inputs()**, los valores de los _inputs_ **UI_Move**, **Interact **y **Cancel**, para que lo gestione ese script.
+* Se pasará a **CodeUI** a través de la función **Inputs()**, los valores de los _inputs_ **UI_Move**, **Interact **y **Cancel**, para que lo gestione ese script.
 
 ### Si el jugador está hablando o en una cinemática
 Estarán disponibles las siguientes acciones:
