@@ -1,8 +1,10 @@
 # Canvas
 Actualmente, el canvas se compone de:
-* **PlayerInteractUI**: Cuando el jugador esta cerca de un objecto interactuable o poseíble, aparece una referencia que le indica como interactuar o poseer el objeto.
+* **PlayerInteractUI**: Cuando el jugador está cerca de un objecto interactuable o poseíble, aparece una referencia que le indica como interactuar o poseer el objeto.
 * **PossesBar**: Barra que indica el tiempo de posesión.
-* **DialogueSystem**: Cuando el jugador esta manteniendo una conversación, aparece una interfaz de dialogo con un menú para poder interactuar con él.
+* **DialogueSystem**: Cuando el jugador está manteniendo una conversación, aparece una interfaz de dialogo con un menú para poder interactuar con él.
+* **CodeUI**: Cuando el jugador está introduciendo un código en un candado, aparace una interfaz para poder introducir el código.
+* **FadeOut**: Una imagen que servirá para realizar los fundidos a negro para pasar a la siguiente escena.
 
 ## PlayerInteractUI
 Este script mostrará dinámicamente el texto de interacción en pantalla cuando el jugador se acerque a un objeto interactuable o poseíble.
@@ -40,3 +42,13 @@ Este script gestiona la UI de selección de respuestas en el sistema de diálogo
 * **UpdatePanel**: Actualiza el color de los botones dependiendo de si está seleccionado o no. Por otra parte, también actualiza las expresiones del Player/NPC Poseído según la respuesta seleccionada.
 
 El script se encuentra en /Assets/Scripts.
+
+## CodeUI
+Este script gestiona la UI de un candado, moviendose entre los dígitos de este:
+* **Show**: Muestra el panel del candado, en el cual configurará cual es el código correcto y actualizará la UI mediante **UpdateVisual()** para que el jugador sepa en que dígito esta en ese instante.
+* **Hide**: Oculta el panel del candado, limpiando cual es el código correcto.
+* **Inputs**: En esta función se controlarán los inputs que el jugador haga, siendo los movimientos de izquierda a derecha para moverse entre los dígitos, arriba y abajo para cambiar el valor de lo dígitos, **Interact **para comprobar si el código introducido es el correcto, y por último, **Cancel **para salir de esta interfaz.
+* **IncorrectCode**: Es una corrutina que cambiará por unos instantes los dígitos de color rojo, haciendo que el jugador entienda que se ha equivocado.
+* **UpdateVisual**: Es una función que actualiza los colores de los dígitos del candado para que sea más intuitivo.
+
+El script se encuentra en /Assets/Scripts/Objects.
