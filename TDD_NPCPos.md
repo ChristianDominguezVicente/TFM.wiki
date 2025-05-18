@@ -25,6 +25,10 @@ En primer lugar, desactiva los componentese del jugador, para posteriormente act
 ## DisablePossession
 En primer lugar, desactiva los componentese del NPC, para posteriormente reactivar los componentes del jugador, cambia el seguimiento de la cámara al jugador. Por último, llama a **DeactivateControl()** para detener el movimiento del NPC al terminar.
 
+Por otra parte, para volver a su posición y rotación de origen se activará su **NavMeshAgent**, habiendo dos opciones:
+* Si el NPC ha pasado por unas **Stairs**: Llamará a una corrutina llamada **PathFinding()**, la cual a través de **NavMeshAgent.SetDestination(stairs.position)**, irá en primer lugar hacia las Stairs que uso previamente, para posteriormente realizar la segunda opción.
+* Si el NPC no ha pasado por unas **Stairs**: Volverá a su posición de origen mediante **NavMeshAgent.SetDestination(originalPosition)**, ejecutando posteriormente la corrutina **OriginalRotation()**, la cual colocará al NPC en su rotación original antes de ser poseído por el jugador.
+
 ## NextPhrase
 Esta función avanza el diálogo al siguiente nodo del guion, pudiendo ser una frase o una pregunta.
 * **Si el índice está fuera de rango**: terminará el diálogo llamando a la función EndDialogue().
@@ -65,6 +69,8 @@ Esta función activa omitir la conversación, pasará rápidamente el diálogo s
 
 ## Update
 En esta función, la cual se ejecuta en cada frame, actualizará la rotación del NPC que esta poseyendo el jugador y del NPC con el que interactúa durante una conversación, pero no durante una cinemática.
+
+Por otra parte, si el jugador no esta poseyendo al NPC, si este no esta en su posición original es que está volviendo a ella, por lo que se actualizarán las animación de movimiento mediante el parámetro **Speed** del **Animator**. Si ya está en la posición original, se pondrá a 0 el parámetro **Speed**, ejecutando la animación de **Idle**.
 
 ## SetDialogueIndex
 Esta función establece un nuevo índice para el diálogo al ser llamada.
