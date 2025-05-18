@@ -24,3 +24,8 @@ El script se encuentra en /Assets/Scripts/Dialogue.
 Este script gestiona el sistema de pistas del nivel. Tiene la misma funcionalidad que un **NPCPossessable**, con la diferencia de que no se puede escuchar. Actualemente, solo se puede asignar un ScriptableObject con la información sobre las pistas, en un futuro se conectará con los **ObjectosInteractuables**del nivel y el sistema de misiones, para que proporcione las pistas correspondientes a los puzles no completados.
 
 El script se encuentra en /Assets/Scripts.
+
+## Object Manager
+Object Manager es quien administra todo lo relacionado con los objetos interactuables, esta situado en /Assets/Scripts/Objects.
+
+Este script gestionará tanto algunas interacciones de objetos, como cuando el jugador esta examinando un objeto, como el progreso que lleva el jugador, marcando mediante flags si ha recogido un objeto o no, sirviendo como base de datos del juego. Se accederá a este script para comprobar si se ha obtenido un objeto.
