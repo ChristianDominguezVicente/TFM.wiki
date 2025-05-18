@@ -68,7 +68,18 @@
             </ul> <!-- TDD - Player - Nivel4 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Interfaces"> Interfaces </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_NPCPos"> NPC Possessable </a> </li>
-            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ObjInt"> Object Interactuable </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ObjMan"> Object Manager </a> </li>
+            <ul> <!-- TDD - Player - Nivel4 -->
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DoorInt"> TDoorInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CarInt"> CalendarInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CodeInt"> CodeInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_MKDoorInt"> MasterKeyDoorInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_MKInt"> MasterKeyInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ValveInt"> ValveInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_IngInt"> IngredientsInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RecipesInt"> RecipesInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_OvenInt"> OvenInteractuable </a> </li>
+            </ul> <!-- TDD - Player - Nivel4 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Stairs"> Stairs </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData"> DialogueData </a> </li>
             <ul> <!-- TDD - DialogueData - Nivel4 -->
