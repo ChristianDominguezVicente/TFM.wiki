@@ -4,6 +4,10 @@ A continuación, se detallan las funcionalidades que se han añadido las origina
 ## Update
 En esta función, la cual se ejecuta en cada frame, se establecerá qué acciones puede hacer el jugador dependiendo del contexto. Se resetearán los inputs que coincidan los botones para realizar una acción, haciendo que no se solapen las diferentes acciones.
 
+### Si el jugador está introduciendo un código
+Estarán disponibles las siguientes acciones:
+* Se pasará a **CodeUI **a través de la función **Inputs()**, los valores de los _inputs_ **UI_Move**, **Interact **y **Cancel**, para que lo gestione ese script.
+
 ### Si el jugador está hablando o en una cinemática
 Estarán disponibles las siguientes acciones:
 * **Interact**
@@ -12,7 +16,12 @@ Estarán disponibles las siguientes acciones:
 * **Auto**
 * **Skip**
 
-### Si el jugador no está hablando ni en una cinemática
+### Si el jugador está examinando un objeto
+Estarán disponibles las siguientes acciones:
+* **LookingObject**
+* **Cancel**
+
+### Si el jugador no está hablando, ni en una cinemática, ni examinando un objeto
 Estarán disponibles las siguientes acciones:
 * **JumpAndGravity**
 * **GroundedCheck**
@@ -113,5 +122,10 @@ Este Universal Renderer Data tiene las mismas configuraciones que el que viene p
 * **IPossessables**: Será activado en la **Spectral Vision**, siendo un Outline de color verde, situado el material en la carpeta /Assets/Shaders.
 * **Render Objects**: Carga las dos capas de estos objetos para que sean visibles.
 
+## LookingObject
+Esta función gestionará cuando el jugador esta examinando un objeto, hará rotar el objeto en función de los _inputs_ del jugador mediante el **ObjectManager** y la función **Rotate()**, que enviará el valor de los _inputs_ para rotarlo en pantalla.
+
 ## Cancel
-Esta función cancelará la acción que este realizando el jugador. Ahora mismo solo esta implementado cuando el jugador esta poseyendo a alguien.
+Esta función cancelará la acción que este realizando el jugador, habiendo dos opciones:
+* **Si el jugador está mirando un objeto:** marcará en el **ObjectManager** que deje de mirarlo.
+* **Si el jugador está poseyendo a alguien**: ejecutará la función **CancelPossession** del **PossessionManager**.
