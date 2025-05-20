@@ -68,6 +68,7 @@
             </ul> <!-- TDD - Player - Nivel4 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Interfaces"> Interfaces </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_NPCPos"> NPC Possessable </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_NPCNonPos"> NPC Non Possessable </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ObjMan"> Object Manager </a> </li>
             <ul> <!-- TDD - Player - Nivel4 -->
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DoorInt"> DoorInteractuable </a> </li>
