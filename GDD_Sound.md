@@ -38,6 +38,9 @@
 #### Diegéticos
 
 * Pasos
+> Piedra (subidos)
+> Hierba
+> Cemento
 * Ente (consultar)
 * Cambio modo normal-espectral
 
