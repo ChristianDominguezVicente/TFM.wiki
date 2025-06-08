@@ -13,9 +13,9 @@ Abrir el diario de Rachel usando un código justo, visible y comprensible.
 - El jugador encuentra un papel con cuatro iconos en el escritorio de Rachel, que indica qué buscar:  
   - Póster → número “3”  
   - Tablet → número “5”  
-  - Foto → fecha 04/02 → número “04”  
+  - Foto → fecha 4 de Diciembre → número “4”  
   - Nota → número “1” dentro de un corazón  
-→ Código final: **3504**
+→ Código final: **3514**
 
 **Posibles soluciones:**  
 - Recoger todas las pistas y abrir el diario.  
