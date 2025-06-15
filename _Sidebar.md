@@ -111,5 +111,6 @@
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen"> Helen </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Rachel"> Rachel </a> </li>
         </ul><!-- BA - Personajes del juego - Nivel 3 -->
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Logo"> Logo </a> </li>
     </ul> <!-- Biblia de Arte - Nivel2 -->
 </ul> <!-- Nivel1 -->
