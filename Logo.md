@@ -29,7 +29,10 @@ Para el título, se barajaron diversas forma de incluir las palabras "FOR THE", 
 
 Se creó también un trazado de relleno en el fondo de las letras para cubrir los huecos, y de esta forma crear una estructura más sólida y cerrada que simplemente de letras flotando.
 
+# LOGO FINAL
 
+Finalmente se han creado dos versiones con diferentes tamaños. La **versión FLAT** que se basa en colores planos, la cual ayuda para una mejor visualización en momentos puntuales del juego como el sistema de carga. Y la **versión DETALLADA**, la cual incluye sombras y degradados para ilustraciones y ediciones que requieran algo más complejo.
 
-
+![FULLLogo FLAT](https://github.com/user-attachments/assets/beea6873-07a4-4acd-b965-5fd5de2cab97)
+![FULLLogo DETALLE](https://github.com/user-attachments/assets/76cf7fcb-018e-4555-8b68-1b83eae1cc97)
 
