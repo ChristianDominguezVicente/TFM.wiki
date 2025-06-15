@@ -52,6 +52,10 @@ In-game sounds (15/06)
 * unlockingDoor -> puertas que requieren llave (garaje, trastero...)
 * valve -> cuando se gira la válvula (cuidado, la válvula se gira tras cerrar el diálogo)
 
+* failed -> cuando el jugador no resuelve bien un puzzle (cuando prueba una combinación que no es, se puede probar también para cuando intenta hacer algo poseyendo a la persona equivocada [prioridad mínima])
+* puzzleSolved -> cuando el jugador resuelve un puzzle (entra a la casa, mete bien la combinación del cajón, etc.)
+* safe -> para cada cambio de número del cajón con contraseña
+
 
 
 ## Explicación SFX
