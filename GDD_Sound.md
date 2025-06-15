@@ -1,13 +1,12 @@
 # Diseño de Sonido
 
-## Inventario Música (PROVISIONAL)
+## Inventario Música
 
 * Menú de inicio
-* Escena inicial - Helen adulta
-* Escena inicial - ente
+* (Escena inicial - Helen adulta) sin música
+* (Escena inicial - ente) sin música
 * Escena de cumpleaños
-* ¿Fin demo? (por determinar)
-* ¿Tráiler? (por determinar)
+
 
 
 ## Inventario Sonoro (PROVISIONAL)
@@ -38,11 +37,20 @@
 #### Diegéticos
 
 * Pasos
-* > Piedra (subidos)
+* > Piedra
 * > Hierba
 * > Cemento
-* Ente (consultar)
-* Cambio modo normal-espectral
+* > Madera
+
+In-game sounds (15/06)
+* spectralSound.aif -> para cuando se mueve la Helen espectral.
+* BedroomDrawer -> cajón de la habitación y cajón que requiere contraseña.
+* fridge -> cuando abren la nevera
+* houseDoor -> cuando se abre la puerta principal (fin tutorial)
+* kitchenCabinet -> para el armario de la cocina que se puede abrir
+* slidingDoor -> puerta corredera del salón (comprobar si se ajusta la duración de la animación de la puerta al sonido)
+* unlockingDoor -> puertas que requieren llave (garaje, trastero...)
+* valve -> cuando se gira la válvula (cuidado, la válvula se gira tras cerrar el diálogo)
 
 
 
