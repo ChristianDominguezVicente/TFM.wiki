@@ -5,8 +5,13 @@ A continuación, se explicará el script base de los NPC que se pueden poseer, e
 ## Awake
 Esta función al iniciar el nivel se activa, donde conseguimos la referencia para algunas variables.
 
+## SetDialogue
+Esta función sirve para establecer que **DialogueData** se va a usar.
+
 ## Posses
-Esta función gestiona la lógica de cuando un jugador interactúa con un NPC, habiendo actualmente tres funcionalidades.
+Esta función gestiona la lógica de cuando un jugador interactúa con un NPC, dividiendose en dos caminos posibles:
+* **Si el NPC está dentro de alguna cinemática y no ha empezado aún** ejecutará el método **PlayDialogue()** en el **CinematicDialogue** asociado.
+* **Si no, se ejecutarán la siguiente lógica que se explicará en los siguientes apartados**, empezando por llamar al método **SetDialogue()** para establecer el siguiente diálogo.
 
 ### Si se está en una Cinemática
 * **NextPhrase**: Si ha terminado de escribir la frase y no se ha preguntado nada al jugador, pasará a la siguiente frase.
@@ -83,3 +88,9 @@ Esta función inicia el escuchar un diálogo, mostrando el diálogo correspondie
 
 ## SetBlur
 En cualquier conversación se llamará a esta corrutina, la cual mediante una transición **Mathf.Lerp()**, se activará o desactivará el blur en la escena, haciendo que el jugador se centre más en los diálogos del juego.
+
+## SetTimeBtLetters
+Función que permite modificar el tiempo entre letras desde los ajustes del menú.
+
+## RemoveBlur
+Función que permite remover el blur durante una conversación.
