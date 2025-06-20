@@ -4,6 +4,12 @@ A continuación, se detallan las funcionalidades que se han añadido las origina
 ## Update
 En esta función, la cual se ejecuta en cada frame, se establecerá qué acciones puede hacer el jugador dependiendo del contexto. Se resetearán los inputs que coincidan los botones para realizar una acción, haciendo que no se solapen las diferentes acciones.
 
+### Si la pausa esta activada
+Estarán disponibles las siguientes acciones:
+* **UI_Move_Paused**
+* **UI_Interact**
+* **UI_CancelPauseMenu**
+
 ### Si el jugador está introduciendo un código
 Estarán disponibles las siguientes acciones:
 * Se pasará a **CodeUI** a través de la función **Inputs()**, los valores de los _inputs_ **UI_Move**, **Interact** y **Cancel**, para que lo gestione ese script.
@@ -31,6 +37,11 @@ Estarán disponibles las siguientes acciones:
 * **Hint**
 * **SpectralVision**
 * **Cancel**
+* **Pause**
+* **SM**
+
+## ResetInputs
+Estará justo después de realizar cualquiera de las acciones anteriores, reseteando el input para que no haya repetición ni acumulación de acciones.
 
 ## Interact
 En esta función se maneja la lógica de interacción del jugador, adaptandose según el contexto.
