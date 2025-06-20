@@ -113,6 +113,5 @@
         </ul><!-- BA - Personajes del juego - Nivel 3 -->
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Logo"> Logo </a> </li>
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/Logo-Estudio"> Logo Estudio</a> </li>
-
     </ul> <!-- Biblia de Arte - Nivel2 -->
 </ul> <!-- Nivel1 -->
