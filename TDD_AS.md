@@ -3,7 +3,7 @@ Se ha decidido usar **Unity**, siendo el motivo principal la familiaridad de la 
 
 Por otra parte, al utilizar **Unity**, nos ha permitido realizar el mapeado de controles para varias plataformas más fácilmente, debido a su nuevo sistema de _inputs_ llamado **Input Actions**. Con este sistema, permite asignar acciones a varios botones de varios dispositivos a la vez, facilitando el trabajo de programación. 
 
-Respecto a otros programas que se han utilizado, para los assets 3D se ha utilizado la herramienta de código abierto **Blender** con distintas extensiones, y para la realización de assets 2D se han utilizado **Gimp**, **Krita** y **Procreate**, y para la redacción del guion final se ha utilizado **Beat**. 
+En cuanto a otros programas utilizados en relación con el desarrollo del ejecutable, para los _assets_ 3D se ha utilizado la herramienta de código abierto **Blender** con distintas extensiones, junto con **Mixamo** para realizar el _rigging_ y animaciones. Para la realización de _assets_ 2D se han utilizado **Gimp**, **Inkscape**, **Pureref** y **Procreate**. También se ha utilizado **Audacity** para la edición del audio a la hora de importarlo al juego. 
 
 ## Rasgos del Proyecto:
 * [Diseño Arquitectónico](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DA)
