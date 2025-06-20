@@ -13,6 +13,7 @@ El script se encuentra en /Assets/Scripts/Dialogue.
 ### DialoguePhrase
 Clase que hereda de **DialogueNode**, la cual representa una frase del NPC.
 * **nextIndex**: índice del siguiente nodo en la conversación.
+* **nonSpeakerImage**: expresión dle personaje.
 
 El script se encuentra en /Assets/Scripts/Dialogue.
 
@@ -24,7 +25,7 @@ Clase que hereda de **DialogueNode**, la cual representa una pregunta del NPC co
 Estructura en **DialogueQuestion** para una respuesta individual del jugador. 
 * **playerText**: la respuesta del jugador.
 * **nextIndex**: índice del siguiente diálogo.
-* **image**: expresión del personaje.
+* **responseImage**: expresión del personaje.
 
 El script se encuentra en /Assets/Scripts/Dialogue.
 
