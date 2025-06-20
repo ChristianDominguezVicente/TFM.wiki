@@ -56,16 +56,16 @@ En esta función se ejecutará la lógica de los menus de pausa, dependiendo si 
 En esta función se maneja la lógica de interacción del jugador, adaptandose según el contexto.
 
 #### **Cinemáticas**
-Al estar en una cinemática, cuando el jugador presione **E/X** y el histórico no está activo existen dos opciones:
+Al estar en una cinemática, cuando el jugador presione **E/X/A** y el histórico no está activo existen dos opciones:
 * **Si es una Pregunta**: llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
 * **Si es una Frase** (sin modo auto o skip activado): llamará a su método Possess().
 
 #### **Pistas**
-Al pedir pistas, cuando el jugador presione **E/X** y el histórico no está activo existen dos opciones:
+Al pedir pistas, cuando el jugador presione **E/X/A** y el histórico no está activo existen dos opciones:
 * **Sin modo auto o skip activado**: llamará a su método Possess().
 
 #### **Si no esta en una Cinemática/Pista y hay que Responder a una pregunta**
-Al no estar en una cinemática y se ha hecho una pregunta al jugador, cuando este presione **E/X** llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
+Al no estar en una cinemática y se ha hecho una pregunta al jugador, cuando este presione **E/X/A** llamará a su método SelectCurrentChoice(), eligiendo una respuesta.
 
 #### **Si no se puede interactuar**
 Si esta activa cualquiera de las siguientes opciones no se podrá interactuar:
@@ -74,15 +74,15 @@ Si esta activa cualquiera de las siguientes opciones no se podrá interactuar:
 * Modo **Skip** activado.
 
 #### **En otro caso**
-Esta funcionalidad se activará cuando el jugador presione **E/X**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
+Esta funcionalidad se activará cuando el jugador presione **E/X/A**, la cual buscará el objeto más cercano dentro de un radio usando la función llamada **GetInteractuables()**.
 Posteriormente, si el objeto implementa la interfaz:
 * **IInteractuable**: llamará a su método Interact().
 * **IPossessable**: llamará a su método Possess().
 
 ### GetInteractuables
-Esta función detectará mediante **Physics.OverlapSphere** los objetos alrededor del jugador:
-* **Si el jugador ya posee un NPC**: buscará solo objetos implementen la interfaz IInteractuable.
-* **Si el jugador no está poseyendo un NPC**: buscará solo objetos implementen la interfaz IPossessable.
+Esta función detectará mediante **Physics.OverlapCapsule** los objetos alrededor del jugador:
+* **Si el jugador ya posee un NPC**: buscará objetos implementen tanto la interfaz **IInteractuable** como **IPossesable**.
+* **Si el jugador no está poseyendo un NPC**: buscará solo objetos implementen la interfaz **IPossessable**.
 Por último, devolverá el objeto más cercano según la distancia al jugador.
 
 ## Listen
@@ -104,19 +104,19 @@ Posteriormente, si el objeto es un NPCPossessable:
 Esta función permite al jugador pedir una pista, abriendo el sistema de diálogo.
 
 **Si no hay otro diálogo activo y no esta el modo Cinemático activo**:
-* **HintManager**: llamará a su método Possess(), ya que implementa la interfaz IPossessable.
+* **HintManager**: llamará a su método Possess(), ya que implementa la interfaz **IPossessable**.
 
 ## History
 Esta función permite al jugador activar o desactivar el histórico con todos los diálogos que ha tenido hasta el momento. Se divide en dos modos esta función.
 
 ### **Cinemáticas**
-Si el jugador presiona **H/Select** y no se hecho ninguna pregunta al jugador, ni esta activo el modo Auto o el modo Skip, activará o desactivará el histórico con todos los diálogos hasta el momento, mostrando el ratón en pantalla cuando el histórico este activo, y ocultándolo cuando el histórico este desactivado.
+Si el jugador presiona **H/L1/LB** y no se hecho ninguna pregunta al jugador, ni esta activo el modo Auto o el modo Skip, activará o desactivará el histórico con todos los diálogos hasta el momento, mostrando el ratón en pantalla cuando el histórico este activo, y ocultándolo cuando el histórico este desactivado.
 
 ### **Pistas**
-Si el jugador presiona **H/Select** y no se hecho ninguna pregunta al jugador, ni esta activo el modo Auto o el modo Skip, activará o desactivará el histórico con todos los diálogos hasta el momento, mostrando el ratón en pantalla cuando el histórico este activo, y ocultándolo cuando el histórico este desactivado.
+Si el jugador presiona **H/L1/LB** y no se hecho ninguna pregunta al jugador, ni esta activo el modo Auto o el modo Skip, activará o desactivará el histórico con todos los diálogos hasta el momento, mostrando el ratón en pantalla cuando el histórico este activo, y ocultándolo cuando el histórico este desactivado.
 
 ### **Si no esta en una Cinemática**
-Mediante GetInteractuables() se obtendrá el NPC más cercano, comprobando si tiene activo el modo Auto o el modo Skip. Si no lo tiene activado, el jugador podrá presionar **H/Select** mientras este hablando con un NPC, mostrando u ocultando el histórico.
+Mediante GetInteractuables() se obtendrá el NPC más cercano, comprobando si tiene activo el modo Auto o el modo Skip. Si no lo tiene activado, el jugador podrá presionar **H/L1/LB** mientras este hablando con un NPC, mostrando u ocultando el histórico.
 
 ## UI_Move
 Esta función gestiona la navegación en la interfaz. Esta funcionalidad funcionará tanto dentro como fuera de cinemáticas/pistas. Actualmente, estás son las funcionalidades que desempeña:
@@ -124,15 +124,15 @@ Esta función gestiona la navegación en la interfaz. Esta funcionalidad funcion
 * **Desplazarse por el histórico de los diálogos**: desplazamiento vertical usando la entrada direccional.
 
 ## Auto
-En esta función se activa el modo de conversación automática o **Auto** cuando el jugador pulse **R/□**. Al estar activo, el texto pasará lentamente de manera autónoma.
-Tanto en Cinemáticas/Pistas como fuera de ellas, si el jugador presiona **R/□** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Skip, activará o desactivará el modo Auto.
+En esta función se activa el modo de conversación automática o **Auto** cuando el jugador pulse **R/□/X**. Al estar activo, el texto pasará lentamente de manera autónoma.
+Tanto en Cinemáticas/Pistas como fuera de ellas, si el jugador presiona **R/□/X** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Skip, activará o desactivará el modo Auto.
 
 ## Skip
-En esta función se activa el modo de salto de diálogo **Skip** cuando el jugador pulse **Z/R2**. Al estar activo, el texto pasará rápidamente.
-Tanto en Cinemáticas/Pistas como fuera de ellas, si el jugador presiona **Z/△** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Auto, activará o desactivará el modo Skip.
+En esta función se activa el modo de salto de diálogo **Skip** cuando el jugador pulse **Z/△/Y**. Al estar activo, el texto pasará rápidamente.
+Tanto en Cinemáticas/Pistas como fuera de ellas, si el jugador presiona **Z/△/Y** y no se hecho ninguna pregunta al jugador, ni esta activo el histórico o el modo Auto, activará o desactivará el modo Skip.
 
 ## Spectral Vision
-Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el **clic derecho/R1**, diferenciados por colores.
+Esta función activará la **Spectral Vision**, la cual permitirá al jugador ver los objetos IInteractuables y IPossessable de la escena mientras mantiene pulsado el **clic derecho/R1/RB**, diferenciados por colores.
 
 En primer lugar, al pulsarlo se producirá una transición visual suave hacia el efecto visual, y al soltarlo ocurrirá lo mismo, pero de forma inversa. Para que esto ocurra se ha creado un nuevo _**Universal Renderer Data**_, llamado _Custom_Renderer_. Esta situado en /Assets/Settings.
 
@@ -149,3 +149,10 @@ Esta función gestionará cuando el jugador esta examinando un objeto, hará rot
 Esta función cancelará la acción que este realizando el jugador, habiendo dos opciones:
 * **Si el jugador está mirando un objeto:** marcará en el **ObjectManager** que deje de mirarlo.
 * **Si el jugador está poseyendo a alguien**: ejecutará la función **CancelPossession** del **PossessionManager**.
+
+## Pause
+Esta función se activará cuando el jugador pulse **Escape/Options/Start**, activando en el **PauseManager** el menú de pausa.
+
+## SM
+Esta función se activará cuando el jugador pulse **TAB/L1/LB**, activando en el **SMManager** el menú de misiones.
+
