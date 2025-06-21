@@ -71,15 +71,25 @@
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_NPCNonPos"> NPC Non Possessable </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ObjMan"> Object Manager </a> </li>
             <ul> <!-- TDD - Player - Nivel4 -->
-                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DoorInt"> DoorInteractuable </a> </li>
-                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_LookInt"> LookingInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_BicycleInt"> BicycleInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_BlockInt"> BlockInteractuable </a> </li>
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CodeInt"> CodeInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CorrInt"> CorrectInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DoorInt"> DoorInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DrawerInt"> DrawerInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_GiftInt"> GiftPaperInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_IncInt"> IncorrectInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_IngInt"> IngredientsInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_LookInt"> LookingInteractuable </a> </li>
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_MKDoorInt"> MasterKeyDoorInteractuable </a> </li>
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_MKInt"> MasterKeyInteractuable </a> </li>
-                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ValveInt"> ValveInteractuable </a> </li>
-                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_IngInt"> IngredientsInteractuable </a> </li>
-                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RecipesInt"> RecipesInteractuable </a> </li>
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_OvenInt"> OvenInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RBicycleInt"> RachelBicycleInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RDoorInt"> RachelDoorInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RecipesInt"> RecipesInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_TeddyInt"> TeddyInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_TBInt"> ToolBoxInteractuable </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ValveInt"> ValveInteractuable </a> </li>
             </ul> <!-- TDD - Player - Nivel4 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Stairs"> Stairs </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData"> DialogueData </a> </li>
