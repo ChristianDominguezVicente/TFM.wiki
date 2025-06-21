@@ -5,6 +5,7 @@ Este script hereda de **IInteractuable**, por lo que mediante su método **Inter
 * **Si es la Puerta Trasera, no está abierta y se ha abierto la puerta Principal**: se llamará a la función **Action()** para empezar a abrir la puerta.
 * **Si no cumple ninguna de las anteriores**: es que se está interactuando con la **Puerta Trasera** antes de abrir la **Puerta Principal**, ejecutando un diálogo descriptivo de la **Puerta Trasera**, indicando que está cerrada por dentro.
 
-Esta puerta rotará mediante **Quaternion.Slerp()** hasta el ángulo especificado desde la variable **rotationAngle**. Una vez abierta, se destruirá este script para que el jugador ya no pueda acceder a la puerta. En el caso de la **Puerta Principal**, también registrará en el **ObjectManager** que está abierta, junto con el registro de misiones en **SaveSystemMult**. Por otra parte, también actualizará los diálogos de ciertos NPCs y pistas, pasando del **Tutorial** al **Puzzle 1**.
+Esta puerta rotará mediante **Quaternion.Slerp()** hasta el ángulo especificado desde la variable **rotationAngle**. Una vez abierta, se destruirá este script para que el jugador ya no pueda acceder a la puerta. 
+En el caso de la **Puerta Principal**, también registrará en el **ObjectManager** que está abierta, junto con el registro de misiones en **SaveSystemMult**. Por otra parte, también actualizará los diálogos de ciertos NPCs y pistas, pasando del **Tutorial** al **Puzzle 1**.
 
 Este script esta situado en /Assets/Scripts/Objects.
