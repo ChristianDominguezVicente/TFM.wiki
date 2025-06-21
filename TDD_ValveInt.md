@@ -1,5 +1,5 @@
 # Valve Interactuable
-Este script heredda de **IInteractuable**, por lo que mediante su método **Interact()**, el jugador interactúa con él, siendo este caso el de girar la **Valve**, dando acceso a usar el **Oven** para preparar la tarta de cumpleaños, activando la corrutina **InteractCoroutine()** si no se esta mostrando un aviso. 
+Este script hereda de **IInteractuable**, por lo que mediante su método **Interact()**, el jugador interactúa con él, siendo este caso el de girar la **Valve**, dando acceso a usar el **Oven** para preparar la tarta de cumpleaños, activando la corrutina **InteractCoroutine()** si no se esta mostrando un aviso. 
 
 En esta corrutina, si se controla cualquiera de los niños o a un adulto que no sea **Erick** saltará un mensaje de aviso en rojo mediante la corrutine **ShowWarning()** de que no pueden usar la válvula.
 
