@@ -11,7 +11,7 @@ A continuación, se encuetra una lista de todos los Objetos Interactuables, los 
 
 
 * [BicycleInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_BicycleInt)
-* [BlockInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CodeInt)
+* [BlockInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_BlockInt)
 * [CodeInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CodeInt)
 * [CorrectInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CorrInt)
 * [DoorInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DoorInt)
