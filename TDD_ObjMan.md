@@ -8,12 +8,25 @@ Por otra parte, mediante el método OnLoad(), se cargaran los datos de la partid
 ## Objects Interactuables
 A continuación, se encuetra una lista de todos los Objetos Interactuables, los cuales están situados en /Assets/Scripts/Objects:
 
-* [DoorInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DoorInt)
-* [CalendarInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CarInt)
+
+
+* [BicycleInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_BicycleInt)
+* [BlockInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CodeInt)
 * [CodeInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CodeInt)
+* [CorrectInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CorrInt)
+* [DoorInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DoorInt)
+* [DrawerInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DrawerInt)
+* [GiftPaperInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_GiftInt)
+* [IncorrectInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_IncInt)
+* [IngredientsInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_IngInt)
+* [LookingInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_LookInt)
 * [MasterKeyDoorInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_MKDoorInt)
 * [MasterKeyInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_MKInt)
-* [ValveInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ValveInt)
-* [IngredientsInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_IngInt)
-* [RecipesInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RecipesInt)
 * [OvenInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_OvenInt)
+* [RachelBicycleInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RBicycleInt)
+* [RachelDoorInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RDoorInt)
+* [RecipesInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_RecipesInt)
+* [TeddyInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_TeddyInt)
+* [ToolBoxInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_TBInt)
+* [ValveInteractuable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ValveInt)
+
