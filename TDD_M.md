@@ -10,4 +10,4 @@ Estos son los módulos que componen el Proyecto:
 * [DialogueData](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData)
 * [Game Manager](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_GM)
 * [Canvas](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Canvas)
-* [Canvas](https://github.com/ChristianDominguezVicente/TFM/wiki/Audio-System)
+* [Audio system](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Audio)
