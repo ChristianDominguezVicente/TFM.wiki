@@ -1,4 +1,4 @@
-# Bicycle
+# Bicycle Interactuable
 Este script hereda de **IInteractuable**, por lo que mediante su método **Interact()**, el jugador interactúa con él, siendo este caso el de usar un **Bicycle**. Para poder usarlo se tienen que haber cumplido ciertas condiciones que se comprobarán a través del **ObjectManager**, ya que este objeto marca el final de un nivel:
 
 * **Si el jugador esta poseyendo un NPC restringindo**: Dependiendo del NPC que este poseyendo el jugador, podrá usar o no el **Bicycle**, ya que por ejemplo un niño debería usar este tipo de objetos, por lo que llamará a una corrutina llamada **ShowWarning()**, la cual mostrará un mensaje en rojo indicando el problema.
