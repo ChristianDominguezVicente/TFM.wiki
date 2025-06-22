@@ -1,4 +1,4 @@
-# Correct
+# Correct Interactuable
 Este script hereda de **IInteractuable**, por lo que mediante su método **Interact()**, el jugador interactúa con él, siendo este caso el de recoger un objeto **Correct**, , activando la corrutina **InteractCoroutine()** si no se esta mostrando un aviso. 
 
 En esta corrutina, si es la **OriginalChain** y el jugador no está en el **Puzzle 2** mostrará un diálogo descriptivo. Pasará lo mismo si es la **Letter/Draw** y el jugador no esta en el **Puzzle 4**.
