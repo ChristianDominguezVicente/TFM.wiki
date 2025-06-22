@@ -1,4 +1,4 @@
-# Drawer
+# Drawer Interactuable
 Este script hereda de **IInteractuable**, por lo que mediante su método **Interact()**, el jugador interactúa con él, siendo este caso el de usar un **Drawer**. Para poder usarlo se tienen que haber cumplido ciertas condiciones:
 
 * **Si el jugador esta poseyendo un NPC restringindo y es el objeto Drawer**: Dependiendo del NPC que este poseyendo el jugador, llamará a una corrutina llamada **ShowWarning()**, la cual mostrará un mensaje en rojo indicando el problema.
