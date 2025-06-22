@@ -1,6 +1,6 @@
 # Canvas
 Actualmente, el canvas se compone de:
-* **UI**: Compuesto por:
+* **UI**: Acciones que puede hacer el jugador que aparecen dinámicamente por pantalla:
   * **PlayerInteractUI**: Cuando el jugador está cerca de un objecto interactuable o poseíble, aparece una referencia que le indica como interactuar o poseer el objeto.
   * **PlayerListenUI**: Cuando el jugador está cerca de un objecto poseíble, aparece una referencia que le indica como escuchar al NPC.
 * **PossesBar**: Barra que indica el tiempo de posesión.
@@ -42,10 +42,11 @@ El script se encuentra en /Assets/Scripts.
 
 ## DialogueHistory
 Este script gestiona el histórico de todos los diálogos que ha participado o visto el jugador.
-* **AddLine**: Añade una línea al histórico, "Nombre: Texto".
-* **AddSeparator**: Añade una línea vacía como separador visual entre distintas conversaciones.
+* **AddLine**: Añade una línea al histórico, "Nombre: Texto", si no ha sido escrita anteriormente. También lo guarda en el sistema de guardado **SaveSystemMult**.
+* **AddSeparator**: Añade una línea vacía como separador visual entre distintas conversaciones. También lo guarda en el sistema de guardado **SaveSystemMult**.
 * **GetHistory**: Devuelve el histórico completo.
 * **Clear**: Borra el histórico.
+* **OnLoad**: Carga desde el sistema de guardado **SaveSystemMult** el histórico de la última sesión de juego.
 
 El script se encuentra en /Assets/Scripts.
 
