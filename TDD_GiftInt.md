@@ -1,4 +1,4 @@
-# GiftPaper
+# GiftPaper Interactuable
 Este script hereda de **IInteractuable**, por lo que mediante su método **Interact()**, el jugador interactúa con él, siendo este caso el de obtener la **GiftPaper**.
 
 Se ejecutará un diálogo al obtener la **GiftPaper**, marcándose en el **ObjectManager** que el jugador ha obtenido la **GiftPaper**. Posteriormente, se ejecutará la función **Action()**, la cual registrará en el **SaveSystemMult** completando la misión asociada.
