@@ -92,6 +92,7 @@
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ValveInt"> ValveInteractuable </a> </li>
             </ul> <!-- TDD - Player - Nivel4 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Stairs"> Stairs </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CinDia"> CinematicDialogue </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData"> DialogueData </a> </li>
             <ul> <!-- TDD - DialogueData - Nivel4 -->
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData_Editor"> DialogueDataEditor </a> </li>
@@ -99,6 +100,8 @@
             </ul> <!-- TDD - DialogueData - Nivel4 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_GM"> Game Manager </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Canvas"> Canvas </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Fade"> FadeIn </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_SB"> SceneBeginning </a> </li>
         </ul> <!-- TDD - Nivel3 -->
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_AS"> Arquitectura del Software </a> </li>
 <ul> <!-- TDD - Nivel3 -->
