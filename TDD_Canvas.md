@@ -1,10 +1,26 @@
 # Canvas
 Actualmente, el canvas se compone de:
-* **PlayerInteractUI**: Cuando el jugador está cerca de un objecto interactuable o poseíble, aparece una referencia que le indica como interactuar o poseer el objeto.
+* **UI**: Compuesto por:
+  * **PlayerInteractUI**: Cuando el jugador está cerca de un objecto interactuable o poseíble, aparece una referencia que le indica como interactuar o poseer el objeto.
+  * **PlayerListenUI**: Cuando el jugador está cerca de un objecto poseíble, aparece una referencia que le indica como escuchar al NPC.
 * **PossesBar**: Barra que indica el tiempo de posesión.
 * **DialogueSystem**: Cuando el jugador está manteniendo una conversación, aparece una interfaz de dialogo con un menú para poder interactuar con él.
+* **HUD**: Indicará al jugador mientras juega los controles que puede usar.
+* **MenuPausa**.
+* **MenuOpciones**.
+* **MenuCargaPartida**.
+* **MenuGuardarPartida**.
+* **MenuGraficos**.
+* **MenuIdioma**.
+* **MenuRestVal**.
+* **MenuAudio**.
+* **MenuOpcionesTexto**.
+* **MenuTeclado**.
+* **MenuSM**: Menú de misiones.
+* **BrilloManager**: Ajusta el Brillo del juego.
 * **CodeUI**: Cuando el jugador está introduciendo un código en un candado, aparace una interfaz para poder introducir el código.
-* **FadeOut**: Una imagen que servirá para realizar los fundidos a negro para pasar a la siguiente escena.
+* **Fade/FadeTutorial**: Una imagen que servirá para realizar los fundidos a negro para pasar a la siguiente escena.
+* **TextoManager**: Configura el texto según los personajes que hablan.
 
 ## PlayerInteractUI
 Este script mostrará dinámicamente el texto de interacción en pantalla cuando el jugador se acerque a un objeto interactuable o poseíble.
