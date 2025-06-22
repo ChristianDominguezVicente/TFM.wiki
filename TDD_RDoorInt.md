@@ -1,4 +1,4 @@
-# Rachel Door
+# Rachel Door Interactuable
 Este script hereda de **IInteractuable**, por lo que mediante su método **Interact()**, el jugador interactúa con él, siendo este caso el de usar un **Rachel Door**. Para poder usarlo se tienen que haber cumplido ciertas condiciones que se comprobarán a través del **ObjectManager**, ya que este objeto marca el final de un nivel:
 
 * **Si el jugador esta en el Puzzle 2 y tiene Karma Negativo**: Se mostrará un diálogo específico.
