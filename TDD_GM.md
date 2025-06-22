@@ -15,11 +15,6 @@ Escucha todos los eventos de entrada a través de **InputSystem.onEvent**.
 
 El script se encuentra en /Assets/Scripts.
 
-## Cinematic Dialogue
-Este script gestiona los diálogos en las Cinemáticas. Cada NPC tendrá un ScriptableObject con los diálogos correspondientes. Mientras un NPC habla, los demás mirarán hacia él. Se iniciará al llamar a la función PlayDialogue(), iniciando la corrutina PlaySequence().
-
-El script se encuentra en /Assets/Scripts/Dialogue.
-
 ## Hint Manager
 Este script gestiona el sistema de pistas del nivel. Tiene una funcionalidad parecida a los **NPCPossessable/NPCNonPossessable**, con la diferencia de que no se puede escuchar. Tendrá unas pistas u otras según el nivel en el que este el jugador. Por otra parte, mediante **ObjectManager** se comprobarán que objetos ha recodigo el jugador, eliminando esa pista, mostrando en todo momento únicamente las pistas que están por completar.
 
