@@ -1,5 +1,5 @@
 # AudioConfig
-Es el script encargado de parametrizar el volumen en todo momento, y de reproducir, pausar o mutear los sonidos del mismo.
+Es el script encargado de parametrizar el volumen en todo momento durante la ejecución del juego, y de reproducir, pausar o _mutear _los sonidos del mismo.
 
 ## Start
 Esta función se encarga de inicializar el volumen de cada uno de los canales de audio (_Music_, _SFX _y _Voices_), a la par de configurar el listener en el caso de que se cambien los parámetros de volumen en el menú de opciones. Además se inicializan cada uno de los _AudioSource _correspondientes a cada canal. 
