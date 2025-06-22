@@ -30,3 +30,6 @@ Aplica el efecto de FadeIn para introducir la música de fondo de forma progresi
 
 ## ApplyFadeOut y FadeOut
 Aplica el efecto de FadeOut para desactivar la música de fondo de forma progresiva y armónica, al empezar una cinemática.
+
+## SoundEffectSFX
+Reproduce el sonido pasado por parámetro, en función del volumen del canal _SFX_.
