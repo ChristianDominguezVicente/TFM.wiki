@@ -1,4 +1,4 @@
-# Incorrect
+# Incorrect Interactuable
 Este script hereda de **IInteractuable**, por lo que mediante su método **Interact()**, el jugador interactúa con él, siendo este caso el de recoger un objeto **Incorrect**, , activando la corrutina **InteractCoroutine()** si no se esta mostrando un aviso. 
 
 En esta corrutina, si se controla a un NPC restringido y es la **RachelChain** saltará un mensaje de aviso en rojo mediante la corrutine **ShowWarning()** de que no puede tocar la bicicleta.
