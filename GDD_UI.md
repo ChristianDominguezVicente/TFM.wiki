@@ -93,6 +93,8 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 ## Sistema de Misiones 
 **Aparece:** Al presionar el botón L1 en PlayStation 5, el botón LB en Xbox o la tecla TAB en un teclado.
 
+**Explicación del flujo:** Este método funciona con un botón en concreto, y permite al jugador consultar cierta información del juego, a saber: capitulo actual, misión activa con su respectiva descripción y los objetivos pendientes. Aparece al presionar el botón L1 en PlayStation 5, el botón LB en Xbox o la tecla TAB en un teclado.
+
 **Elementos:**
 
 - Botón para navegar por las misiones (esquina inferior izquierdo).
@@ -101,8 +103,17 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 - Número del capítulo (esquina superior izquierdo).
 - Descripción de la misión (centro).
 - Objetivos de la misión (centro).
+
+**Interacciones:**
+
+- Efecto de color al estar en un botón.
+
+**Justificación del diseño:** El sistema está diseñado para ofrecer información clara y estructurada. Se ha incluido navegación entre misiones y retorno al HUD. El diseño visual destaca los objetivos y facilita el seguimiento del progreso.
+
 ## Sistema de Diálogos
 **Aparece:** Al interaccionar con NPCs.
+
+**Explicación del flujo:** Se activa al interactuar con NPCs. Incluye el texto narrativo, retrato del personaje, imagen del personaje que escucha, el nombre del personaje que habla, y botones para avanzar, omitir, activar el modo automático o consultar el historial del diálogo.
 
 **Elementos:**
 
@@ -120,8 +131,12 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 
 - Efecto de color al estar en un botón.
 
+**Justificación del diseño:** El diseño busca reforzar la inmersión narrativa utilizando el recurso de una novela visual debido a su menor coste en cuanto a producción. El retrato y el nombre del personaje junto con un fondo y una imagen del NPC ayudan a contextualizar el diálogo. Se incluyen efectos de cambios de color al usar los botones elegidos.
+
 ## Menú Pausa
 **Aparece**: Al presionar el botón de opciones en PlayStation 5, botón START en Xbox o la tecla ESC en un teclado.
+
+**Explicación del flujo:** Aparece durante la partida al presionar el botón de opciones en PlayStation 5, botón START en Xbox o la tecla ESC en un teclado. Permite guardar, cargar, acceder a las opciones o volver al menú principal del juego.
 
 **Elementos:** 
 
@@ -131,13 +146,14 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 - *Cargar:* Cargar partida guardada.
 - *Opciones:* Acceso al menú de opciones.
 - *Volver*: Salir del menú de pausa.
-- *Salir*: Cierre del juego.  
+- *Salir*: Volver al menú de inicio. 
 
 **Interacciones:**
 
 - Efecto de sonido al seleccionar botones.
 - Cambio de color al resaltar un botón.
 
+**Justificación del diseño:** El menú de pausa conserva la disposición vertical del menú principal. Se ha implementado un sistema de guardado/carga sincronizada con PlayerPrefs para asegurar la persistencia de datos entre escenas con un sistema de autoguardado cada 3 minutos. Se incluyen efectos de sonido y cambios de color al resaltar los botones elegidos.
 
 
 # Flujo de pantallas 
