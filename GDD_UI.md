@@ -35,6 +35,8 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 - Audio en los créditos (?).
 - Audio en las memorias (?).
 
+
+**Justificación del diseño:** Los botones están alineados verticalmente para simplificar la navegación utilizando mando o teclado tal como es usado habitualmente en la actualidad por las industrias. Se incluyen efectos de sonido y cambios de color al resaltar los botones elegidos.
 ## HUD 
 **Aparece**: Durante el juego. 
 
