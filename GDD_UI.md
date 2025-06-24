@@ -17,7 +17,7 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 **Aparece**: Al iniciar el juego. 
 
 **Elementos:** 
-
+- Explicación del flujo: El menú inicial se presenta al inicio del juego y permite al jugador comenzar una nueva partida, cargar una existente, acceder a las opciones, ver los créditos, consultar las memorias desbloqueadas o abandonar el juego.
 - Título del juego (esquina superior izquierda).
 - Botones (alineados verticalmente a la izquierda):
   - *Inicio*: Submenú con opción de nueva partida o cargar partida.
