@@ -169,9 +169,19 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 
 ## Flujo Menú de opciones
 ![Flujo menuOpciones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoUI-MenuOpciones.drawio.png)
-
 ![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones.png)
-
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones1.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones2.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones3.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones4.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones5.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FinalOpciones.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FinalOpciones2.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FinalOpciones3.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FinalOpciones4.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FinalOpciones5.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FinalOpciones6.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FinalOpciones7.png)
 
 ## Flujo sistema de misiones
 ![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-SistemaMisiones.drawio.png)
