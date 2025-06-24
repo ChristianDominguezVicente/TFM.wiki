@@ -160,7 +160,7 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 ## Flujo Menú inicio
 ![Flujo menuInicio](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuInicial/FlujoUI-MenuInicial.drawio.png)
 
-![Flujo menuInicio UI](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuInicial/Flujo-MenuInicial.png)
+![Flujo menuInicio UI](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuInicial/FlujoMenuInicial.png)
 
 ![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuInicial/ResultadoFinal.png)
 
