@@ -1,14 +1,17 @@
 # GDD UI/UX
-Versión 1.3 (14/05)
+El diseño de la interfaz de usuario no representa solo un elemento estético, sino que también fortalece la narrativa y las mecánicas del videojuego. Por ejemplo, el sistema de diálogo incluye retratos tanto del personaje que habla como del quien escucha, así como distintas respuestas que apoyan la inmersión. Por otro lado, el HUD describe claramente el estado en el que se encuentra el/la jugador/a y sus habilidades disponibles, sin dividir su concentración.
+Se ha estructurado el flujo de pantallas de forma que el/la jugador/a pueda navegar de manera intuitiva entre el menú inicial, menú de pausa, sistema de misiones, menú de opciones, y el sistema de diálogos, conservando la consistencia tanto visual como funcional.
+
+A continuación, se muestra el flujo de pantallas de los menús de la interfaz del usuario, en el siguiente orden:
 
 **Pantallas** 
 
-- Menú inicial 
-- Menú opciones 
-- Menú Pausa
+- Menú Inicial 
+- Menú de Opciones 
+- Menú de Pausa
 - HUD
-- Diálogos
-- Misiones
+- Sistema de Diálogos
+- Sistema de Misiones
 
 ## Menú inicial 
 **Aparece**: Al iniciar el juego. 
