@@ -24,7 +24,7 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
   - *Inicio*: Submenú con opción de nueva partida o cargar partida.
   - *Opciones*: Acceso al menú de opciones.
   - *Memorias*: Galería de finales desbloqueables.
-  - *Créditos*: Mención del equipo involucrado en el juego. 
+  - *Créditos*: Mención del equipo involucrado en el juego.
   - *Salir*: Cierre del juego.
 
 **Interacciones:**
@@ -32,13 +32,14 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 - Efecto de sonido al seleccionar botones.
 - Cambio de color al resaltar un botón.
 - Audio de fondo.
-- Audio en los créditos (?).
-- Audio en las memorias (?).
-
 
 **Justificación del diseño:** Los botones están alineados verticalmente para simplificar la navegación utilizando mando o teclado tal como es usado habitualmente en la actualidad por las industrias. Se incluyen efectos de sonido y cambios de color al resaltar los botones elegidos.
+
+
 ## HUD 
 **Aparece**: Durante el juego. 
+
+**Explicación del flujo:** El HUD aparece durante el juego y muestra información persistente como la barra de misiones, y elementos contextuales como el tiempo de posesión y los botones de interacción.
 
 **Elementos persistentes:** 
 
@@ -46,23 +47,25 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 
 **Elementos emergentes:** 
 
-- Barra del tiempo de posesión (esquina superior izquierdo).
-- Barra del *cooldown* de posesión (esquina superior izquierdo).
+- Barra del tiempo de posesión y cooldown (esquina superior izquierdo).
 - Botón de interacción una vez poseído (inferior derecho).
-- Botón de escucha en forma espectral (inferior derecho).
-- Botón de conversación una vez poseído (inferior derecho).
+- Botón de escucha en forma espectral (centro derecho).
+- Botón de conversación una vez poseído (centro derecho).
 - Botón de poseer en forma espectral (inferior derecho).
 - Cancelar posesión (inferior derecho).
-- Indicador de autoguardado (círculo pequeño en la esquina inferior derecha).
+- Indicador de autoguardado (círculo pequeño en la esquina inferior derecha)
 - Sistema de diálogos.
+
 
 **Interacciones:**
 
 - Efecto de sonido de posesión.
 - Efecto de sonido diálogo.
-- Cambio de color al resaltar un botón.  
+- Cambio de color al resaltar un botón.
 - Efecto de tachado al cumplir una misión o parte de esta.
 - Efecto de pasado de letras al pulsar en el botón de *auto* del sistema de diálogo.
+
+**Justificación del diseño:** Se ha optado por una interfaz limpia y funcional. Los botones emergentes de tamaño adecuado para garantizar una visión clara y simple en cualquier escenario. Los botones contextuales en la esquina inferior derecha de un tamaño reducido ayudan a recordar las interacciones disponibles esenciales al jugador sin distraerlo. Describe claramente el estado en el que se encuentra el/la jugador/a y sus habilidades disponibles, sin dividir su concentración.
 
 ## Menú opciones
 **Aparece:** al seleccionar el botón de opciones disponible tanto en el menú del inicio como en el menú de pausa. 
