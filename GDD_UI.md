@@ -168,7 +168,10 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 ![Flujo HUD](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-HUD.drawio.png)
 
 ## Flujo Menú de opciones
-![Flujo menuOpciones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-MenuOpciones.drawio.png)
+![Flujo menuOpciones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoUI-MenuOpciones.drawio.png)
+
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones.png)
+
 
 ## Flujo sistema de misiones
 ![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-SistemaMisiones.drawio.png)
