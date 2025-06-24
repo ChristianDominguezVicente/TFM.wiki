@@ -67,21 +67,25 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 ## Menú opciones
 **Aparece:** al seleccionar el botón de opciones disponible tanto en el menú del inicio como en el menú de pausa. 
 
+**Explicación del flujo:** Este menú permite al jugador configurar los aspectos clave del juego, como el idioma, el audio, los gráficos, el sistema de diálogos y los controles. Se puede acceder tanto desde el menú inicial como el de pausa con la excepción de las opciones de texto que solamente son accesibles desde el menú de pausa.
+
 **Elementos:**
 
 (alineados verticalmente a la izquierda)
 
-- *Opciones de texto*: Ajustes de la configuración del sistema de dialogo incluyendo la reproducción automática, opacidad del cuadro de texto y la velocidad del texto.
+- *Opciones de texto*: Ajustes de la configuración del sistema de dialogo incluyendo la opacidad del cuadro de texto y la velocidad del texto.
 - *Gráficos:* Configuración del modo de pantalla, resolución y brillo.
-- *Audio:* Ajustes de volumen (bgm, sfx, voice, general).
+- *Audio:* Ajustes de volumen (general, fondo, efectos y voces).
 - *Teclado/Mando:* Visualización de la configuración del mando/teclado/ratón.
-- *Idioma:* Selección de lenguaje <a name="_int_4jtcmabc"></a>Español/English.
+- *Idioma:* Selección de lenguaje Español/English.
 - *Restaurar valores:* Volver a los ajustes predeterminados del juego.
 - *Volver:* Volver al menú anterior.
 
 **Interacciones:**
 
 - Mismos efectos de sonido/color que el menú principal.
+
+**Justificación del diseño:** Se le ha dado más importancia a la organización vertical y a la simplicidad. Se puede acceder a cualquiera de las secciones mediante teclado y ratón o mando; los sliders y los botones están sincronizados con los correspondientes managers de la entrada en uso. El sistema detecta el tipo de entrada y adapta la interfaz automáticamente.
 
 ## Sistema de Misiones 
 **Aparece:** Al presionar el botón L1 en PlayStation 5, el botón LB en Xbox o la tecla TAB en un teclado.
