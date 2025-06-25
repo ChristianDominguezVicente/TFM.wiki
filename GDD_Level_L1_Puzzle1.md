@@ -1,6 +1,18 @@
 ## PUZLE 1 – El pastel de cumpleaños
 
-**Objetivo:**  
+### **Introducción**
+Una vez completado el tutorial, Emnesis volverá a hablar con Helen para introducirla en el primer puzle, que consiste en preparar su pastel de cumpleaños, aunque para ello hay que pasar por otras fases antes, ya que la válvula del gas (que alimenta el horno) está cerrada y se ubica en el garaje, que necesita una llave para su acceso. Además, los ingredientes están esparcidos por el escenario y Rachel, tras haberse enfadado con su madre, se llevó la mitad de la receta a su habitación. El flow de objetivos de este puzle es el siguiente:
+
+
+![Flow de objetivos del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/PuzleOneObj.emf)
+
+
+### **Flow del nivel**
+
+
+### **Idea original**
+
+**Objetivo:** 
 Preparar el pastel de cumpleaños de Helen. Rachel había prometido hacerlo, pero no lo ha hecho.
 
 **Tipo de puzle:**  
