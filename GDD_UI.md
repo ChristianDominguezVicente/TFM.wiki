@@ -171,6 +171,7 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 ![Flujo menuOpciones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoUI-MenuOpciones.drawio.png)
 ![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones.png)
 ![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones1.png)
+![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones6.png)
 ![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones2.png)
 ![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones3.png)
 ![Flujo menuInicio Final](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoOpciones4.png)
