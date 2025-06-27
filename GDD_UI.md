@@ -201,5 +201,5 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 ![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuPausa/ResultadoFinal3.png)
 
 ## Sistema de Diálogos
-![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuPausa/FlujoDialog.png)
-![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuPausa/ResultadoFinal.png)
+![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuDialogo/FlujoDialog.png)
+![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuDialogo/ResultadoFinal.png)
