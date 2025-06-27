@@ -190,3 +190,5 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 ## Flujo Menú Pausa
 ![Flujo menuPausa](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-MenuPausa.drawio.png)
 
+## Sistema de Diálogos
+
