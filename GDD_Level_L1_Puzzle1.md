@@ -5,9 +5,40 @@ Una vez completado el tutorial, Emnesis volverá a hablar con Helen para introdu
 
 
 ![Flow de objetivos del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/PuzleOneObj.emf)
-
+![Flow de objetivos del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/PuzleOneUb.png)
 
 ### **Flow del nivel**
+Como se puede observar, existe la posibilidad de tomar una decisión en este puzle que trae consecuencias en otro momento del nivel. Si Rachel se encierra en su habitación, no será posible jugar el puzle 3, como se expuso en el apartado 4.7.4, relativo a la estructura del nivel, ya que estará encerrada en su habitación sin ningún tipo de voluntad de salir. En cambio, si se han averiguado los ingredientes por otros medios, Rachel estará en el baño común en el momento en el que se desarrolla el puzle 3, por lo que su habitación será accesible. 
+
+El/la jugador/a ya tiene acceso a la vivienda, por lo que la cantidad de objetos disponibles aumenta exponencialmente. Las interacciones, por tanto, también. Debido a la envergadura del inventario, se ha estructurado la explicación del funcionamiento de los objetos en varias categorías, siendo estas: 
+
+* **Simple**: Siempre que el jugador interactúa con el objeto devuelve el mismo tipo de respuestas (ya sea descripción, inspección o recolección). 
+
+* **Binario**: Antes de devolver una respuesta, se realiza una comprobación (quién está interactuando, si se tiene un objeto previo…) 
+
+
+* **De flow complejo:** Se realiza más de una comprobación antes de devolver una respuesta. Cada uno de estos sistemas tiene ramificaciones distintas.   
+* **Personas:** Todos los personajes del juego tienen el mismo tipo de funcionamiento. En modo espectral se pueden escuchar sus pensamientos y pueden ser poseídos. Por otro lado, en modo posesión solo se puede hablar con ellos.  
+
+El horno solo puede ser utilizado por los adultos cuando la válvula del gas está abierta y se han conseguido todos los ingredientes. Mientras el/la jugador/a no cumpla todos los requisitos, no será posible terminar este puzle. A continuación, se muestra un posible flujo de juego para alcanzar el final bueno (no adquiriendo la receta a través de un enfrentamiento con Rachel):  
+
+1. El/la jugador/a acude a la primera sala a su izquierda y habla con Jane. Decide que la información que le ha dado no es relevante y decide escucharla, cancelando la posesión. En modo escucha, se descubre que la clave de un cajón del despacho es la fecha de cumpleaños de Helen. 
+2. En busca de un calendario, el/la jugador/a llega a la cocina, posee a Henry e inspecciona el calendario, en el que se muestra que la fecha de ese día (y, por tanto, del cumple de Helen) es el 24/06.  
+3. El/la jugador/a vuelve al despacho y encuentra el cajón mencionado. Introduce el código 2406 y consigue la llave maestra, todavía sin saber qué hacer con ella. 
+4. Para continuar con lo que Emnesis había mencionado al principio del puzle, el/la jugador/a acude a la cocina y, al interactuar con el horno, descubre que la válvula del gas está apagada. 
+5. Tras deducir dónde puede estar la válvula del gas, el/la jugador/a llega al garaje, cuya puerta abre con la llave maestra, e interacciona con la válvula del gas. Sin embargo, no puede abrirla porque no sabe.  
+6. El/la jugador/a decide hablar con el nuevo NPC que se encuentra en el garaje. Tras hablar con él descubre que es mecánico, por lo que cancela la posesión de Henry y posee a Erick para volver a la válvula. Tras accionarla, el horno se enciende.  
+7. El/la jugador/a acude al horno, pero todavía necesita los ingredientes, por lo que decide hablar con Henry y luego escucharlo, tras cancelar la posesión de Erick. De este modo obtiene la información acerca de la totalidad de ingredientes necesarios (huevos, harina, azúcar). 
+8. Mientras que buscar los huevos y la harina es sencillo, ya que ambos están en la cocina, el/la jugador/a no logra encontrar el azúcar, por lo que tiene que continuar buscando por otras partes de la casa. 
+9. Tras perder la posesión de Henry, escucha a Mary, quien le da una pista acerca de dónde puede estar el azúcar (en el trastero).  
+10. El/la jugador/a acude al trastero, cuya puerta abre con la llave maestra previamente conseguida, y adquiere el azúcar. 
+11. Tras recoger el último ingrediente, el/la jugador/a vuelve a la casa y pierde la posesión de Mary, por lo que necesita volver a poseer a Henry para interactuar con el horno una última vez y así terminar el puzle. 
+
+
+
+
+
+
 
 
 ### **Idea original**
