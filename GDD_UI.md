@@ -186,6 +186,8 @@ A continuación, se muestra el flujo de pantallas de los menús de la interfaz d
 
 ## Flujo sistema de misiones
 ![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-SistemaMisiones.drawio.png)
+![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/FlujoMis.png)
+![Flujo sistemaMisiones](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/MenuOpciones/ResultadoFinal.png)
 
 ## Flujo Menú Pausa
 ![Flujo menuPausa](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/FlujoUI-MenuPausa.drawio.png)
