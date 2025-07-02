@@ -1,5 +1,19 @@
 # Emnesis
 
+## Ilustraciones finales 
+
+### Cuerpo completo
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/IlustFinales/Emnesis.png)
+
+### Medio cuerpo (expression sheet)
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/IlustFinales/EmnesisMedExSh.png)
+
+### Cara (expression sheet)
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/IlustFinales/EmnesisFaExSh.png)
+
 ## Bocetos
 
 ### Boceto final
