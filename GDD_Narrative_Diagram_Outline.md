@@ -83,14 +83,16 @@ Algunos elementos van desapareciendo y algunos personajes van cambiando de sitio
 
 ### Escaleta (enlace)
 
-[Escaleta en PDF](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/PDF/VSOutline_v0.1.pdf)
+[Escaleta en PDF](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/PDF/VSOutline_v0.3.pdf)
 
 ## Otros enlaces
 
 * [Diseño de Narrativa - Introducción](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_0)
 * [Diseño de Narrativa - Capítulo 1](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Chapters_1)
+* [Diseño de Narrativa - Guion](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram_Script)
 * [Diseño de Niveles - Ubicación de los objetos](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1_Objects)
 * [Diseño de Niveles - Ubicación de los personajes](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1_Characters)
 * [Diseño de Niveles - Nivel 1](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1)
+
 
 

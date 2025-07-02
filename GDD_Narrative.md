@@ -19,6 +19,8 @@
 ## Enlaces
 
 * [Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram)
+    * [Escaleta](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram_Outline)
+    * [Guion](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram_Script)
 * [Personajes](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters)
     * [Emnesis](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Enmesis)
     * [Helen](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters_Helen)

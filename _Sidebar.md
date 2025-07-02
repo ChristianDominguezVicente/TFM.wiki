@@ -19,6 +19,7 @@
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram"> Esquema Narrativo </a></li>
                 <ul> <!-- GDD - Diseño de Narrativa - Esquema - Nivel 4 -->
                     <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram_Outline"> Escaleta </a></li>
+                    <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram_Script"> Guion </a></li>
                 </ul> <!-- GDD - Diseño de Narrativa - Esquema - Nivel 4 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Characters"> Personajes </a></li>
             <ul> <!-- GDD - Diseño de Narrativa - Personajes - Nivel 4 -->

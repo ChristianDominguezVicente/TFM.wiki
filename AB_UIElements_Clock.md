@@ -6,6 +6,6 @@ La animación correspondiente a la indicación de feedback visual de autosave es
 
 A mayores, se aporta el enlace de descarga de un vídeo en el que se ve la animación en loop:
 
-![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/AnimSave/AnimSave.mov)
+[Vídeo de la animación del reloj](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/UI/AnimSave/AnimSave.mov)
 
 La ubicación de este elemento de juego en la pantalla durante el autoguardado será en la parte inferior izquierda de la pantalla. 
