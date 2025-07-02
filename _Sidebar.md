@@ -130,7 +130,7 @@
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_UIElements_SightModes"> Modos de visión </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_UIElements_Clock"> Reloj </a> </li>
         </ul><!-- BA - Elementos de la UI - Nivel 3 -->
-        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic"> Identidad gráfica <a> <li>
+        <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic"> Identidad gráfica <a> </li>
         <ul><!-- BA - Identidad gráfica - Nivel 3 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_GameLogo"> Logo del juego </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_StudioLogo"> Logo del estudio </a> </li>
@@ -138,8 +138,10 @@
         </ul><!-- BA - Identidad gráfica - Nivel 3 -->
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char"> Personajes del juego </a> </li>
         <ul> <!-- BA - Personajes del juego - Nivel 3 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Adults"> Adultos </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Emnesis"> Emnesis </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen"> Helen </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Kids"> Niños </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Rachel"> Rachel </a> </li>
         </ul><!-- BA - Personajes del juego - Nivel 3 -->
     </ul> <!-- Biblia de Arte - Nivel2 -->
