@@ -1,5 +1,11 @@
 # Diseño de Sonido
 
+El audio es una parte fundamental de la narrativa del juego. Se contará con:
+
+* **Banda sonora original adaptativa** que se irá transformando según el/la jugador/a se encamina hacia un final concreto, ayudando a crear la atmósfera propicia para condicionar al jugador a interpretar las escenas según se ha diseñado.
+* **Efectos de Foley** como feedback para la interacción con el entorno para asegurar la inmersión del/la jugador/a en el juego.
+* **Efectos de sonido de interfaz** para mejorar la experiencia del usuario con la interfaz del juego.
+
 ## Inventario Música
 
 * Menú de inicio

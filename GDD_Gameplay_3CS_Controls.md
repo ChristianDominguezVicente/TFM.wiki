@@ -1,4 +1,4 @@
-# Mapeado de controles
+# 3Cs - Controles (mapeado)
 
 ## Mecánicas/grupo de controles a mapear
 A continuación, se organizará por grupos, o aquellas mecánicas, que necesitamos tener en cuenta para el mapeado de los controles.
