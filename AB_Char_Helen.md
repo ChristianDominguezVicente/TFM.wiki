@@ -1,5 +1,20 @@
 # Helen
 
+## Ilustraciones finales
+
+### Cuerpo completo con 17 años
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/IlustFinales/Helen17.png)
+
+### Expression sheet con 17 años
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/IlustFinales/Helen17ExSh.png)
+
+### Medio cuerpo con 9 años (expression sheet)
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/IlustFinales/Helen9.png)
+
+
 ## Bocetos con 9 años
 
 ### Boceto final

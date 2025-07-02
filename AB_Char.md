@@ -12,26 +12,7 @@ El diseño narrativo de los personajes secundarios se puede encontrar en el sigu
 
 * [Diseño Narrativo - Personajes secundarios](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Level_L1)
 
-### Jane (madre)
+Su diseño visual se divide según la franja de edad de los personajes:
 
-Imagen de Jane
-
-### Henry (padre)
-
-Imagen de Henry
-
-### Erick (tío)
-
-Imagen de Erick
-
-### Lia (mejor amiga)
-
-Imagen de Lia
-
-### Mary (amiga tímida)
-
-Imagen de Mary
-
-### Paul (amigo bromista)
-
-Imagen de Paul
+* [Niños](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Kids)
+* [Adultos](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Adults)

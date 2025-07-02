@@ -1,5 +1,11 @@
 # Rachel
 
+## Ilustraciones finales
+
+### Medio cuerpo con 14 años (expression sheet)
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/IlustFinales/Rachel.png)
+
 ## Bocetos con 14 años
 
 ### Boceto final
