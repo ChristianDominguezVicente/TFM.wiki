@@ -152,7 +152,7 @@ Este Universal Renderer Data tiene las mismas configuraciones que el que viene p
 Esta función gestionará cuando el jugador esta examinando un objeto, hará rotar el objeto en función de los _inputs_ del jugador mediante el **ObjectManager** y la función **Rotate()**, que enviará el valor de los _inputs_ para rotarlo en pantalla.
 
 ## Cancel
-Esta función cancelará la acción que este realizando el jugador, habiendo dos opciones:
+Esta función cancelará la acción que este realizando el jugador cuando pulse **Retroceso/O/B**, habiendo dos opciones:
 * **Si el jugador está mirando un objeto:** marcará en el **ObjectManager** que deje de mirarlo.
 * **Si el jugador está poseyendo a alguien**: ejecutará la función **CancelPossession** del **PossessionManager**.
 
