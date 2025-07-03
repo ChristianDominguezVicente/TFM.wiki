@@ -48,7 +48,7 @@ A continuación, se encuentra una lista de todos los scripts de menús, los cual
 
 
 ## BrilloConfig
-Se trata del manejador en cuanto a la intensidad del brillo general del juego mediante un slider. 
+Se trata del manejador en cuanto a la intensidad del brillo general del juego mediante un slider. Por defecto se encuentra a la mitad de brillo.
 * **Start()**: Cargar o usar el valor por defecto en el slider del brillo.
 * **ApplyBrightness(float brightnessValue)**: Aplicar el valor del brillo mediante el mapeado del rango y su guardado.
 * **ResetBrillo()**: Reiniciar el valor del brillo por defecto y su guardado.
@@ -64,6 +64,28 @@ Se trata del script que muestra las interacciones disponibles esenciales, median
 ## CursorManager 
 Se trata del script para manejar la visibilidad del cursor dentro del juego.
 * **OnEnable()**: Desactivar el cursor dentro del escenario jugable.
+
+## PantallaConfig
+Se trata del manejador en cuanto a la resolución o el modo de pantalla. La resolución se encuentra por defecto en 1920x1080 y tiene 5 tipos de posibilidades ordenados {1920x1080,2560x1440,3840x2160,960x540,1280x720} mientras que el modo de pantalla es {Ventana,Pantalla Completa y Sin Bordes}.
+* **Awake()**: Establecer por defecto o cargar los valores de la resolución y el modo de pantalla.
+* **Start()**: Configurar y actualizar la pantalla.
+* **CargarConfiguracion()**: Cargar los valores guardados de la pantalla.
+* **ActualizarUI()**: Actualizar el texto de la resolución.
+* **ConfigurarBotones()**: Llamada y aplicación del cambio de resolución y del modo.
+* **CambiarResolucion()**: Cambio de resolución a la siguiente dado el orden mencionado anteriormente mediante la llamada por **ConfigurarBotones()**. 
+* **CambiarModoPantalla()**: Cambio del modo de pantalla a la siguiente dado el orden mencionado anteriormente mediante la llamada por **ConfigurarBotones()**.
+* **AplicarConfiguracion()**: Aplicar la configuración del cambio realizado por **CambiarResolucion()** o **CambiarModoPantalla()**.
+* **AplicarResolucionPorNombre(int indiceDadoRes)**: Aplicar solamente la resolución por nombre mediante la llamada por MenuInicial por **ProcesarOpcionToggle(BotonConfig config)** o **ProcesarCargaToggle(BotonConfig config)**.
+* **GuardarConfiguracion()**: Realizar el guardado de la configuración de pantalla. 
+* **AjustarVentana(int ancho, int alto)**: Ajustar el cambio de la resolución llamado por **AplicarConfiguracion()**
+* **ResetearAValoresPorDefecto()**: Reiniciar el valor de la configuración de la pantalla por defecto y su guardado.
+* **AplicarConfiguracionInmediata(bool esPorDefecto)**: Aplicar la configuración guardada.
+* **AplicarModoPantalla(int indiceModo)**: Aplicar el modo de pantalla llamado por **ProcesarOpcionToggle(BotonConfig config)** o **ProcesarCargaToggle(BotonConfig config)**.
+* **AplicarPorDefectoTodo(bool forzar = false)**: Aplicar el valor de la configuración de la pantalla por defecto y su guardado.
+
+
+
+
 
 
 
