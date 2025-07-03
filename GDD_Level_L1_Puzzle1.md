@@ -5,7 +5,7 @@ Una vez completado el tutorial, Emnesis volverá a hablar con Helen para introdu
 
 
 ![Flow de objetivos del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/PuzleOneObj.emf)
-![Flow de ubicaciones del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/PuzleOneUb.png)
+![Flow de ubicaciones del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/01_UbiPuzle1.png)
 
 ### **Flow del nivel**
 
