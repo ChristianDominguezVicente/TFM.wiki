@@ -111,11 +111,3 @@ Se trata del script para restablecer los valores por defecto en el menú de opci
 * **SetVolume(string param, float value)**: Aplicar el reseteo del audio por la llamada de **ResetearAudio()** y guardarlos.
 * **GuardarConfiguracion()**: Realizar el guardado de todos los parámetros tras su reinicio por la llamada de **ResetCompleto()**.
 
-
-
-menu de opciones
-Menú de Pausa  
-HUD  
-Sistema de Diálogos  
-Sistema de Misiones  
- 
