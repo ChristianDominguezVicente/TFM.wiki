@@ -41,7 +41,7 @@ A continuación, se encuetra una lista de todos los menús, los cuales están si
 * **ProcesarOpcionToggle(BotonConfig config)**: Ejecutar la resolución o el modo de la pantalla seleccionada llamado por **CambiarOpcionToggle(int direccion)**.
 * **IsAdjustingToggle()**: Comprobar si se está ajustando el toggle.
 * **CurrentButtonIsToggle()**: Comprobación si se trata de un toggle.
-* **GetToggleAsociado()**: Devolver el toggle asociado al botón actualmente seleccionado al llamar a **IsAdjustingToggle()**.
+* **GetToggleAsociado()**: Devuelve el toggle asociado al botón actualmente seleccionado al llamar a **IsAdjustingToggle()**.
 * **ObtenerTextoBotonSeleccionado()**: Devolver el texto asociado al botón seleccionado.
 * **GetCurrentButtonConfig()**: Obtener la configuración del botón actualmente seleccionado. 
 * **ResetearTodo()**: Realizar un reinicio de los índices, botones, toggle, sliders, UI y una posterior actualización de todos los menús que contengan el script MenuInicial. 
