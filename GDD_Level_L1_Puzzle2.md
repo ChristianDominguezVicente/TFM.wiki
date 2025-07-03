@@ -1,5 +1,32 @@
-## PUZLE 2 – El regalo escondido
+# PUZLE 2 – El regalo escondido
 
+## **Introducción**
+Después de conseguir los ingredientes del pastel (y mientras este se hornea), Emnesis le recuerda a Helen que los adultos estaban corriendo por la casa. Intuye que estaban buscando o montando su regalo de cumpleaños. El flow de objetivos de este nivel es el siguiente: 
+
+![Flow de objetivos del puzle 2](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/02_Objetivos.png)
+
+La decisión que el/la jugador/a debe tomar mientras realiza este nivel es si usar la cadena de la bicicleta antigua de Rachel o buscar más a fondo la cadena original de la bicicleta que le han comprado a Helen. Si bien esto no tiene una repercusión tan notoria como la decisión del anterior puzle, condicionará la página del diario que lea Helen en el tercer puzle (de realizarse). El número de objetos totales del nivel se reduce considerablemente tras la realización del primer puzle, como se puede observar en la figura inferior. Se aporta a mayores el flow del objeto más relevante de este puzle: 
+
+
+![Ubicación de todos los objetos interactuables que figuran en el diagrama de objetos del puzle 2](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/02_UbiPuzle2.png)
+
+La bicicleta nueva de Rachel solo puede ser montada por Erick y si este tiene los objetos adecuados. Por supuesto, conseguirlos implica explorar toda la casa. Un posible flow de este puzle tratando de conseguir el mejor karma posible es el siguiente:  
+
+## **Flow del nivel**
+
+![Flow de objetivos del puzle 2](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/02_FlowPuzle2.png)
+
+1. El/la jugador/a comienza el puzle poseyendo a Henry. Su primera acción, al saber que tiene que montar una bici, es acudir a Erick, de quien ya sabe que es mecánico. Primero habla con él, obteniendo la información de que se necesita un peluche. Luego lo escucha anulando la posesión y también descubre que necesita una caja de herramientas y la cadena de la bici. 
+2. Tras poseer a Erick, el/la jugador/a sube al primer piso y, en el baño privado de los padres descubre la caja de herramientas, la cual recoge. 
+3. Tras ello, va a la habitación de Helen, donde está su peluche favorito. Lo recoge para meterlo más tarde en la cesta de la bicicleta. 
+4. Después de recogerlo, y de camino al salón, se termina la posesión de Henry, por lo que el/la jugador/a continúa escuchando a otros personajes, entre los que descubre que hay que ir a abrir una caja en la habitación de Helen. Se posee a Mary para hablar de nuevo con Lía y descubrir la combinación necesaria. 
+5. Tras obtener la cifra 4611, el/la jugador/a acude a la habitación de Helen, busca la caja e introduce el código, obteniendo de nuevo la llave maestra. 
+6. Con esta llave, el/la jugador/a se dirige al trastero y allí encuentra la cadena original. 
+7. La posesión de Mary se acaba y el/la jugador/a continúa investigando en forma espectral dónde puede estar el último objeto, escuchando finalmente de Jane que el papel de regalo está en el despacho, por lo que lo recoge. 
+8. Acto seguido, el/la jugador/a acude al garaje para montar la bici, interactuando con el propio objeto. El/la jugador/a se da cuenta de que solo puede hacerlo Erick, cancela la posesión de Jane, activa la de Erick y monta la bicicleta, finalizando el puzle.  
+
+
+## **Idea original**
 **Objetivo:**  
 Recuperar y montar la bicicleta-regalo de Helen, que está desmontada en el trastero.
 
