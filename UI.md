@@ -53,6 +53,7 @@ Se trata del manejador en cuanto a la intensidad del brillo general del juego me
 * **ApplyBrightness(float brightnessValue)**: Aplicar el valor del brillo mediante el mapeado del rango y su guardado.
 * **ResetBrillo()**: Reiniciar el valor del brillo por defecto y su guardado.
 
+
 ## ButtonsHelp 
 Se trata del script que muestra las interacciones disponibles esenciales, mediante los eventos, para el jugador en el menú activo a modo de ayuda, pero sin ser interactuables.
 * **OnInputEvent(InputEventPtr eventPtr, InputDevice device)**: Actualizar el texto de los botones que estan disponibles mediante la detección del sistema de entrada que se está utilizando (teclado, mando de Xbox o de PlayStation).
@@ -64,6 +65,7 @@ Se trata del script que muestra las interacciones disponibles esenciales, median
 ## CursorManager 
 Se trata del script para manejar la visibilidad del cursor dentro del juego.
 * **OnEnable()**: Desactivar el cursor dentro del escenario jugable.
+
 
 ## PantallaConfig
 Se trata del manejador en cuanto a la resolución o el modo de pantalla. La resolución se encuentra por defecto en 1920x1080 y tiene 5 tipos de posibilidades ordenados {1920x1080,2560x1440,3840x2160,960x540,1280x720} mientras que el modo de pantalla es {Ventana,Pantalla Completa y Sin Bordes}.
@@ -83,6 +85,17 @@ Se trata del manejador en cuanto a la resolución o el modo de pantalla. La reso
 * **AplicarModoPantalla(int indiceModo)**: Aplicar el modo de pantalla llamado por **ProcesarOpcionToggle(BotonConfig config)** o **ProcesarCargaToggle(BotonConfig config)**.
 * **AplicarPorDefectoTodo(bool forzar = false)**: Aplicar el valor de la configuración de la pantalla por defecto y su guardado.
 
+
+## TextoConfig
+Se trata del manejador en cuanto a la velocidad del texto y la transparencia de la caja de diálogo del sistema de diálogos.
+* **Start()**: Carga de los valores (o en su defecto), configuración de los sliders del menú de opciones de texto, su aplicación inicial y escucha de los posibles cambios.
+* **ApplyTransparency(float transparencyValue)**: Aplicar el nivel de transparencia dado el color de la caja de diálogo.
+* **ApplySpeedFromSlider(float sliderValue)**: Recogida del valor actuar de la velocidad del punto del slider y su aplicación. 
+* **ApplySpeed(float speedValue)**: Ejecución de la velocidad llamado por **ApplySpeedFromSlider(float sliderValue)** y su guardado.
+* **NormalizeSpeed(float speed)**: Normalizar la velocidad para convertir la velocidad real (0.1-5) a valor de slider (0-1). 
+* **ResetConfiguracion()**: Reiniciar a los valores por defecto de la velocidad y la transparencia junto con su guardado mediante la llamada a **ApplyTransparency(float transparencyValue)** y **ApplySpeed(float speedValue)**.
+
+
 ## RestablecerValoresDefecto
 Se trata del script para restablecer los valores por defecto en el menú de opciones.
 * **OnEnable()**: Comprobación y ejecución de ConfigurarPrimeraVez() o de ConfigurarBoton().
@@ -92,8 +105,6 @@ Se trata del script para restablecer los valores por defecto en el menú de opci
 * **ResetearAudio()**: Reiniciar el audio (master,música,sfx,voice) a los valores por defecto y aplicarlo en AudioMixer.
 * **SetVolume(string param, float value)**: Aplicar el reseteo del audio por la llamada de **ResetearAudio()** y guardarlos.
 * **GuardarConfiguracion()**: Realizar el guardado de todos los parámetros tras su reinicio por la llamada de **ResetCompleto()**.
-
-## TextoConfig
 
 
 
