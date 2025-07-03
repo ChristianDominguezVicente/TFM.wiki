@@ -3,6 +3,7 @@
 El script SMSystem es el encargado de gestionar todo el sistema de misiones del videojuego. Se encuentra situado en /Assets/Scripts/System. Su funcionamiento está vinculado a los botones del **MenuInicial**, donde cada botón representa una misión específica del nivel correspondiente.
 
 La variable **Mission** actúa como el núcleo de configuración de cada misión. Contiene toda la información relevante para su visualización y seguimiento: el título de la misión, el número de capítulo al que pertenece, una descripción detallada, los objetivos que deben cumplirse y un indicador de si la misión ya ha sido completada.
+
 Por otra parte, la variable **needsUIUpdate** es usada para sincronizarse con el script de **Object Manager** para una comprobación del estado de los objetos necesarios para completar las misiones.
  
 * **Start**: Conseguir el nombre de la escena actual y actualizar HUD() mediante la llamada a **ActualizarHUD()**.
