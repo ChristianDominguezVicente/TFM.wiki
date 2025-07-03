@@ -21,7 +21,20 @@ Además, el juego cuenta con un sistema de autoguardado que se activa cada 3 min
 * **LoadKarma()**: Carga del karma del jugador, llamado por **OnSceneLoaded(Scene scene, LoadSceneMode mode)**.
 * **LoadObjects()**: Carga de los estados de los objetos interactuables, llamado por **OnSceneLoaded(Scene scene, LoadSceneMode mode)**.
 * **LoadHistory()**:  Carga del historial de conversaciones del jugador, llamado por **OnSceneLoaded(Scene scene, LoadSceneMode mode)**.
-* HasSave(int slotIndex): 
+* **HasSave(int slotIndex)**: Comprobación si hay una partida guardado en el slot, llamado por **LoadGame(int slotIndex)**, **GetSaveInfo(int slotIndex)** y **ConfigureForLoadData(BotonConfig config)** y **UpdateSingleSaveSlotUI(int slotIndex)** del MenuInicial.
+* **GetSaveInfo(int slotIndex)**: Obtener y visualizar los datos de la partida guardada, llamado por **PerformAutoSave()**, **ConfigureForLoadData(BotonConfig config)** del MenuInicial.
+* **FormatPlayTime(float seconds)**: Convierte una duración en segundos a un formato de tiempo legible  HH:MM:SS (horas:minutos:segundos).
+* ** LoadPossessionBar()**: Carga del tiempo de posesión, llamado por **OnSceneLoaded(Scene scene, LoadSceneMode mode)**.
+* **PerformAutoSave()**: Realización del autoguardado, visualización del icono de autoguardado, guardado de los datos y actualización del texto del menú de carga.
+* **SetKarma(float value)**: Asignación y guardado del karma, llamado por los objetos interactuables claves que desencadenan la variación del karma del **ObjectManager**.
+* **GetKarma()**: Obtención del valor del karma, llamado por los objetos interactuables claves que desencadenan la variación del karma del **ObjectManager**.
+* **SetHistory(string value)**: Asignación del historial del diálogo, llamado por **DialogueHistory**.
+
+
+
+
+
+
 
 
 
