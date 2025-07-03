@@ -15,7 +15,6 @@ La bicicleta nueva de Rachel solo puede ser montada por Erick y si este tiene lo
 ## **Flow del nivel**
 
 ![Flow de objetivos del puzle 2](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/02_FlowPuzle2.png)
-
 1. El/la jugador/a comienza el puzle poseyendo a Henry. Su primera acción, al saber que tiene que montar una bici, es acudir a Erick, de quien ya sabe que es mecánico. Primero habla con él, obteniendo la información de que se necesita un peluche. Luego lo escucha anulando la posesión y también descubre que necesita una caja de herramientas y la cadena de la bici. 
 2. Tras poseer a Erick, el/la jugador/a sube al primer piso y, en el baño privado de los padres descubre la caja de herramientas, la cual recoge. 
 3. Tras ello, va a la habitación de Helen, donde está su peluche favorito. Lo recoge para meterlo más tarde en la cesta de la bicicleta. 
