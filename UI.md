@@ -83,9 +83,9 @@ Se trata del manejador en cuanto a la resolución o el modo de pantalla. La reso
 * **AplicarModoPantalla(int indiceModo)**: Aplicar el modo de pantalla llamado por **ProcesarOpcionToggle(BotonConfig config)** o **ProcesarCargaToggle(BotonConfig config)**.
 * **AplicarPorDefectoTodo(bool forzar = false)**: Aplicar el valor de la configuración de la pantalla por defecto y su guardado.
 
+## RestablecerValoresDefecto
 
-
-
+## TextoConfig
 
 
 
