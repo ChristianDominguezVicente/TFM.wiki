@@ -2,7 +2,7 @@
 
 ## Modelado 3D
 
-![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_ModelAdults.png)
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_ModelKids.png)
 
 ## Ilustraciones finales
 
