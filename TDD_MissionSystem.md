@@ -5,6 +5,8 @@ El script SMSystem es el encargado de gestionar todo el sistema de misiones del 
 La variable **Mission** actúa como el núcleo de configuración de cada misión. Contiene toda la información relevante para su visualización y seguimiento: el título de la misión, el número de capítulo al que pertenece, una descripción detallada, los objetivos que deben cumplirse y un indicador de si la misión ya ha sido completada.
 
 Por otra parte, la variable **needsUIUpdate** es usada para sincronizarse con el script de **Object Manager** para una comprobación del estado de los objetos necesarios para completar las misiones.
+
+
  
 * **Start**: Conseguir el nombre de la escena actual y actualizar HUD() mediante la llamada a **ActualizarHUD()**.
 * **Update()**: Si el menú está en pausa (llamado por el sistema de entrada del **Third Person Controller**) o si necesita actualizar (**needsUIUpdate**), desactivación de la entrada del **InputDetector** y activación del **Detector UI** y visualización del menú de misiones.
