@@ -1,20 +1,23 @@
-## PUZLE 1 – El pastel de cumpleaños
+# PUZLE 1 – El pastel de cumpleaños
 
-### **Introducción**
+## **Introducción**
 Una vez completado el tutorial, Emnesis volverá a hablar con Helen para introducirla en el primer puzle, que consiste en preparar su pastel de cumpleaños, aunque para ello hay que pasar por otras fases antes, ya que la válvula del gas (que alimenta el horno) está cerrada y se ubica en el garaje, que necesita una llave para su acceso. Además, los ingredientes están esparcidos por el escenario y Rachel, tras haberse enfadado con su madre, se llevó la mitad de la receta a su habitación. El flow de objetivos de este puzle es el siguiente:
 
 
 ![Flow de objetivos del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/01_Objetivos.png)
 ![Flow de ubicaciones del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/01_UbiPuzle1.png)
 
-### **Flow del nivel**
-
+## **Flow del nivel**
+![Primera mitad del flow del primer puzle](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/01_FlowPuzle1_Parte1.png)
 1. El/la jugador/a acude a la primera sala a su izquierda y habla con Jane. Decide que la información que le ha dado no es relevante y decide escucharla, cancelando la posesión. En modo escucha, se descubre que la clave de un cajón del despacho es la fecha de cumpleaños de Helen. 
 2. En busca de un calendario, el/la jugador/a llega a la cocina, posee a Henry e inspecciona el calendario, en el que se muestra que la fecha de ese día (y, por tanto, del cumple de Helen) es el 24/06.  
 3. El/la jugador/a vuelve al despacho y encuentra el cajón mencionado. Introduce el código 2406 y consigue la llave maestra, todavía sin saber qué hacer con ella. 
 4. Para continuar con lo que Emnesis había mencionado al principio del puzle, el/la jugador/a acude a la cocina y, al interactuar con el horno, descubre que la válvula del gas está apagada. 
 5. Tras deducir dónde puede estar la válvula del gas, el/la jugador/a llega al garaje, cuya puerta abre con la llave maestra, e interacciona con la válvula del gas. Sin embargo, no puede abrirla porque no sabe.  
 6. El/la jugador/a decide hablar con el nuevo NPC que se encuentra en el garaje. Tras hablar con él descubre que es mecánico, por lo que cancela la posesión de Henry y posee a Erick para volver a la válvula. Tras accionarla, el horno se enciende.  
+
+![Segunda mitad del flow del primer puzle](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/01_FlowPuzle1_Parte2.png)
+
 7. El/la jugador/a acude al horno, pero todavía necesita los ingredientes, por lo que decide hablar con Henry y luego escucharlo, tras cancelar la posesión de Erick. De este modo obtiene la información acerca de la totalidad de ingredientes necesarios (huevos, harina, azúcar). 
 8. Mientras que buscar los huevos y la harina es sencillo, ya que ambos están en la cocina, el/la jugador/a no logra encontrar el azúcar, por lo que tiene que continuar buscando por otras partes de la casa. 
 9. Tras perder la posesión de Henry, escucha a Mary, quien le da una pista acerca de dónde puede estar el azúcar (en el trastero).  
@@ -28,7 +31,7 @@ Una vez completado el tutorial, Emnesis volverá a hablar con Helen para introdu
 
 
 
-### **Idea original**
+## **Idea original**
 
 **Objetivo:** 
 Preparar el pastel de cumpleaños de Helen. Rachel había prometido hacerlo, pero no lo ha hecho.
