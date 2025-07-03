@@ -4,7 +4,7 @@ A continuación, se detallan las funcionalidades que se han añadido las origina
 ## Update
 En esta función, la cual se ejecuta en cada frame, se establecerá qué acciones puede hacer el jugador dependiendo del contexto. Se resetearán los inputs que coincidan los botones para realizar una acción, haciendo que no se solapen las diferentes acciones.
 
-### Si la pausa esta activada
+### Si la pausa esta activada o el sistema de misiones esta activo
 Estarán disponibles las siguientes acciones:
 * **UI_Move_Paused**
 * **UI_Interact**
@@ -47,10 +47,13 @@ Estará justo después de realizar cualquiera de las acciones anteriores, resete
 Esta función cancelará o volverá hacia atrás en los menús estén activados si detecta el input **Cancel**. Esto lo hará llamando al método **VolverAMenuAnterior()** del menú que este activo en el script **MenuInicial**.
 
 ## UI_Interact
-En esta función se ejecutará la lógica de los menus, dependiendo si se usa un botón, slider o toggle mediante las siguientes funciones del menú que este activo en el script **MenuInicial**.
+Esta función ejecutará la lógica de los menus con el tiempo detenido, seleccionando y ejecutando una acción entre distintos botones, sliders o toggles que puedan haber en el menú activo mediante las funciones del menú que esté activo en el script **MenuInicial**.
+* **Si es un Toogle**: llamará a ToggleModoAjuste(), ejecutando la logica configurada en dicho toggle.
+* **Si es un Slider**: llamará a ToggleAjusteSlider(), ejecutando la logica configurada en dicho slider.
+* **Si es un Botón normal**: llamará a ActivateSelectedButton(), ejecutando la logica configurada en dicho botón.
 
 ## UI_Move_Paused
-En esta función se ejecutará la lógica de los menus de pausa, dependiendo si se usa un botón, slider o toggle mediante las siguientes funciones del menú que este activo en el script **MenuInicial**.
+Esta función ejecutará la lógica de los menús con el tiempo detenido, desplazándose entre distintos botones, sliders o toggles que puedan haber en el menú activo mediante las funciones del menú que esté activo en el script **MenuInicial**.
 
 ## Interact
 En esta función se maneja la lógica de interacción del jugador, adaptandose según el contexto.
