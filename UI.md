@@ -13,16 +13,40 @@ A continuación, se encuetra una lista de todos los menús, los cuales están si
 
 ### Menu Inicial  
 
-* ConfigurarBotones(): Recoge los datos tomados de cada BotonConfig del menú activo para configurarlo en función de la necesidad.
-* IrCreditos(): Opción en el menú inicial para la visualización de los créditos. 
-* IrFinalDos() || IrFinalUno() :  Opción en el menú inicial para la visualización de las memórias con distintos finales.
-* MostrarObjetivosSM(BotonConfig config) : Llamada y actualización al sistema de misiones para su actualización en cuanto el jugador haga clic en un botón de la misión disponible.
-* ConfigureSaveButton(BotonConfig config): Llamada, actualización y vuelta al menú anterior por el sistema de guardado en cuanto el jugador quiera guardar una partida al hacer clic en el botón de un slot.
-* ConfigureForLoadData(BotonConfig config): Llamada y carga por el sistema de guardado en cuanto el jugador quiera cargar una partida, ya sea una partida guardada o una nueva, al hacer clic en el botón de un slot.
-* FadeOut(string sceneName): Visualización del fundido en las transiciones del juego.
-* UpdateSingleSaveSlotUI(int slotIndex) : Actualización del texto del slot guardado en el ConfigureSaveButton(BotonConfig config). 
-* 
-
+* **ConfigurarBotones()**: Recoge los datos tomados de cada BotonConfig del menú activo para configurarlo en función de la necesidad.
+* **IrCreditos()**: Opción en el menú inicial para la visualización de los créditos. 
+* **IrFinalDos()** || **IrFinalUno()** :  Opción en el menú inicial para la visualización de las memórias con distintos finales.
+* **MostrarObjetivosSM(BotonConfig config)** : Llamada y actualización al sistema de misiones para su actualización en cuanto el jugador haga clic en un botón de la misión disponible.
+* **ConfigureSaveButton(BotonConfig config)**: Llamada, actualización y vuelta al menú anterior por el sistema de guardado en cuanto el jugador quiera guardar una partida al hacer clic en el botón de un slot.
+* **ConfigureForLoadData(BotonConfig config)**: Llamada y carga por el sistema de guardado en cuanto el jugador quiera cargar una partida, ya sea una partida guardada o una nueva, al hacer clic en el botón de un slot.
+* **FadeOut(string sceneName)**: Visualización del fundido en las transiciones del juego.
+* **UpdateSingleSaveSlotUI(int slotIndex)** : Actualización del texto del slot guardado en el ConfigureSaveButton(BotonConfig config). 
+* **EntrarJuego()**: Cargar una nueva partida.
+* **VolverMenuInicio()**: Cargar el menu inicial.
+* **SalirDelJuego()**: Cerrar el videojuego.
+* **VolverAMenuAnterior()**: desactivar el menú activo y activar el menú anterior que se tiene asignado en la variable de BotonConfig.
+* **IrAMenu(GameObject destino)**: desactivar el menú activo y activar el menú destino que se tiene asignado en la variable de BotonConfig.
+* **MoveSelection(int direction)**: Navegar por los distintos botones del menú activo.
+* **UpdatePanel()**: Resaltado del boton entre todos del menú activo, toggle o slider mediante el color (blanco = seleccionado | FFF3B0 = no seleccionado)
+* **ActivateSelectedButton()**: Activar la función del botón una vez realizado el click.
+* **ActualizarTextoBotonToggle(BotonConfig config)** : actualizar el texto del toggle si existe.
+* **AlternarOpcion(BotonConfig config)**: Una vez realizado el clic del toggle, actualizar el texto nuevo junto con la ejecución de su tarea.
+* **IsCurrentItemSlider()**: Comprobación si se trata de un slider.
+* **AjustarSliderAdjunto(BotonConfig config, int direccion)**: Realizar un ajuste para una sincronización correcta del valor del slider y su incremento.
+* **ToggleAjusteSlider()**: Alternar el modo de ajuste si se está con un slider.
+* **IsAdjustingSlider()**: Comprobar si se está ajustando el slider.
+* **CurrentButtonHasAdjacentSlider()**: Comprobar si el boton tiene un slider asociado.
+* **ToggleModoAjuste()**:  Alternar el modo de ajuste si se está con un toggle.
+* **CambiarOpcionToggle(int direccion)**: Al seleccionar el toggle, actualizar el texto nuevo junto con la ejecución de su tarea.
+* **ProcesarOpcionToggle(BotonConfig config)**: Ejecutar la resolución o el modo de la pantalla seleccionada llamado por **CambiarOpcionToggle(int direccion)**.
+* **IsAdjustingToggle()**: Comprobar si se está ajustando el toggle.
+* **CurrentButtonIsToggle()**: Comprobación si se trata de un toggle.
+* **GetToggleAsociado()**: Devolver el toggle asociado al botón actualmente seleccionado al llamar a **IsAdjustingToggle()**.
+* **ObtenerTextoBotonSeleccionado()**: Devolver el texto asociado al botón seleccionado.
+* **GetCurrentButtonConfig()**: Obtener la configuración del botón actualmente seleccionado. 
+* **ResetearTodo()**: Realizar un reinicio de los índices, botones, toggle, sliders, UI y una posterior actualización de todos los menús que contengan el script MenuInicial. 
+* **ResetearMenusAnidados()**: Reiniciar los menús que contengan el script MenuInicial llamado por **ResetearTodo()**.
+* **ProcesarCargaToggle(BotonConfig config)**: Ejecutar la resolución o el modo de la pantalla seleccionada.
 
 
 Menú de Opciones  
