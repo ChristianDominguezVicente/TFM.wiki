@@ -7,6 +7,7 @@ Una vez completado el tutorial, Emnesis volverá a hablar con Helen para introdu
 ![Flow de objetivos del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/01_Objetivos.png)
 ![Flow de ubicaciones del puzle 1](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/01_UbiPuzle1.png)
 
+
 ## **Flow del nivel**
 ![Primera mitad del flow del primer puzle](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/DisenioNivel/01_FlowPuzle1_Parte1.png)
 1. El/la jugador/a acude a la primera sala a su izquierda y habla con Jane. Decide que la información que le ha dado no es relevante y decide escucharla, cancelando la posesión. En modo escucha, se descubre que la clave de un cajón del despacho es la fecha de cumpleaños de Helen. 
@@ -23,11 +24,6 @@ Una vez completado el tutorial, Emnesis volverá a hablar con Helen para introdu
 9. Tras perder la posesión de Henry, escucha a Mary, quien le da una pista acerca de dónde puede estar el azúcar (en el trastero).  
 10. El/la jugador/a acude al trastero, cuya puerta abre con la llave maestra previamente conseguida, y adquiere el azúcar. 
 11. Tras recoger el último ingrediente, el/la jugador/a vuelve a la casa y pierde la posesión de Mary, por lo que necesita volver a poseer a Henry para interactuar con el horno una última vez y así terminar el puzle. 
-
-
-
-
-
 
 
 
