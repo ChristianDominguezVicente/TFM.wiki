@@ -11,15 +11,17 @@ Es importante destacar que hay varios tipos de botones, uno normal que puede lle
 ## Menús
 A continuación, se encuetra una lista de todos los menús, los cuales están situados en /Assets/Scripts/UI o en /Assets/Scripts/System:
 
-### Menú Inicial  
+### Menu Inicial  
 
 * ConfigurarBotones(): Recoge los datos tomados de cada BotonConfig del menú activo para configurarlo en función de la necesidad.
 * IrCreditos(): Opción en el menú inicial para la visualización de los créditos. 
 * IrFinalDos() || IrFinalUno() :  Opción en el menú inicial para la visualización de las memórias con distintos finales.
 * MostrarObjetivosSM(BotonConfig config) : Llamada y actualización al sistema de misiones para su actualización en cuanto el jugador haga clic en un botón de la misión disponible.
 * ConfigureSaveButton(BotonConfig config): Llamada, actualización y vuelta al menú anterior por el sistema de guardado en cuanto el jugador quiera guardar una partida al hacer clic en el botón de un slot.
-* ConfigureForLoadData(BotonConfig config): Llamada (si existe) y carga por el sistema de guardado en cuanto el jugador quiera cargar una partida, ya sea una partida guardada o una nueva, al hacer clic en el botón de un slot.
-
+* ConfigureForLoadData(BotonConfig config): Llamada y carga por el sistema de guardado en cuanto el jugador quiera cargar una partida, ya sea una partida guardada o una nueva, al hacer clic en el botón de un slot.
+* FadeOut(string sceneName): Visualización del fundido en las transiciones del juego.
+* UpdateSingleSaveSlotUI(int slotIndex) : Actualización del texto del slot guardado en el ConfigureSaveButton(BotonConfig config). 
+* 
 
 
 
