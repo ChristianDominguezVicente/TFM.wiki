@@ -10,6 +10,7 @@ El GDD cuenta con las siguientes páginas:
         * [Character](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_3CS_Character)
         * [Controls](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_3CS_Controls)
     * [Documento de alto nivel](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_HLD)
+        * [Unique Selling Points](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_HLD_USP)
     * [MDA](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA)
         * [Mecánicas](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA_Mechanics)
         * [Dinámicas](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA_Dynamics)
@@ -19,6 +20,7 @@ El GDD cuenta con las siguientes páginas:
 ## Diseño de Narrativa
 
 * [Diseño de Narrativa](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative)
+    * [Ambiente y estética](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Ambient)
     * [Esquema narrativo](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram)
         * [Escaleta](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram_Outline)
         * [Guion]((https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram_Script))

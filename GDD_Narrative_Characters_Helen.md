@@ -10,7 +10,19 @@
     * **Capítulo 2**: 10 años.
     * **Capítulo 3**: 12 años.
     * **Capítulos 4 y 5**: 13 años. 
+* **Objetivo**: Comprender el comportamiento pasado de Rachel.
+* **Motivación**: Superar una depresión derivada de la soledad y el sentimiento de culpa.
+* **Arco del personaje**: Ascenso (final bueno), Ascenso y caída (finales medio y malo).
 * **Diseño visual**: [Helen - Biblia de Arte](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen)
+* **Personalidad**: En contraste con su carácter egocéntrico y despreocupado de niña, Helen se convirtió en una chica muy consciente de su alrededor por las malas. Esto la hizo detallista, considerada y constante. Debido a que entendió que su feliz infancia se debió a la burbuja que formaron sus padres, tiene un carácter leal que se refleja en los remordimientos que siente por no haber podido ayudar a su hermana Rachel a tiempo. Aun a pesar de no saber qué puede perder tras su trato con Emnesis, lo apuesta todo aunque solo sea por descubrir cómo pudo haber resuelto la situación y aprender de ello.
+
+## Background
+
+Helen fue una niña feliz, sociable y positiva, que vivía en una burbuja creada por sus padres y su hermana. Poco después del inicio de la adolescencia de Rachel, surgieron una serie de problemas que quebrantaron la familia en cuestión de tres años: a la muerte de su madre la siguió el suicidio de Rachel y el ingreso de su padre en un psiquiátrico. 
+
+Tras dichos eventos, Helen cae en una depresión que tiene como punto traumático central la muerte de su hermana. Aunque la de Rachel no fue la primera muerte que tuvo que afrontar, su ánimo por seguir luchando se desvaneció y se limitó a vivir de lo que le dejaron sus padres, aceptando una vida gris, sin hacerse valer o destacar frente a los demás. La presencia de Emnesis hizo que una chispa se encendiese en ella, retomando de nuevo la voluntad de entender por qué se echó a perder la vida de su hermana y cómo pudo haberlo solucionado.
+
+
 
 ## Descripción general
 
