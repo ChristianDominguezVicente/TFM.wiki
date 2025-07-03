@@ -46,6 +46,11 @@ A continuación, se encuentra una lista de todos los scripts de menús, los cual
 * **ResetearMenusAnidados()**: Reiniciar los menús que contengan el script MenuInicial llamado por **ResetearTodo()**.
 * **ProcesarCargaToggle(BotonConfig config)**: Ejecutar la resolución o el modo de la pantalla seleccionada.
 
+## MenuPause
+Se trata del script que muestra el menú de pausa durante el juego. 
+* **Update()**: Comprobación si se está en pausa o si es la primera vez que se pausa, parada del tiempo, desactivación de la entrada del **InputDetector** y activación del **Detector UI** y visualización del menú de pausa.
+* **PauseGame()**: Parar el tiempo realizado por **Update()**.
+* **ResumeGame()**: Ocultar el menú de pausa, desactivación del sistema de entrada de **Detector UI**, activación de **InputDetector** y reactivación del tiempo mediante la llamada de MenuInicial por **VolverAMenuAnterior()**.
 
 ## BrilloConfig
 Se trata del manejador en cuanto a la intensidad del brillo general del juego mediante un slider. Por defecto se encuentra a la mitad de brillo.
