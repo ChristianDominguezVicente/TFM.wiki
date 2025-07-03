@@ -1,7 +1,11 @@
-MenuInicial es quien administra todo lo relacionado con los menús, situado en /Assets/Scripts/UI.
+MenuInicial es el script clave del correcto funcionamiento de todos los menús (inicial, opciones, pausa y HUD) y los sistemas de diálogos, misiones y guardado/carga. Se encuentra situado en /Assets/Scripts/UI. 
 
 
+La variable **BotonConfig** como un tipo de configuración esencial a la hora de detectar el tipo de botón. En él se puede especificar desde el inspector de Unity todo tipo de utilidades para un objetivo deseado, desde si es un botón para visualizar una misión o si es para guardar una partida o para configurar el modo de pantalla. 
 
+Una vez definidos todos los botones, se procede a adjuntar la clase MenuInicial en cada menú deseado. Con ello, cuando el jugador lo active, activará la función ConfigurarBotones() se recorrerá la lista de todos los botones del menú activo para especificar un comportamiento distinto dependiendo de los valores incorporados en cada botón.
+
+Es importante destacar que hay varios tipos de botones, uno normal que puede llevar a otro menú o entrar en una partida, otro es un toggle quien, aunque se pulse el botón, solo se cambiaría su texto como por ejemplo con el modo de pantalla o su resolución y, por último, slider, que es una barra deslizadora para el sistema de audio u opciones para cambiar la velocidad o transparencia del sistema de dialogo. Por ello, la estructura consta de un método distinto para cada propiedad del botón. 
 
 
 ## Menús
