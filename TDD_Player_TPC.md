@@ -54,6 +54,9 @@ Esta función ejecutará la lógica de los menus con el tiempo detenido, selecci
 
 ## UI_Move_Paused
 Esta función ejecutará la lógica de los menús con el tiempo detenido, desplazándose entre distintos botones, sliders o toggles que puedan haber en el menú activo mediante las funciones del menú que esté activo en el script **MenuInicial**.
+* **Si es un Toogle**: llamará a CambiarOpcionToggle(direction), ejecutando la logica configurada en dicho toggle.
+* **Si es un Slider**: llamará a MoveSelection(direction), ejecutando la logica configurada en dicho slider.
+* **Si es un Botón normal**: llamará a MoveSelection(direction), ejecutando la logica configurada en dicho botón.
 
 ## Interact
 En esta función se maneja la lógica de interacción del jugador, adaptandose según el contexto.
