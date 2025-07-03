@@ -7,7 +7,7 @@ Una vez definidos todos los botones, se procede a adjuntar la clase MenuInicial 
 
 Es importante destacar que hay varios tipos de botones, uno normal que puede llevar a otro menú o entrar en una partida, otro es un toggle quien, aunque se pulse el botón, solo se cambiaría su texto como por ejemplo con el modo de pantalla o su resolución y, por último, slider, que es una barra deslizadora para el sistema de audio u opciones para cambiar la velocidad o transparencia del sistema de dialogo. Por ello, la estructura consta de un método distinto para cada propiedad del botón. 
 
-A continuación, se encuentra una lista de todos los scripts de menús, los cuales están situados en /Assets/Scripts/UI o en /Assets/Scripts/System:
+A continuación, se encuentra una lista de todos los scripts de menús, los cuales están situados en /Assets/Scripts/UI:
 
 ## MenuInicial  
 
