@@ -1,6 +1,11 @@
-Se ha estructurado el flujo de pantallas de forma que el/la jugador/a pueda navegar de manera intuitiva entre el menú inicial, menú de pausa, sistema de misiones, menú de opciones, y el sistema de diálogos, conservando la consistencia tanto visual como funcional. 
+MenuInicial es quien administra todo lo relacionado con los menús, situado en /Assets/Scripts/UI.
 
-A continuación, se muestra el flujo de pantallas de los menús de la interfaz del usuario, en el siguiente orden:  
+
+
+
+
+## Menús
+A continuación, se encuetra una lista de todos los menús, los cuales están situados en /Assets/Scripts/UI o en /Assets/Scripts/System:
 
 Menú Inicial  
 
