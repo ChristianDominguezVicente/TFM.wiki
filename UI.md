@@ -5,7 +5,7 @@ La variable **BotonConfig** como un tipo de configuración esencial a la hora de
 
 Una vez definidos todos los botones, se procede a adjuntar la clase MenuInicial en cada menú deseado. Con ello, cuando el jugador lo active, activará la función ConfigurarBotones() se recorrerá la lista de todos los botones del menú activo para especificar un comportamiento distinto dependiendo de los valores incorporados en cada botón.
 
-Es importante destacar que hay varios tipos de botones, uno normal que puede llevar a otro menú o entrar en una partida, otro es un toggle quien, aunque se pulse el botón, solo se cambiaría su texto como por ejemplo con el modo de pantalla o su resolución y, por último, slider, que es una barra deslizadora para el sistema de audio u opciones para cambiar la velocidad o transparencia del sistema de dialogo. Por ello, la estructura consta de un método distinto para cada propiedad del botón. 
+Es importante destacar que hay varios tipos de botones: uno normal que puede llevar a otro menú o entrar en una partida; otro es un toggle que, aunque se pulse el botón, solo se cambiaría su texto, como por ejemplo con el modo de pantalla o su resolución; y, por último, slider, que es una barra deslizadora para el sistema de audio u opciones para cambiar la velocidad o transparencia del sistema de diálogo. Por ello, la estructura consta de un método distinto para cada propiedad del botón. 
 
 A continuación, se encuentra una lista de todos los scripts de menús, los cuales están situados en /Assets/Scripts/UI:
 
@@ -61,7 +61,7 @@ Se trata del manejador en cuanto a la intensidad del brillo general del juego me
 
 ## ButtonsHelp 
 Se trata del script que muestra las interacciones disponibles esenciales, mediante los eventos, para el jugador en el menú activo a modo de ayuda, pero sin ser interactuables.
-* **OnInputEvent(InputEventPtr eventPtr, InputDevice device)**: Actualizar el texto de los botones que estan disponibles mediante la detección del sistema de entrada que se está utilizando (teclado, mando de Xbox o de PlayStation).
+* **OnInputEvent(InputEventPtr eventPtr, InputDevice device)**: Actualizar el texto de los botones que están disponibles mediante la detección del sistema de entrada que se está utilizando (teclado, mando de Xbox o de PlayStation).
 * **UpdateUIForKeyboard()**: Actualizar el texto y la fuente para un teclado/ratón.
 * **UpdateUIForGamepadPS()**: Actualizar el texto y la fuente para PlayStation.
 * **UpdateUIForGamepadXBOX()**: Actualizar el texto y la fuente para XBOX o Gamepad.
@@ -73,7 +73,7 @@ Se trata del script para manejar la visibilidad del cursor dentro del juego.
 
 
 ## PantallaConfig
-Se trata del manejador en cuanto a la resolución o el modo de pantalla. La resolución se encuentra por defecto en 1920x1080 y tiene 5 tipos de posibilidades ordenados {1920x1080,2560x1440,3840x2160,960x540,1280x720} mientras que el modo de pantalla es {Ventana,Pantalla Completa y Sin Bordes}.
+Se trata del manejador en cuanto a la resolución o el modo de pantalla. La resolución se encuentra por defecto en 1920x1080 y tiene 5 tipos de posibilidades ordenados {1920x1080, 2560x1440, 3840x2160, 960x540, 1280x720}, mientras que el modo de pantalla es {Ventana, Pantalla Completa y Sin Bordes}.
 * **Awake()**: Establecer por defecto o cargar los valores de la resolución y el modo de pantalla.
 * **Start()**: Configurar y actualizar la pantalla.
 * **CargarConfiguracion()**: Cargar los valores guardados de la pantalla.
@@ -95,8 +95,8 @@ Se trata del manejador en cuanto a la resolución o el modo de pantalla. La reso
 Se trata del manejador en cuanto a la velocidad del texto y la transparencia de la caja de diálogo del sistema de diálogos.
 * **Start()**: Carga de los valores (o en su defecto), configuración de los sliders del menú de opciones de texto, su aplicación inicial y escucha de los posibles cambios.
 * **ApplyTransparency(float transparencyValue)**: Aplicar el nivel de transparencia dado el color de la caja de diálogo.
-* **ApplySpeedFromSlider(float sliderValue)**: Recogida del valor actuar de la velocidad del punto del slider y su aplicación. 
-* **ApplySpeed(float speedValue)**: Ejecución de la velocidad llamado por **ApplySpeedFromSlider(float sliderValue)** y su guardado.
+* **ApplySpeedFromSlider(float sliderValue)**: Recogida del valor actual de la velocidad del punto del slider y su aplicación. 
+* **ApplySpeed(float speedValue)**: Ejecución de la velocidad llamada por **ApplySpeedFromSlider(float sliderValue)** y su guardado.
 * **NormalizeSpeed(float speed)**: Normalizar la velocidad para convertir la velocidad real (0.1-5) a valor de slider (0-1). 
 * **ResetConfiguracion()**: Reiniciar a los valores por defecto de la velocidad y la transparencia junto con su guardado mediante la llamada a **ApplyTransparency(float transparencyValue)** y **ApplySpeed(float speedValue)**.
 
@@ -107,7 +107,7 @@ Se trata del script para restablecer los valores por defecto en el menú de opci
 * **ConfigurarPrimeraVez()**: Busqueda por primera vez de PantallaConfig, MenuInicial, BrilloConfig y TextoConfig.
 * **ConfigurarBoton()**: Configuración de escucha del botón de reseteo del menú de opciones.
 * **ResetCompleto()**: Llamada a cada script (PantallaConfig, MenuInicial, BrilloConfig y TextoConfig) para su reseto correspondiente (**AplicarPorDefectoTodo(bool forzar = false)**, **ResetearTodo()**, **ResetBrillo()** y **ResetConfiguracion()**).
-* **ResetearAudio()**: Reiniciar el audio (master,música,sfx,voice) a los valores por defecto y aplicarlo en AudioMixer.
+* **ResetearAudio()**: Reiniciar el audio (master, música, sfx, voice) a los valores por defecto y aplicarlo en AudioMixer.
 * **SetVolume(string param, float value)**: Aplicar el reseteo del audio por la llamada de **ResetearAudio()** y guardarlos.
 * **GuardarConfiguracion()**: Realizar el guardado de todos los parámetros tras su reinicio por la llamada de **ResetCompleto()**.
 
