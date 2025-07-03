@@ -61,6 +61,12 @@ Se trata del script que muestra las interacciones disponibles esenciales, median
 * **UpdateUIForGamepadXBOX()**: Actualizar el texto y la fuente para XBOX o Gamepad.
 
 
+## CursorManager 
+Se trata del script para manejar la visibilidad del cursor dentro del juego.
+* **OnEnable()**: Desactivar el cursor dentro del escenario jugable.
+
+
+
 menu de opciones
 Menú de Pausa  
 HUD  
