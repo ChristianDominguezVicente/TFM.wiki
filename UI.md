@@ -48,7 +48,7 @@ A continuación, se encuentra una lista de todos los scripts de menús, los cual
 
 
 ## BrilloConfig
-Se trata del manejador en cuanto a la intensidad del brillo general del juego. 
+Se trata del manejador en cuanto a la intensidad del brillo general del juego mediante un slider. 
 * **Start()**: Cargar o usar el valor por defecto en el slider del brillo.
 * **ApplyBrightness(float brightnessValue)**: Aplicar el valor del brillo mediante el mapeado del rango y su guardado.
 * **ResetBrillo()**: Reiniciar el valor del brillo por defecto y su guardado.
