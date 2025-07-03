@@ -7,6 +7,7 @@ Estos son los módulos que componen el Proyecto:
 * [NPC Non Possessable](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_NPCNonPos)
 * [Object Manager](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_ObjMan)
 * [Stairs](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Stairs)
+* [CinematicDialogue](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_CinDia)
 * [DialogueData](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_DData)
 * [Game Manager](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_GM)
 * [Canvas](https://github.com/ChristianDominguezVicente/TFM/wiki/TDD_Canvas)
