@@ -24,3 +24,6 @@ El script se encuentra en /Assets/Scripts.
 Object Manager es quien administra todo lo relacionado con los objetos interactuables, esta situado en /Assets/Scripts/Objects.
 
 Este script gestionará tanto algunas interacciones de objetos, como cuando el jugador esta examinando un objeto, como el progreso que lleva el jugador, marcando mediante flags si ha recogido un objeto o no, sirviendo como base de datos del juego. Se accederá a este script para comprobar si se ha obtenido un objeto.
+
+## Detector UI
+Este script gestiona el menú de opciones de teclado/ratón mediante la detección del sistema de entrada que se está utilizando (teclado, mando de Xbox o de PlayStation) y actualiza la imagen correspondiente de la entrada mediante el evento OnInputEvent(InputEventPtr eventPtr, InputDevice device). Asimismo, controla la visibilidad del ratón mediante los métodos UpdateUIForKeyboard() y UpdateUIForGamepad(). 
