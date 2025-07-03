@@ -84,6 +84,14 @@ Se trata del manejador en cuanto a la resolución o el modo de pantalla. La reso
 * **AplicarPorDefectoTodo(bool forzar = false)**: Aplicar el valor de la configuración de la pantalla por defecto y su guardado.
 
 ## RestablecerValoresDefecto
+Se trata del script para restablecer los valores por defecto en el menú de opciones.
+* **OnEnable()**: Comprobación y ejecución de ConfigurarPrimeraVez() o de ConfigurarBoton().
+* **ConfigurarPrimeraVez()**: Busqueda por primera vez de PantallaConfig, MenuInicial, BrilloConfig y TextoConfig.
+* **ConfigurarBoton()**: Configuración de escucha del botón de reseteo del menú de opciones.
+* **ResetCompleto()**: Llamada a cada script (PantallaConfig, MenuInicial, BrilloConfig y TextoConfig) para su reseto correspondiente (**AplicarPorDefectoTodo(bool forzar = false)**, **ResetearTodo()**, **ResetBrillo()** y **ResetConfiguracion();**).
+* **ResetearAudio()**: Reiniciar el audio (master,música,sfx,voice) a los valores por defecto y aplicarlo en AudioMixer.
+* **SetVolume(string param, float value)**: Aplicar el reseteo del audio por la llamada de **ResetearAudio()** y guardarlos.
+* **GuardarConfiguracion()**: Realizar el guardado de todos los parámetros tras su reinicio por la llamada de **ResetCompleto()**.
 
 ## TextoConfig
 
