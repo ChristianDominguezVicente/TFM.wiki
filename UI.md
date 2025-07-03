@@ -9,7 +9,7 @@ Es importante destacar que hay varios tipos de botones, uno normal que puede lle
 
 A continuación, se encuentra una lista de todos los scripts de menús, los cuales están situados en /Assets/Scripts/UI o en /Assets/Scripts/System:
 
-### MenuInicial  
+## MenuInicial  
 
 * **ConfigurarBotones()**: Recoge los datos tomados de cada BotonConfig del menú activo para configurarlo en función de la necesidad.
 * **IrCreditos()**: Opción en el menú inicial para la visualización de los créditos. 
