@@ -53,9 +53,9 @@ Se trata del manejador en cuanto a la intensidad del brillo general del juego me
 * **ApplyBrightness(float brightnessValue)**: Aplicar el valor del brillo mediante el mapeado del rango y su guardado.
 * **ResetBrillo()**: Reiniciar el valor del brillo por defecto y su guardado.
 
-
-  
-
+## ButtonsHelp 
+Se trata del script que muestra las interacciones disponibles esenciales, mediante los eventos, para el jugador en el menú activo a modo de ayuda, pero sin ser interactuables.
+* **OnInputEvent(InputEventPtr eventPtr, InputDevice device)**: Actualizar el texto de los botones que estan disponibles mediante la detección del sistema de entrada que se está utilizando (teclado, mando de Xbox o de PlayStation)
 
 
 
