@@ -3,6 +3,7 @@
 La biblia de arte cuenta con las siguientes páginas:
 
 * [Personajes del juego](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char)
+    * [Adultos](https://github.com)
     * [Emnesis](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Emnesis)
     * [Helen](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Helen)
     * [Rachel](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char_Rachel)
@@ -12,6 +13,7 @@ La biblia de arte cuenta con las siguientes páginas:
     * [Controles](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_UIElements_Controls)
     * [Modos de visión](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_UIElements_SightModes)
 * [Identidad gráfica](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic)
-    * [Logo del juego](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_GameLogo)
     * [Logo del estudio](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_StudioLogo)
+    * [Logo del juego](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_GameLogo)
+    * [Paleta](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_Palette)
     * [Tipografía](https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_Typo)

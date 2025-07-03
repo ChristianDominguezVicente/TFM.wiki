@@ -1,0 +1,25 @@
+# MDA - Mecánicas
+
+**Core mechanic**: Posesión. El/la jugador/a, que de por sí es un espectro no material, poseerá a NPCs esparcidos por los mapas de los niveles para poder interactuar con los elementos del entorno y así completar los diversos objetivos a corto, medio y largo plazo. Para utilizar esta mecánica, primero se deberá identificar a las personas con las que se puede interactuar de esta manera para poder avanzar en el nivel. Esta mecánica cuenta con los siguientes detalles:
+* Cada personaje poseíble puede aportar una habilidad distinta para resolver los diversos puzles planteados Por ejemplo, Erick (el tío) es mecánico, por lo que se atreve a montar la bicicleta; Henry (el padre) es cocinero, por lo que se acuerda de cuáles son los ingredientes de la receta de Helen; y los niños, más curiosos que los adultos, son capaces de percibir detalles que los adultos no. 
+* Habrá un tiempo límite para realizar las acciones que desee durante una posesión, dependiendo de si se trata de un niño (30 segundos) o de un adulto (60 segundos). Si este tiempo finaliza, el jugador dejará de poseer al NPC y este volverá a su punto de origen. A mayores, se podrá cancelar la posesión cuando se considere oportuno. 
+* Una vez terminada la posesión, se inicia un temporizador de tipo cooldown proporcional al tiempo que se ha estado en modo posesión para evitar que el/la jugador/a lleve un ritmo de juego rápido e irreflexivo.
+
+A mayores, existen una serie de mecánicas secundarias que potencian la narrativa del juego y la identidad jugable proporcionada por la core mechanic previamente nombrada. Estas son:
+* **Visión espectral**. Esta mecánica proporcionará al/la jugador/a la capacidad para identificar NPCs aptos para ser poseídos o resaltar gráficamente elementos interactuables a lo largo del nivel. La activación de la visión espectral se puede realizar solo cuando no se está poseyendo a un NPC y no consume ningún tipo de stat u objeto. 
+* **Habla y escucha de pensamientos**. El core loop del juego –es decir, la resolución de puzles– engloba la repetición de habla/escucha-búsqueda-posesión-interacción, por lo que esta mecánica es una parte esencial del juego. El jugador deberá tanto escuchar los pensamientos de los NPCs (cuando está en modo espectral) como hablar con ellos (cuando está en modo posesión) para adquirir la información adecuada para resolver el puzle propuesto. A mayores, se podrá hablar también con Emnesis para obtener pistas más concretas de lo que es necesario hacer en el presente puzle. 
+* **Toma de decisiones verbales**. En momentos contados del nivel y al final de este, el/la jugador/a podrá tomar decisiones entre dos o más respuestas a la hora de responder a otros personajes o de interactuar con objetos. Estas decisiones pueden o no influir en el resultado final del nivel.
+* **Sistema de Karma**. Las decisiones tomadas previamente, ya sean verbales o ambientales (la decisión de cómo resolver un puzle), se contabilizarán dentro de un sistema. Algunas decisiones subirán el nivel de karma, mientras que otras lo bajarán. Este sistema influirá en la finalización de cada nivel y en los posteriores desdoblamientos de trama una vez llegados a los niveles 4 y 5. 
+* **Interacción con objetos y mecanismos**. A la hora de interactuar con elementos en modo posesión, el tipo de interacción puede variar dependiendo de la función del objeto en los puzles, pudiendo ser:
+    * **Inspección**. Se abre una ventana emergente con el objeto ampliado, que se puede rotar en 360º grados para ser inspeccionado visualmente. 
+    * **Descripción**. Se abre un cuadro de diálogo en el que se explica mediante la intervención de Helen (personaje jugable) cómo es el objeto o qué tiene de especial.
+    * **Recolección**. Se puede abrir o no un cuadro de diálogo describiendo la acción de recoger un objeto. A mayores, la obtención de este objeto se puede utilizar estratégicamente para avanzar en un puzle o nivel.
+    * **De flow binario**. Dependiendo de un factor, el resultado de interacción es uno u otro. Por ejemplo, al interactuar con una puerta cerrada con llave, en caso de que no se tenga la llave, se muestra un cuadro de texto. Sin embargo, si se tiene, la puerta se abre. 
+    * **De flow complejo**. Dependiendo de varios factores, la interacción con el objeto puede variar. Por ejemplo, en el primer puzle, para interactuar con el horno se tienen en cuenta diferentes variables: 
+        * **¿Quién está interactuando?** Los niños no pueden usar el horno, mientras que los adultos sí.
+        * **¿Está la válvula del gas abierta?** Solo tiene efecto si está abierta.
+        * **¿Tiene el/la jugador/a los ingredientes necesarios?** Solo se puede avanzar al segundo puzle si se tienen los ingredientes necesarios.
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/Diagram_Oven.png)
+
+* **Mecánicas de movimiento**. Las mecánicas de movimiento se limitan a caminar (trasladando la figura del jugador en los ejes x e y, salvo haber presencia de escaleras o rampas) y correr (multiplicando la velocidad x2.5). 

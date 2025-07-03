@@ -17,10 +17,19 @@
                 <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_3CS_Controls"> Controls </a> </li>
             </ul><!-- GDD - Las 3Cs - Nivel4 -->
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_HLD"> Documento de alto nivel </a> </li>
-            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_Mech"> Mecánicas </a> </li>
+            <ul><!-- GDD - Documento de alto nivel - Nivel4 -->
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_HLD_USP"> Unique Selling Points</a> </li>
+            </ul><!-- GDD - Documento de alto nivel - Nivel4 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA"> MDA </a> </li>
+            <ul><!-- GDD - MDA - Nivel4 -->
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA_Mechanics"> Mecánicas </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA_Dynamics"> Dinámicas </a> </li>
+                <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA_Aesthetics"> Estéticas </a> </li>
+            </ul><!-- GDD - MDA - Nivel4 -->
         </ul> <!-- GDD - Diseño de Jugabilidad - Nivel3 -->
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative"> Diseño de Narrativa </a> </li>
         <ul> <!-- GDD - Diseño de Narrativa - Nivel3 -->
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Ambient"> Ambiente y estética </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram"> Esquema Narrativo </a></li>
                 <ul> <!-- GDD - Diseño de Narrativa - Esquema - Nivel 4 -->
                     <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Narrative_Diagram_Outline"> Escaleta </a></li>
@@ -138,8 +147,9 @@
         </ul><!-- BA - Elementos de la UI - Nivel 3 -->
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic"> Identidad gráfica <a> </li>
         <ul><!-- BA - Identidad gráfica - Nivel 3 -->
-            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_GameLogo"> Logo del juego </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_StudioLogo"> Logo del estudio </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_GameLogo"> Logo del juego </a> </li>
+            <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_Palette"> Paleta </a> </li>
             <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Graphic_Typo"> Tipografías </a> </li>
         </ul><!-- BA - Identidad gráfica - Nivel 3 -->
         <li> <a href="https://github.com/ChristianDominguezVicente/TFM/wiki/AB_Char"> Personajes del juego </a> </li>

@@ -7,6 +7,9 @@ El diseño de jugabilidad se muestra dividido en los siguientes apartados:
     * [Character](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_3CS_Character)
     * [Controls](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_3CS_Controls)
 * [Documento de alto nivel](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_HLD)
-* [Mecánicas](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_Mech)
+* [MDA](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA)
+    * [Mecánicas](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA_Mechanics)
+    * [Dinámicas](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA_Dynamics)
+    * [Estéticas](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_MDA_Aesthetics)
 
  

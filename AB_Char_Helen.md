@@ -1,5 +1,15 @@
 # Helen
 
+## Modelado 3D
+
+### Player
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/PlayerModel.png)
+
+### Helen con 9 años
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/ArtBible_ModelHelen.png)
+
 ## Ilustraciones finales
 
 ### Cuerpo completo con 17 años

@@ -52,10 +52,17 @@ Cada uno de los niveles reavivan ecos del pasado que tenía Helen guardado en su
 
 En cada uno de los niveles tendrás a tu disposición objetos y mecanismos, e incluso podrás valerte de los personajes que habitan el lugar para completar cada uno de tus objetivos. Deberás jugar muy bien tus cartas y utilizar todos los recursos que se te proporcionan para completar tu misión: desde activar mecanismos para provocar un suceso, hasta obtener llaves para abrir nuevas áreas, pasando por escuchar conversaciones o visualizar objetos del entorno que te proporcionarán información relevante para seguir avanzando.
 
-* *Unique Selling Points*:
+* **Unique Selling Points**:
     * **Narrativa, diseño de nivel y mecánicas de juego indivisibles** con una importancia a niveles similares.
     * Puzles basados en una **mecánica única de posesión de personajes** con *cooldown* y tiempo límite (gestión estratégica del tiempo).
     * **Giros dramáticos inspirados en el realismo**, más que a los clichés del cine propios de este género de videojuegos.
+
+Más detalle acerca del os USP: [Unique Selling Points](https://github.com/ChristianDominguezVicente/TFM/wiki/GDD_Gameplay_HLD_USP)
+
+* **Objetivos del juego**: Pact for the Shattered Bond es un juego de puzles con un gran elemento narrativo, por lo que es natural que sus objetivos ronden en torno a la resolución de puzles y comprensión del mensaje narrativo. Se enumeran los siguientes:
+    * **A corto plazo**: Resolver los puzles planteados tomando decisiones narrativas. No todos los caminos llevan al mismo sitio. El/la jugador/a puede tomar decisiones que cambian el curso de los hechos mientras resuelve las situaciones planteadas. 
+    * **A medio plazo**: Extraer conclusiones en base a los hechos vividos. Cada nivel es un recuerdo, y cada recuerdo está dividido en varias partes. Al final de cada nivel, Emnesis (figura arquetípica del guardián) le preguntará a Helen sus conclusiones acerca de los hechos para comprender los antecedentes del siguiente recuerdo.  
+    * **A largo plazo**: Comprender los motivos tras la muerte prematura de Rachel. El/la jugador/a puede explorar el espacio en busca de narrativa ambiental, hablar con personajes o escuchar sus pensamientos para conectar toda la información que le falta a Helen para cumplir su propio objetivo de conocer los motivos que ocasionaron el fallecimiento de su hermana.
 
 
 ## Ambientación
@@ -70,8 +77,16 @@ El equipo está comprendido por 6 personas, en el que se ha trabajado en la prep
 
 ## Referencias
 
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/GDDMoodboards/LoreleiMood.png)
 * **Lorelei and the Laser Eyes** (2024): dado que pertenece al mismo género.
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/GDDMoodboards/LifeisStrangeMood.png)
 * **Life is Strange** (2015): debido a que la caracterización de Rachel es muy similar al de Chloe, la corriente artística será similar, y el modelo de negocio empleado está influenciado por esta saga.
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/GDDMoodboards/AnotherMood.png)
 * **Another Code** (2005-2024): debido a la influencia en la trama de nuestro juego y en su caracterización artística.
-* **Nobody Saves the World** (2022): debido a que el núcleo de la jugabilidad de este juego es transformarse en otros seres/personalidades para superar los niveles.
+
+![](https://github.com/ChristianDominguezVicente/TFM/blob/main/WikiDocs/GDDMoodboards/LastDayMood.png)
 * **Last Day of June** (2017): debido a que pertenece al mismo género, incorpora una mecánica de posesión y se reviven recuerdos trágicos para tratar de entender/evitar una muerte. 
+
+* **Nobody Saves the World** (2022): debido a que el núcleo de la jugabilidad de este juego es transformarse en otros seres/personalidades para superar los niveles.
