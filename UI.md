@@ -9,7 +9,7 @@ Es importante destacar que hay varios tipos de botones, uno normal que puede lle
 
 
 ## Menús
-A continuación, se encuetra una lista de todos los menús, los cuales están situados en /Assets/Scripts/UI o en /Assets/Scripts/System:
+A continuación, se encuentra una lista de todos los scripts de menús, los cuales están situados en /Assets/Scripts/UI o en /Assets/Scripts/System:
 
 ### MenuInicial  
 
