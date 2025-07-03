@@ -56,9 +56,9 @@ Se trata del manejador en cuanto a la intensidad del brillo general del juego me
 ## ButtonsHelp 
 Se trata del script que muestra las interacciones disponibles esenciales, mediante los eventos, para el jugador en el menú activo a modo de ayuda, pero sin ser interactuables.
 * **OnInputEvent(InputEventPtr eventPtr, InputDevice device)**: Actualizar el texto de los botones que estan disponibles mediante la detección del sistema de entrada que se está utilizando (teclado, mando de Xbox o de PlayStation)
-* UpdateUIForKeyboard(): Actualizar el texto y la fuente para un teclado/ratón.
-* UpdateUIForGamepadPS(): Actualizar el texto y la fuente para PlayStation.
-* UpdateUIForGamepadXBOX(): Actualizar el texto y la fuente para XBOX o Gamepad.
+* **UpdateUIForKeyboard()**: Actualizar el texto y la fuente para un teclado/ratón.
+* **UpdateUIForGamepadPS()**: Actualizar el texto y la fuente para PlayStation.
+* **UpdateUIForGamepadXBOX()**: Actualizar el texto y la fuente para XBOX o Gamepad.
 
 
 menu de opciones
